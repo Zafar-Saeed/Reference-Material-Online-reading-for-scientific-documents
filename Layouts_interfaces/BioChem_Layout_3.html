@@ -1,0 +1,2318 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"  xml:lang="en">
+<head>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml2/DTD/xhtml1-strict.dtd">
+
+
+<script type="text/javascript" src="js/google.js"></script>
+<script type="text/javascript" src="js/jquery.floating.js"></script>
+<script type="text/javascript" src="js/ddaccordion.js">
+
+/***********************************************
+* Accordion Content script- (c) Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* Visit http://www.dynamicDrive.com for hundreds of DHTML scripts
+* This notice must stay intact for legal use
+***********************************************/
+
+</script>
+<style type="text/css">
+.style8 {font-size: 10px}p.small {line-height:150%;font-size:14px;}
+	#sortable { list-style-type: none; margin: 0; padding: 0; width: 100%; }
+	#sortable li { padding-left: 1.5em; font-size: 1.4em; }
+	#floatMenu {
+		position: absolute; left: 0px; top: 10px;
+		}
+		#floatMenu ul {
+			margin-bottom:20px;
+			list-style-type:none;
+			}
+			#floatMenu ul li a {
+				display:block;
+				border:1px solid #999;
+				background-color:#222;
+				border-left:6px solid #999;
+				text-decoration:none;
+				color:#ccc;
+				padding:2px 2px 2px 1px;
+				cursor:pointer;
+			}
+			#floatMenu ul li a:hover {
+				color:#fff;
+				background-color:#333333;
+			}
+			#floatMenu ul.menu1 li a:hover {
+				border-color:#09f;
+			}
+			#floatMenu ul.menu2 li a:hover {
+				border-color:#9f0;
+			}
+			#floatMenu ul.menu3 li a:hover {
+				border-color:#f09;
+			}
+	</style>
+
+<style type="text/css">
+.p_tech{ /*header of 2nd demo*/
+display:block;
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+margin: 0px 0;
+
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+
+padding:0.5em 0.5em 0.5em 2.2em;
+
+}
+#small1{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:100px; position:relative}
+#small2{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:350px; position:relative}
+#small3{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:390px; position:relative}
+#small4{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:350px; position:relative}
+#small6{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:160px; position:relative}
+#small7{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:210px; position:relative}
+#small8{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:130px; position:relative}
+#small9{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:120px; position:relative}
+#small{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:75px; position:relative}
+#small5{width:180px; padding-left:0em; margin-left:168px; margin-top:10px; font-size:5pt; height:450px; position:relative}
+	#draggable { width: 150px; height: 150px; padding: 0.5em; }
+	
+	</style>
+	<script type="text/javascript">
+	
+
+	$(document).ready(function(){
+	
+	function closeAll(){
+			var a=$('#small').css('display');
+			if(a!='none'){
+			
+			$('#small').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000});
+			}
+			 
+			 var a=$('#small1').css('display');
+			if(a!='none'){
+			$('#small1').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   }
+   
+   var a=$('#small2').css('display');
+			if(a!='none'){
+    $('#small2').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+	  
+	  }
+	  
+	  var a=$('#small3').css('display');
+			if(a!='none'){
+	   $('#small3').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+   
+	}
+	var a=$('#small4').css('display');
+			if(a!='none'){		
+			
+			$('#small4').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   }
+   
+   var a=$('#small5').css('display');
+			if(a!='none'){
+   $('#small5').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}	
+		var a=$('#small6').css('display');
+			if(a!='none'){
+   $('#small6').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small7').css('display');
+			if(a!='none'){
+   $('#small7').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small8').css('display');
+			if(a!='none'){
+   $('#small8').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small9').css('display');
+			if(a!='none'){
+   $('#small9').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		
+		
+		
+		 
+		};
+
+	
+	
+
+	
+	
+	$("p#p_small").click(function () { 
+    $("#abstract").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con'});
+	
+	$("#small").stop().unbind('mouseout');
+	$("#small").stop().hide('fast');	
+	 $("#abstract").stop().show('fast'); 
+   });
+	
+
+	$("p#p_small1").click(function () {
+    $("#introduction").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con'});
+	$("#small1").stop().unbind('mouseout');
+	 $("#small1").hide('fast');
+	 $("#introduction").show('fast');
+	 
+	 
+	 
+   });
+
+	$("p#p_small2").click(function () {
+    $("#extension").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p' ,containment: '#con'});
+	 $("#small2").stop().unbind('mouseout');
+	 $("#small2").hide('fast');
+	 $("#extension").show('fast');
+	 
+	});
+   
+   
+			
+	
+
+	
+		$("p#p_small3").click(function () {
+    $("#prototype").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p',containment: '#con' });
+	 $("#small3").stop().unbind('mouseout');
+	 $("#small3").hide('fast');
+	 $("#prototype").show('fast');
+	
+	 
+	
+   });
+
+		$("p#p_small4").click(function () {
+    $("#conclusion").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p' ,containment: '#con'});
+	
+	 $("#small4").hide('fast');
+	 $("#conclusion").show('fast');
+	 $("#small4").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+
+		$("p#p_small5").click(function () {
+    $("#reference").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small5").hide('fast');
+	 $("#reference").show('fast');
+	 $("#small5").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   		$("p#p_small6").click(function () {
+    $("#discusion").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small6").hide('fast');
+	 $("#discusion").show('fast');
+	 $("#small6").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   
+   
+   		$("p#p_small7").click(function () {
+    $("#related").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small7").hide('fast');
+	 $("#related").show('fast');
+	 $("#small7").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   		$("p#p_small8").click(function () {
+    $("#future").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small8").hide('fast');
+	 $("#future").show('fast');
+	 $("#small8").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   	$("p#p_small9").click(function () {
+    $("#con1").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small9").hide('fast');
+	 $("#con1").show('fast');
+	 $("#small9").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+  $("#abstract").dblclick(function () {
+   $("#small").css('font-size','5pt');
+	 $("#small").css('width','180px');
+   	 $("#small").show('fast');
+	 $("#abstract").hide('fast');
+	 $("#small").css('font-size','5pt');
+	 $("#small").css('width','180px');
+	 
+   });
+$("#introduction").dblclick(function () {
+   $("#small1").css('font-size','5pt');
+	 $("#small1").css('width','180px');
+   	 $("#small1").show('fast');
+	 $("#introduction").hide('fast');
+	 $("#small1").css('font-size','5pt');
+	 $("#small1").css('height','75px'); 
+	
+   });
+	
+	$("#extension").dblclick(function () {
+   $("#small2").css('font-size','5pt');
+	 $("#small2").css('width','180px');
+   	$("#small2").show('fast');
+	 $("#extension").hide('fast');
+	 $("#small2").css('font-size','5pt');	 
+	 $("#small2").css('height','75px');	 
+	  
+   });
+		
+
+
+ $("#prototype").dblclick(function () {
+   $("#small3").css('font-size','5pt');
+	 $("#small3").css('width','180px');
+   	
+	 $("#prototype").hide('fast');
+	 $("#small3").css('font-size','5pt');
+	 $("#small3").css('width','180px');
+	  $("#small3").show('fast');
+	 
+   });
+   
+
+
+   
+   $("#conclusion").dblclick(function () {
+   $("#small4").css('font-size','5pt');
+	 $("#small4").css('width','180px');
+   	 
+	 $("#conclusion").hide('fast');
+	 $("#small4").css('font-size','5pt');
+	 $("#small4").css('width','180px');
+	  $("#small4").show('fast'); 
+	  
+   });
+	
+	$("#discusion").dblclick(function () {
+   $("#small6").css('font-size','5pt');
+	 $("#small6").css('width','180px');
+   	 
+	 $("#discusion").hide('fast');
+	 $("#small6").css('font-size','5pt');
+	 $("#small6").css('width','180px');
+	  $("#small6").show('fast'); 
+	  
+   });
+   	$("#related").dblclick(function () {
+   $("#small7").css('font-size','5pt');
+	 $("#small7").css('width','180px');
+   	 
+	 $("#related").hide('fast');
+	 $("#small7").css('font-size','5pt');
+	 $("#small7").css('width','180px');
+	  $("#small7").show('fast'); 
+	  
+   });	
+     	$("#future").dblclick(function () {
+   $("#small8").css('font-size','5pt');
+	 $("#small8").css('width','180px');
+   	 
+	 $("#future").hide('fast');
+	 $("#small8").css('font-size','5pt');
+	 $("#small8").css('width','180px');
+	  $("#small8").show('fast'); 
+	  
+   });	
+      	$("#con1").dblclick(function () {
+   $("#small9").css('font-size','5pt');
+	 $("#small9").css('width','180px');
+   	 
+	 $("#con1").hide('fast');
+	 $("#small9").css('font-size','5pt');
+	 $("#small9").css('width','180px');
+	  $("#small9").show('fast'); 
+	  
+   });	
+	 
+   $("#reference").dblclick(function () {
+   $("#small5").css('font-size','5pt');
+	 $("#small5").css('width','180px');
+   		 
+	 $("#reference").hide('fast');
+	 $("#small5").css('font-size','5pt');
+	 $("#small5").css('width','180px');
+	  $("#small5").show('fast'); 
+	
+	 
+   });
+
+	
+	$('#o_small').toggle(function() {closeAll();
+	$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt'}, 
+			{duration:1000})
+			}, function() {
+ 
+	
+   $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000});
+			 
+});
+
+	$('#i_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt', height:'650px'}, 
+			{duration:1000})
+   	 
+}, function() {
+ $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt', height:'640px'}, 
+			{duration:1000})
+  
+	  
+});
+
+
+
+	$('#e_small').toggle(function() {
+	closeAll();
+  	$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'530px'}, 
+			{duration:1000});
+			
+}, function() {
+  $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'485'}, 
+			{duration:1000})
+   
+     
+});
+	
+
+
+	$('#pr_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'435'}, 
+			{duration:1000})
+      
+}, function() {
+  $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'390'}, 
+			{duration:1000})
+   
+});
+	
+
+$('#c_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'730'}, 
+			{duration:1000})
+      
+}, function() {
+  	$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'700'}, 
+			{duration:1000})
+ 
+});
+	
+	$('#r_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'580'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'640'}, 
+			{duration:1000})
+  
+   
+});
+
+	$('#d_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'250'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'240'}, 
+			{duration:1000})
+  
+   
+});
+	$('#rw_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'220'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'210'}, 
+			{duration:1000})
+  
+   
+});
+	$('#fw_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'140'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'130'}, 
+			{duration:1000})
+  
+   
+});
+	$('#co_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'120'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'120'}, 
+			{duration:1000})
+  
+   
+});
+
+
+   
+ 	$("#r_date").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rdate").show('fast');
+	     
+    });
+	
+	$("#r_default").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rdefault").show('fast');
+	     
+    });
+	
+	$("#r_author").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rauthor").show('fast');
+    
+	     
+    });  
+   
+   
+  
+	});
+	
+	
+	$(function() {
+		$("#draggable").draggable();
+		$("#draggable1").draggable();
+		$("#draggable2").draggable();
+		$("#draggable3").draggable();
+	});
+	
+	</script>
+
+
+<style type="text/css">
+
+.openpet{ /*class added to contents of 1st demo when they are open*/
+background: yellow;
+}
+
+.technology{ /*header of 2nd demo*/
+display:block;
+
+width:845px;
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+height:25px;
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+padding-top:5px;
+padding-left:5px;
+margin:0;
+}
+
+.thelanguage{ /*class added to contents of 2nd demo when they are open*/
+width:838px;
+
+}
+
+
+.openlanguage{ /*class added to contents of 2nd demo when they are open*/
+color: green;
+}
+
+.closedlanguage{ /*class added to contents of 2nd demo when they are closed*/
+
+}
+
+</style>
+
+
+
+<link type="text/css" href="css/black-tie/jquery-ui-1.7.2.custom.css" rel="Stylesheet" />	
+<script type="text/javascript" src="js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="js/jquery-ui-1.7.2.custom.min.js"></script>
+<script type="text/javascript" src="js/jquery.scrollTo-1.4.2-min.js"></script>
+<link rel="stylesheet" href="css/jquery.tooltip.css" />
+<link rel="stylesheet" href="css/screen.css" />
+<script src="js/jquery.bgiframe.js" type="text/javascript"></script>
+<script src="js/jquery.dimensions.js" type="text/javascript"></script>
+<script src="js/jquery.tooltip.js" type="text/javascript"></script>
+<script type="text/javascript">
+$(function() {
+$('#set1 *').tooltip();
+
+$("#foottip a").tooltip({
+	bodyHandler: function() {
+		return $($(this).attr("href")).html();
+	},
+	showURL: false
+});
+
+$('#tonus').tooltip({
+	delay: 0,
+	showURL: false,
+	bodyHandler: function() {
+		return $("<img/>").attr("src", this.src);
+	}
+});
+
+$('#yahoo a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	fade: 250
+});
+
+$("select").tooltip({
+	left: 25
+});
+
+$("map > area").tooltip({ positionLeft: true });
+
+$("#fancy, #fancy2").tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	fixPNG: true,
+	showBody: " - ",
+	extraClass: "pretty fancy",
+	top: -15,
+	left: 5
+});
+
+$('#pretty').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	extraClass: "pretty",
+	fixPNG: true,
+	left: -120,
+	left: 0
+});
+
+$('#right a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	extraClass: "right"
+});
+$('#right2 a').tooltip({ showURL: false, positionLeft: true });
+
+$("#block").click($.tooltip.block);
+
+});
+</script>
+
+<script src="js/chili-1.7.pack.js" type="text/javascript"></script>
+<style type="text/css">
+	#resizable { width: 828px; height:120px; padding: 5px; overflow:hidden;}
+	#resizable1{ width: 828px; height:88px; padding: 5px; overflow:hidden;}
+	#resizable2 { width: 828px; height:810px; padding: 5px; overflow:hidden;}
+	#resizable3 { width: 828px; height:250px; padding: 5px; overflow:hidden;}
+	#resizable4 { width: 828px; height:500px; padding: 5px; overflow:hidden;}
+	#resizable5 { width: 828px; height:250px; padding: 5px; overflow:hidden;}
+	#resizable6 { width: 828px; height:260px; padding: 5px; overflow:hidden;}
+	#resizable7 { width: 828px; height:165px; padding: 5px; overflow:hidden;}
+	#resizable8 { width: 828px; height:200px; padding: 5px; overflow:hidden;}
+	#resizable9 { width: 828px; height:280px; padding: 5px; overflow:hidden;}
+	#resizable10 { width: 828px; height:400px; padding: 5px; overflow:hidden;}
+	
+	#resizable h3 { text-align: center; margin: 0; }
+	#accordion h3 { text-align: left; margin: 0; font-size:14px; }
+	</style>
+	<script type="text/javascript">
+	$(function() {
+		$("#resizable").resizable({
+			maxHeight: 250,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+	});
+	$(function() {
+		$("#resizable1").resizable({
+			maxHeight:350,
+			minHeight: 10,
+			minWidth: 818,
+			maxWidth: 818,
+
+		});
+	});
+	$(function() {
+		$("#resizable2").resizable({
+			maxHeight:650,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+		
+	});
+	$(function() {
+		$("#resizable3").resizable({
+			maxHeight:580,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});
+		$("#resizable4").resizable({
+			maxHeight:1630,
+			maxWidth: 818,
+			minHeight: 20,
+			minWidth: 818
+		});
+		$("#resizable10").resizable({
+			maxHeight:350,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});
+	});
+	$(function() {
+		$("#resizable7").resizable({
+			maxHeight:190,
+			maxWidth: 818,
+			minHeight:10,
+			minWidth: 818
+
+		});
+		$("#resizable5").resizable({
+			maxHeight:560,
+			maxWidth: 818,
+			minHeight:10,
+			minWidth: 818
+
+		});
+		$("#resizable6").resizable({
+			maxHeight:390,
+			maxWidth: 818,
+			minHeight:10,
+			minWidth: 818
+		});	
+		$("#resizable8").resizable({
+			maxHeight:365,
+			maxWidth: 818,
+			minHeight:10,
+			minWidth: 818
+		});	
+			
+	});
+	</script>
+<script type="text/javascript">
+	$(function() {
+		$("#accordion").accordion();
+	});
+	</script>
+	
+	<style type="text/css">
+		
+		
+		
+		#effect h3 { margin: 0; padding: 0.4em; text-align: center; }
+.style5 {font-size: 24px}
+    .style6 {font-size: 24}
+    .p_tech1 {display:block;
+
+
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+margin: 0px 0;
+
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+
+padding:0.5em 0.5em 0.5em 2.2em;
+}
+    body {
+	background-color: #E7E7E4;
+}
+</style>
+	<script type="text/javascript">
+	$(document).ready(function(){
+
+	 $("#effect2").hide();
+	 $("#effect11").hide();	 
+
+	 $("#effect3").hide();	 
+   
+$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable3").css('height','100%');
+      
+    });
+	
+	$("#button12").click(function () {
+   $("#first12").hide();
+   $("#effect12").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button13").click(function () {
+   $("#first13").hide();
+   $("#effect13").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button25").click(function () {
+   $("#first25").hide();
+   $("#effect25").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	
+	$("#button26").click(function () {
+   $("#first26").hide();
+   $("#effect26").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button27").click(function () {
+   $("#first27").hide();
+   $("#effect27").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button28").click(function () {
+   $("#first28").hide();
+   $("#effect28").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+		$("#button29").click(function () {
+   $("#first29").hide();
+   $("#effect29").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+		$("#button30").click(function () {
+   $("#first30").hide();
+   $("#effect30").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	
+$("#revertButton").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandButton").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide('fast');
+	     
+    });
+	
+	
+	
+$("#button21").click(function () {
+   $("#first21").hide();
+   $("#effect21").show('slow');
+       $("#resizeable2").css('height','100%');
+    });
+	
+	$("#button22").click(function () {
+   $("#first22").hide();
+   $("#effect22").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+			
+	$("#button32").click(function () {
+   $("#first32").hide();
+   $("#effect32").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button33").click(function () {
+   $("#first33").hide();
+   $("#effect33").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button34").click(function () {
+   $("#first34").hide();
+   $("#effect34").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button35").click(function () {
+   $("#first35").hide();
+   $("#effect35").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button36").click(function () {
+   $("#first36").hide();
+   $("#effect36").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button37").click(function () {
+   $("#first37").hide();
+   $("#effect37").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button38").click(function () {
+   $("#first38").hide();
+   $("#effect38").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button39").click(function () {
+   $("#first39").hide();
+   $("#effect39").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button40").click(function () {
+   $("#first40").hide();
+   $("#effect40").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	
+	
+$("#button2").click(function () {
+   $("#first2").hide();
+      $("#effect2").show('slow');
+    });
+	
+$("#button11").click(function () {
+   $("#first11").hide();
+   $("#effect11").show('slow');    
+	 $("#resizeable1").css('height','100%');      
+    });
+	
+ $("#revertButton11").click(function () {
+   $("#first11").show('slow');
+   $("#effect11").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');
+   
+      
+    });
+	 $("#revertButton12").click(function () {
+   $("#first12").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton13").click(function () {
+   $("#first13").show('slow');
+   $("#effect13").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton25").click(function () {
+   $("#first25").show('slow');
+   $("#effect25").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton26").click(function () {
+   $("#first26").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton27").click(function () {
+   $("#first27").show('slow');
+   $("#effect27").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton28").click(function () {
+   $("#first28").show('slow');
+   $("#effect28").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton29").click(function () {
+   $("#first29").show('slow');
+   $("#effect29").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton30").click(function () {
+   $("#first30").show('slow');
+   $("#effect30").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	
+$("#drag").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+		$("#drag7").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#drag_figure1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#closedrag").click(function(e) {
+
+      $("#draggable").hide('slow');
+    });
+	$("#drag1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag8").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	
+	$("#drag2").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag3").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable3").css({top: tPosY, left: tPosX}); 
+      $("#draggable3").show('slow');
+    });
+	$("#drag9").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable3").css({top: tPosY, left: tPosX}); 
+      $("#draggable3").show('slow');
+    });
+	$("#drag4").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	$("#drag10").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	$("#drag5").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	$("#closedrag1").click(function(e) {
+
+      $("#draggable1").hide('slow');
+    });
+	$("#closedrag3").click(function(e) {
+
+      $("#draggable3").hide('slow');
+    });
+	$("#closedrag2").click(function(e) {
+
+      $("#draggable2").hide('slow');
+    });
+	
+	
+	
+	$("#userStudyButton1").click(function () {
+   $("#userStudyfirst1").hide();
+   $("#userStudyEffect1").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton1").click(function () {
+   $("#userStudyfirst1").show('slow');
+   $("#userStudyEffect1").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	$("#userStudyButton2").click(function () {
+   $("#userStudyfirst2").hide();
+   $("#userStudyEffect2").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton2").click(function () {
+   $("#userStudyfirst2").show('slow');
+   $("#userStudyEffect2").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyButton3").click(function () {
+   $("#userStudyfirst3").hide();
+   $("#userStudyEffect3").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton3").click(function () {
+   $("#userStudyfirst3").show('slow');
+   $("#userStudyEffect3").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	$("#userResultButton1").click(function () {
+   $("#userResultfirst1").hide();
+   $("#userResultEffect1").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton1").click(function () {
+   $("#userResultfirst1").show('slow');
+   $("#userResultEffect1").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton2").click(function () {
+   $("#userResultfirst2").hide();
+   $("#userResultEffect2").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton2").click(function () {
+   $("#userResultfirst2").show('slow');
+   $("#userResultEffect2").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	
+	$("#userResultButton3").click(function () {
+   $("#userResultfirst3").hide();
+   $("#userResultEffect3").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton3").click(function () {
+   $("#userResultfirst3").show('slow');
+   $("#userResultEffect3").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton4").click(function () {
+   $("#userResultfirst4").hide();
+   $("#userResultEffect4").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton4").click(function () {
+   $("#userResultfirst4").show('slow');
+   $("#userResultEffect4").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton5").click(function () {
+   $("#userResultfirst5").hide();
+   $("#userResultEffect5").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton5").click(function () {
+   $("#userResultfirst5").show('slow');
+   $("#userResultEffect5").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton6").click(function () {
+   $("#userResultfirst6").hide();
+   $("#userResultEffect6").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton6").click(function () {
+   $("#userResultfirst6").show('slow');
+   $("#userResultEffect6").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton7").click(function () {
+   $("#userResultfirst7").hide();
+   $("#userResultEffect7").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton7").click(function () {
+   $("#userResultfirst7").show('slow');
+   $("#userResultEffect7").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton8").click(function () {
+   $("#userResultfirst8").hide();
+   $("#userResultEffect8").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton8").click(function () {
+   $("#userResultfirst8").show('slow');
+   $("#userResultEffect8").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton9").click(function () {
+   $("#userResultfirst9").hide();
+   $("#userResultEffect9").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton9").click(function () {
+   $("#userResultfirst9").show('slow');
+   $("#userResultEffect9").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton10").click(function () {
+   $("#userResultfirst10").hide();
+   $("#userResultEffect10").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton10").click(function () {
+   $("#userResultfirst10").show('slow');
+   $("#userResultEffect10").hide();
+    $("#resizeable7").css('height','100%');      
+    });	
+	
+
+	$("#userDiscussionButton1").click(function () {
+   $("#userDiscussionfirst1").hide();
+   $("#userDiscussionEffect1").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton1").click(function () {
+   $("#userDiscussionfirst1").show('slow');
+   $("#userDiscussionEffect1").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+		$("#userDiscussionButton2").click(function () {
+   $("#userDiscussionfirst2").hide();
+   $("#userDiscussionEffect2").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton2").click(function () {
+   $("#userDiscussionfirst2").show('slow');
+   $("#userDiscussionEffect2").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+		$("#userDiscussionButton3").click(function () {
+   $("#userDiscussionfirst3").hide();
+   $("#userDiscussionEffect3").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton3").click(function () {
+   $("#userDiscussionfirst3").show('slow');
+   $("#userDiscussionEffect3").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+	
+	
+	
+	$("#userWorkButton1").click(function () {
+   $("#userWorkfirst1").hide();
+   $("#userWorkEffect1").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton1").click(function () {
+   $("#userWorkfirst1").show('slow');
+   $("#userWorkEffect1").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+		$("#userWorkButton2").click(function () {
+   $("#userWorkfirst2").hide();
+   $("#userWorkEffect2").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton2").click(function () {
+   $("#userWorkfirst2").show('slow');
+   $("#userWorkEffect2").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+		$("#userWorkButton3").click(function () {
+   $("#userWorkfirst3").hide();
+   $("#userWorkEffect3").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton3").click(function () {
+   $("#userWorkfirst3").show('slow');
+   $("#userWorkEffect3").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+	
+	
+	$("#userConclusionButton1").click(function () {
+   $("#userConclusionfirst1").hide();
+   $("#userConclusionEffect1").show('slow');
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userConclusionRevertButton1").click(function () {
+   $("#userConclusionfirst1").show('slow');
+   $("#userConclusionEffect1").hide();
+    $("#resizeable4").css('height','100%');      
+    });
+	
+	$("#userFurtherButton1").click(function () {
+   $("#userFurtherfirst1").hide();
+   $("#userFurtherEffect1").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton1").click(function () {
+   $("#userFurtherfirst1").show('slow');
+   $("#userFurtherEffect1").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherButton2").click(function () {
+   $("#userFurtherfirst2").hide();
+   $("#userFurtherEffect2").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton2").click(function () {
+   $("#userFurtherfirst2").show('slow');
+   $("#userFurtherEffect2").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherButton3").click(function () {
+   $("#userFurtherfirst3").hide();
+   $("#userFurtherEffect3").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton3").click(function () {
+   $("#userFurtherfirst3").show('slow');
+   $("#userFurtherEffect3").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	
+	
+$("#revertButton21").click(function () {
+    $("#first21").show('slow');
+    $("#effect21").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton22").click(function () {
+    $("#first22").show('slow');
+    $("#effect22").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton31").click(function () {
+    $("#first31").show('slow');
+    $("#effect31").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton32").click(function () {
+    $("#first32").show('slow');
+    $("#effect32").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton33").click(function () {
+    $("#first33").show('slow');
+    $("#effect33").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton34").click(function () {
+    $("#first34").show('slow');
+    $("#effect34").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton35").click(function () {
+    $("#first35").show('slow');
+    $("#effect35").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton36").click(function () {
+    $("#first36").show('slow');
+    $("#effect36").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton37").click(function () {
+    $("#first37").show('slow');
+    $("#effect37").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton38").click(function () {
+    $("#first38").show('slow');
+    $("#effect38").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton39").click(function () {
+    $("#first39").show('slow');
+    $("#effect39").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton40").click(function () {
+    $("#first40").show('slow');
+    $("#effect40").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	
+	
+	
+	$("#all").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandall").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide();
+	     
+    });	
+	
+	
+		
+$("#all1").click(function () {
+    $("#effect11").hide('fast');
+    $("#effect12").hide('fast');
+	$("#effect13").hide('fast');
+	$("#effect25").hide('fast');
+	$("#effect26").hide('fast');
+	$("#effect27").hide('fast');
+	$("#effect28").hide('fast');
+	$("#effect29").hide('fast');
+	$("#effect30").hide('fast');
+	$("#resizable1").css('height','100%');
+	
+	$("#first11").show('slow');
+    $("#first12").show('slow');
+	$("#first13").show('slow');
+	$("#first25").show('slow');
+	$("#first26").show('slow');
+	$("#first27").show('slow');
+	$("#first28").show('slow');
+	$("#first29").show('slow');
+	$("#first30").show('slow');
+      
+    });
+	
+	$("#expandAll").click(function () {
+    $("#effect11").show('slow');
+    $("#effect12").show('slow');
+	$("#effect13").show('slow');
+	$("#effect25").show('slow');
+	$("#effect26").show('slow');
+	$("#effect27").show('slow');
+	$("#effect28").show('slow');
+	$("#effect29").show('slow');
+	$("#effect30").show('slow');
+	$("#resizable1").css('height','100%');
+	
+	$("#first11").hide('fast');
+    $("#first12").hide('fast');
+	$("#first13").hide('fast');
+	$("#first25").hide('fast');
+	$("#first26").hide('fast');
+	$("#first27").hide('fast');
+	$("#first28").hide('fast');
+	$("#first29").hide('fast');
+	$("#first30").hide('fast');
+      
+    });
+	
+$("#all2").click(function () {
+	
+    $("#effect21").hide('fast');
+    $("#effect22").hide('fast');
+	$("#effect31").hide('fast');
+	$("#effect32").hide('fast');
+	$("#effect33").hide('fast');
+	$("#effect34").hide('fast');
+	$("#effect35").hide('fast');
+	$("#effect36").hide('fast');
+	$("#effect37").hide('fast');
+	$("#effect38").hide('fast');
+	$("#effect39").hide('fast');
+	$("#effect40").hide('fast');
+	  
+	$("#first21").show('slow');
+	$("#first22").show('slow');
+	$("#first31").show('slow');
+	$("#first32").show('slow');
+	$("#first33").show('slow');
+	$("#first34").show('slow');
+	$("#first35").show('slow');
+	$("#first36").show('slow');
+	$("#first37").show('slow');
+	$("#first38").show('slow');
+	$("#first39").show('slow');
+	$("#first40").show('slow');
+	$("#resizable2").css('height','100%');
+	});
+	
+	$("#expandAll2").click(function () {	
+    $("#effect21").show('slow');
+    $("#effect22").show('slow');	
+	$("#effect31").show('slow');
+	$("#effect32").show('slow');
+	$("#effect33").show('slow');
+	$("#effect34").show('slow');
+	$("#effect35").show('slow');
+	$("#effect36").show('slow');
+	$("#effect37").show('slow');
+	$("#effect38").show('slow');
+		  
+	$("#first21").hide('fast');
+	$("#first22").hide('fast');
+	$("#first31").hide('fast');
+	$("#first32").hide('fast');
+	$("#first33").hide('fast');
+	$("#first34").hide('fast');
+	$("#first35").hide('fast');
+	$("#first36").hide('fast');
+	$("#first37").hide('fast');
+	$("#first38").hide('fast');
+	
+	
+	$("#resizable2").css('height','100%');
+	});
+	
+
+	$("#all3").click(function () {
+    $("#userStudyEffect1").hide('fast');
+	$("#userStudyEffect2").hide('fast');
+	$("#userStudyEffect3").hide('fast');
+	
+	$("#resizable3").css('height','100%');    
+	$("#userStudyfirst1").show('slow');
+	$("#userStudyfirst2").show('slow');
+	$("#userStudyfirst3").show('slow');
+    });
+	$("#expand_All3").click(function () {
+    $("#userStudyfirst1").hide();
+	$("#userStudyfirst2").hide();
+	$("#userStudyfirst3").hide();
+	$("#resizable3").css('height','100%');    
+	$("#userStudyEffect1").show('slow');
+	$("#userStudyEffect2").show('slow');
+	$("#userStudyEffect3").show('slow');
+    });
+	
+
+	
+$("#all4").click(function () {
+    $("#userResultEffect1").hide('fast');
+	$("#userResultEffect2").hide('fast');
+	$("#userResultEffect3").hide('fast');
+	$("#userResultEffect4").hide('fast');
+	$("#userResultEffect5").hide('fast');
+	$("#userResultEffect6").hide('fast');
+	$("#userResultEffect7").hide('fast');
+	$("#userResultEffect8").hide('fast');
+	$("#userResultEffect9").hide('fast');
+	$("#userResultEffect10").hide('fast');
+	
+	$("#resizable4").css('height','100%');    
+	$("#userResultfirst1").show('slow');
+	$("#userResultfirst2").show('slow');
+	$("#userResultfirst3").show('slow');
+	$("#userResultfirst4").show('slow');
+	$("#userResultfirst5").show('slow');
+	$("#userResultfirst6").show('slow');
+	$("#userResultfirst7").show('slow');
+	$("#userResultfirst8").show('slow');
+	$("#userResultfirst9").show('slow');
+	$("#userResultfirst10").show('slow');
+    });
+	$("#expand_All4").click(function () {
+    $("#userResultfirst1").hide();
+	$("#userResultfirst2").hide();
+	$("#userResultfirst3").hide();
+	$("#userResultfirst4").hide();
+	$("#userResultfirst5").hide();
+	$("#userResultfirst6").hide();
+	$("#userResultfirst7").hide();
+	$("#userResultfirst8").hide();
+	$("#userResultfirst9").hide();
+	$("#userResultfirst10").hide();
+	$("#resizable4").css('height','100%');    
+	$("#userResultEffect1").show('slow');
+	$("#userResultEffect2").show('slow');
+	$("#userResultEffect3").show('slow');
+	$("#userResultEffect4").show('slow');
+	$("#userResultEffect5").show('slow');
+	$("#userResultEffect6").show('slow');
+	$("#userResultEffect7").show('slow');
+	$("#userResultEffect8").show('slow');
+	$("#userResultEffect9").show('slow');
+	$("#userResultEffect10").show('slow');
+    });
+	
+	
+$("#all5").click(function () {
+    $("#userDiscussionEffect1").hide('fast');
+	$("#userDiscussionEffect2").hide('fast');
+	$("#userDiscussionEffect3").hide('fast');	
+	$("#resizable5").css('height','100%');    
+	$("#userDiscussionfirst1").show('slow');
+	$("#userDiscussionfirst2").show('slow');
+	$("#userDiscussionfirst3").show('slow');	
+    });
+	$("#expand_All5").click(function () {
+    $("#userDiscussionfirst1").hide();
+	$("#userDiscussionfirst2").hide();
+	$("#userDiscussionfirst3").hide();	
+	$("#resizable5").css('height','100%');    
+	$("#userDiscussionEffect1").show('slow');
+	$("#userDiscussionEffect2").show('slow');
+	$("#userDiscussionEffect3").show('slow');
+	
+    });
+	
+	$("#all6").click(function () {
+    $("#userWorkEffect1").hide('fast');
+	$("#userWorkEffect2").hide('fast');
+	$("#userWorkEffect3").hide('fast');	
+	$("#resizable6").css('height','100%');    
+	$("#userWorkfirst1").show('slow');
+	$("#userWorkfirst2").show('slow');
+	$("#userWorkfirst3").show('slow');	
+    });
+	$("#expand_All6").click(function () {
+    $("#userWorkfirst1").hide();
+	$("#userWorkfirst2").hide();
+	$("#userWorkfirst3").hide();	
+	$("#resizable6").css('height','100%');    
+	$("#userWorkEffect1").show('slow');
+	$("#userWorkEffect2").show('slow');
+	$("#userWorkEffect3").show('slow');
+	
+    });
+	
+$("#all7").click(function () {
+    $("#userConclusionEffect1").hide('fast');
+	$("#resizable7").css('height','100%');    
+	$("#userConclusionfirst1").show('slow');
+	
+    });
+	$("#expand_All7").click(function () {
+    $("#userConclusionfirst1").hide();
+	
+	$("#resizable7").css('height','100%');    
+	$("#userConclusionEffect1").show('slow');	
+    });
+	
+
+	$("#all8").click(function () {
+    $("#userFurtherEffect1").hide('fast');
+	$("#userFurtherEffect2").hide('fast');
+	$("#userFurtherEffect3").hide('fast');	
+	$("#resizable8").css('height','100%');    
+	$("#userFurtherfirst1").show('slow');
+	$("#userFurtherfirst2").show('slow');
+	$("#userFurtherfirst3").show('slow');	
+    });
+	$("#expand_All8").click(function () {
+    $("#userFurtherfirst1").hide();
+	$("#userFurtherfirst2").hide();
+	$("#userFurtherfirst3").hide();	
+	$("#resizable8").css('height','100%');    
+	$("#userFurtherEffect1").show('slow');
+	$("#userFurtherEffect2").show('slow');
+	$("#userFurtherEffect3").show('slow');
+	
+    });
+		
+	
+$("#r_date").click(function () {
+    $("#rauthor").hide('fast');	 
+	  $("#rdefault").hide('fast');
+	$("#rdate").show('fast');
+	
+    });
+	
+	$("#r_default").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');	 
+	$("#rdefault").show('fast');	     
+    });
+	
+	
+	$("#r_author").click(function () {    
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rauthor").show('fast');
+    });	
+	
+
+	$("#qw").click(function () {
+   
+	$("#resizable4").css('height','100px');
+    
+	     
+    });
+///////////////////////	/////////////////////// TABS //////////////////////////////////////////////////////////////////////////
+	
+	
+
+	
+
+  });
+
+	$(function() {
+
+		//run the currently selected effect
+		function runEffect(){
+			//get effect type from 
+						$('#first').hide('slow');
+						
+			var selectedEffect = $('#effectTypes').val();
+			
+			//most effect types need no options passed by default
+			var options = {};
+			//check if it's scale, transfer, or size - they need options explicitly set
+			if(selectedEffect == 'scale'){  options = {percent: 100}; }
+			else if(selectedEffect == 'transfer'){ options = { to: "#button", className: 'ui-effects-transfer' }; }
+			else if(selectedEffect == 'size'){ options = { to: {width: 280,height: 185} }; }
+			
+			//run the effect
+			$("#effect").show(selectedEffect,options,500,callback);
+		};
+		
+		//callback function to bring a hidden box back
+		function callback(){
+			$('#first').hide();
+		};
+		
+		//set effect from select menu value
+		$("#button").click(function() {
+		$("#resizeable").css('height','100px');
+			runEffect();
+			return false;
+		});
+		
+		$("#effect").hide();
+	});
+	
+	</script>
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+
+<table width="685" height="80" border="0" align="center" >
+  <tr>
+    <td colspan="4" align="center">&nbsp;</td>
+  </tr>
+  
+ <tr>
+    <td colspan="3" align="center"><span class="style6"><span class="style5">Novel mutations in G protein-coupled receptor gene (P2RY5) in families with autosomal recessive hypotrichosis (LAH3)</span></span></td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+  <tr>
+      <td colspan="3" align="center"><span class="style6">  	
+Zahid Azeem • Musharraf Jelani • Gul Naz • Muhammad Tariq • Naveed Wasif •
+Syed Kamran-ul-Hassan Naqvi • Muhammad Ayub • Masoom Yasinzai • Muhammad Amin-ud-din •
+Abdul Wali • Ghazanfar Ali • Muhammad Salman Chishti • Wasim Ahmad
+</span></td>
+  </tr> <tr>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+
+
+
+
+	
+	<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small"> 
+<p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small">&nbsp;&nbsp;ABSTRACT</p>
+<div id="o_small"><p >Autosomal recessive hypotrichosis (LAH3) is a rare hair disorder characterized by sparse hair on scalp and
+the rest of the body of affected individuals. Recently mutations in a G protein-coupled receptor gene, P2RY5, located at LAH3 locus, have been reported in several families with autosomal recessive hypotrichosis simplex and woolly hair...</p></div></div>
+	<div id="one"></div>
+    <div id="two"></div>
+		    
+
+<div id="abstract" style="display:none; margin-left:auto; margin-right:auto; width:838px; height:100%" >
+
+<p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_abstract" style="width:99%">ABSTRACT</p><div class="ui-widget-content" >
+ <a id="expandall" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+  <div id="resizable" style="overflow:hidden" >
+  <div style="overflow:auto; height:100%">
+
+
+	<div id="first"> <p class="small">Autosomal recessive hypotrichosis (LAH3) is a rare hair disorder characterized by sparse hair on scalp and
+the rest of the body of affected individuals. Recently mutations in a G protein-coupled receptor gene, P2RY5, located at LAH3 locus, have been reported in several families with autosomal recessive hypotrichosis simplex and woolly hair...<a  id="expandButton" style="border:none; text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect" style="border:none"><p class="small">Autosomal recessive hypotrichosis (LAH3) is a rare hair disorder characterized by sparse hair on scalp and the rest of the body of affected individuals. Recently mutations in a G protein-coupled receptor gene, P2RY5, located at LAH3 locus, have been reported in several families with autosomal recessive hypotrichosis simplex and woolly hair. For the present study, 22 Pakistani families with autosomal recessive hypotrichosis were enrolled. Genotyping using microsatellite markers linked to three autosomal recessive forms of hypotrichosis (LAH1, LAH2, LAH3) showed the linkage of 2 families to the LAH2 locus and 14 to the LAH3 locus. The remaining 6 families were not linked to any of the three loci. Families linked to LAH3 locus were further subjected to screening of the P2RY5 gene with direct DNA sequencing. Three previously reported variants c.69insCATG (p.24insHfs52), c.188A > T (p.D63V) and c.565G > A (p.E189K) were observed in eight families. Four novel nonsynonymous sequence variants, c.8G > C (p.S3T), c.36insA (p.D13RfsX16), c.160insA (p.N54TfsX58) and c.436G > A (p.G146R) were found to segregate within six families.
+<a id="revertButton" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p> </div></div></div></div></div>
+
+
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small1" >
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small1" >&nbsp;&nbsp;1. INTRODUCTION</p>
+      <div id="i_small">
+      <p >Autosomal recessive hypotrichosis is a rare form of hair loss characterized by sparse hair on scalp, sparse to absent eyebrows and eyelashes, and sparse axillary and body hair. Affected adult male individuals have normal beard hair <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF">(Rafique et al. 2003</a>; Ali et al. 2007)...</p>	   
+	
+                         <p>In the present study, we performed mutational analysis of P2RY5 gene in 14 Pakistani families linked to the LAH3
+locus on chromosome 13q14.11–q21.32. 
+</p>
+		   
+        </div>
+      </div>
+    
+	
+<div id="introduction" class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_introduction" style="width:99%">1. INTRODUCTION</p><div class="ui-widget-content" >
+ <a id="expandAll" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all1" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+    <div id="resizable1" style="height:100%" >
+  <div style="overflow:auto; height:100%">
+
+  <div style=" padding-top:10px; height:100%"><fieldset id="foottip">
+	  <div id="first11" style="padding-top:10px"><p class="small">Autosomal recessive hypotrichosis is a rare form of hair loss characterized by sparse hair on scalp, sparse to absent eyebrows and eyelashes, and sparse axillary and body hair. Affected adult male individuals have normal beard hair <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF">(Rafique et al. 2003</a>; Ali et al. 2007)...<a id="button11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect11"  >
+                    <p class="small">Autosomal recessive hypotrichosis is a rare form of hair loss characterized by sparse hair on scalp, sparse to absent
+eyebrows and eyelashes, and sparse axillary and body hair. Affected adult male individuals have normal beard hair
+<a href="#footnote_ref8" style="text-decoration:none; color:#0000FF">(Rafique et al. 2003</a>; <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">Ali et al. 2007)</a>. Recently three clinically similar forms of hereditary hypotrichosis LAH1, LAH2 and LAH3, segregating in autosomal recessive fashion, have been mapped on human chromosomes 18q12.1, 3q27.3, and 13q14.11–q21.32, respectively <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF">(Rafique et al. 2003</a>; <a href="#footnote_ref2" style="text-decoration:none; color:#0000FF">Aslam et al. 2004</a>; <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">Wali et al. 2007)</a>. Causative genes for all the three forms have been identified. Mutations in desmoglein-4 (DSG4, MIM 607892) gene have been found to be responsible for causing LAH1 phenotype <a href="#footnote_ref5" style="text-decoration:none; color:#0000FF">(Kljuic et al. 2003</a>; <a href="#footnote_ref7" style="text-decoration:none; color:#0000FF">Rafiq et al. 2004)</a>.<a href="#footnote_ref4" style="text-decoration:none; color:#0000FF"> (Kazantseva et al. 2006)</a> and <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">(Ali et al. 2007)</a> reported deletion mutations in lipase-H (LIPH, MIM 607365) gene, located at LAH2 locus. Most recently <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> and <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a> reported the disruption of a G protein-coupled receptor gene, P2RY5 (MIM 609239), in three Saudi Arabian and six Pakistani families with autosomal recessive hypotrichosis simplex and autosomal recessive woolly hair, respectively.
+<a id="revertButton11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+               
+                  <div >
+                  <p class="small">In the present study, we performed mutational analysis of P2RY5 gene in 14 Pakistani families linked to the LAH3
+locus on chromosome 13q14.11–q21.32. 
+</p>
+                  </div></fieldset>
+  </div>
+  </div></div></div>
+
+</div>
+	
+	
+	
+	
+	
+	
+	
+	<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small2">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small2" >2. MATERIALS AND METHODS</p>
+     
+      <div id="e_small"><h2 style="font-size:16px"><strong>2.1 Human subjects </strong></h2>     
+       <p >The study was approved by the Institutional Review Board (IRB) of Quaid-i-Azam University, Islamabad, Pakistan. Informed consent was obtained from all family members who participated in the study...</p> <h2 style="font-size:16px"><strong>2.2 Extraction of genomic DNA and genotyping</strong></h2>  	
+	<p>Genomic DNA was isolated from peripheral blood following a standard protocol and diluted to 40 ng/_l for amplification by polymerase chain reaction (PCR)...</p>
+		<p >All the 22 families were tested for linkage using microsatellite markers flanking underlying genes for the three autosomal recessive forms of hypotrichosis...</p>
+		<h2 style="font-size:16px"><b>2.2 Sequencing P2RY5</b></h2>
+		
+  <p>Three sets of overlapping primers were used to amplify 1,032 bp coding sequence of the P2RY5 gene in two affected members and one normal member of each of the 14 families showing linkage to LAH3 locus on chromosome 13q14.11–q21.32...</p>
+	</div>
+      </div>
+
+
+<div id="extension" class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+ <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_extension" style="width:99%">2. MATERIALS AND METHODS</p><div class="ui-widget-content" >
+<a id="expandAll2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all2" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div id="resizable2" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<div style="overflow:auto; height:100%">
+  <div style="padding-top:10px;height:100%"><fieldset id="foottip">
+	<h2 style="font-size:16px"><strong>2.1 Human subjects </strong></h2>     
+          <div id="first21"  ><p class="small">The study was approved by the Institutional Review Board (IRB) of Quaid-i-Azam University, Islamabad, Pakistan. Informed consent was obtained from all family members who participated in the study...<a  id="button21" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+          <div id="effect21" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The study was approved by the Institutional Review Board (IRB) of Quaid-i-Azam University, Islamabad, Pakistan. Informed consent was obtained from all family members who participated in the study. For this study 22 unrelated consanguineous Pakistani families (HPT-1 to HPT-22), demonstrating autosomal recessive form of hypotrichosis, from different regions of Pakistan were studied. In all, there were 117 affected and 141 unaffected individuals in the 22 families. Scalp skin biopsy sample was provided by an affected individual IV-4 of family HPT-15 <a  id="drag" style="text-decoration:none; cursor:pointer; color:#0000FF;">(Fig. 1)</a>.<a id="revertButton21" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a>
+             </p>
+          </div>
+		  
+		<h2 style="font-size:16px"><strong>2.2 Extraction of genomic DNA and genotyping</strong></h2>     
+		  
+          <div id="first22">
+            <p class="small">Genomic DNA was isolated from peripheral blood following a standard protocol and diluted to 40 ng/_l for amplification by polymerase chain reaction (PCR)...<a  id="button22" class="ui-state-default ui-corner-all" style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect22" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Genomic DNA was isolated from peripheral blood following a standard protocol and diluted to 40 ng/_l for amplification by polymerase chain reaction (PCR). The amplification of microsatellite markers was performed according to standard procedures <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">(Ali et al. 2007)</a>. PCR products were resolved on 8% non-denaturing polyacrylamide gel, stained with ethidium bromide and genotypes were assigned by visual inspection.<a id="revertButton22" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+		  
+		  
+		  
+		  
+		  
+		  
+          <div id="first31">
+            <p class="small">All the 22 families were tested for linkage using microsatellite markers flanking underlying genes for the three autosomal recessive forms of hypotrichosis...<a  id="button31" class="ui-state-default ui-corner-all" style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect31" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">All the 22 families were tested for linkage using microsatellite markers flanking underlying genes for the three autosomal recessive forms of hypotrichosis. This included DSG4 gene at LAH1 locus on chromosome 18q21.1 (D18S877, D18S965, D18S847, D18S36, D18S456, D18S536); LIPH gene at LAH2 locus on chromosome 3q27.2 (D3S2314, D3S1618, D3S3583, D3S3592, D3S1530) and P2RY5 gene at LAH3 locus on chromosome 13q14.11–q21.32 (D13S1312, D13S161, D13S153, D13S273, D13S1325, D13S256).<a id="revertButton31" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <h2 style="font-size:16px"><b>2.2 Sequencing P2RY5</b></h2>
+          <div id="first32">
+            <p class="small">Three sets of overlapping primers were used to amplify 1,032 bp coding sequence of the P2RY5 gene in two affected members and one normal member of each of the 14 families showing linkage to LAH3 locus on chromosome 13q14.11–q21.32...<a  id="button32" class="ui-state-default ui-corner-all" style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect32" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Three sets of overlapping primers were used to amplify 1,032 bp coding sequence of the P2RY5 gene in two affected members and one normal member of each of the 14 families showing linkage to LAH3 locus on chromosome 13q14.11–q21.32. The primer sequences and amplification conditions were different from those reported earlier<a href="#footnote_ref6" style="text-decoration:none; color:#0000FF"> (Pasternack et al. 2008</a>;<a href="#footnote_ref9" style="text-decoration:none; color:#0000FF"> Shimomura et al. 2008)</a> and are available on request. DNA sequencing was performed with Big Dye Terminator v3.1 Cycle Sequencing Kit, together with an ABI Prism 310 Genetic Analyzer (Applera, Foster City, CA, USA). Sequence variants were identified via Bioedit sequence alignment editor, version 6.0.7. When a potentially functional sequence variant was found, DNA samples from all other family members were sequenced for the same variant.<a id="revertButton32" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div></fieldset>
+</div></div></div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+	
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small4">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small4">3. RESULT</p>
+ <div id="c_small">    <h2 style="font-size:16px"><strong>3.1 Clinical Findings</strong></h2>
+<p >Several affected and unaffected individuals of the 22 hypotrichosis families underwent examination at local government hospitals...</p>
+<p >Scalp skin biopsy from an affected individual (IV-4) of family HPT-15 revealed the complete absence of normal
+hair follicle structures...</p><h2 style="font-size:16px"><strong>3.2 Genotyping and mutation analysis</strong></h2>	
+
+<p >Genotyping was performed using highly polymorphic microsatellite markers linked to DSG4 gene on chromosome 18q12.1, LIPH gene on chromosome 3q27.3, and P2RY5 gene on chromosome 13q14-21. Of the 22 families tested for linkage or exclusion, 14 families showed linkage to P2RY5 and 2 families to LIPH gene. The six other families failed to establish linkages to known loci.</p>
+<p>The entire coding and flanking sequences of the P2RY5 gene were then directly sequenced in two affected and one
+unaffected individual from each of the 14 families linked to LAH3 locus...</p>
+<p >To ensure that the four novel mutations identified in the present study do not represent neutral polymorphisms in this population, a panel of 150 unrelated unaffected individuals of Pakistani origin was screened for the mutations. However, the mutations were not identified in any individual outside the respective families. </p>
+
+
+
+
+</div></div>
+
+
+
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="conclusion">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_conclusion" style="width:99%">3. RESULT</p><div class="ui-widget-content" >
+   <a id="expand_All4" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all4" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a><div id="resizable4" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px;  padding: 5px 5px 5px 5px;">
+<div style="overflow:auto; height:100%">
+  <div style="padding-top:10px; height:100%"><fieldset id="foottip">
+   <h2 style="font-size:16px"><strong>3.1 Clinical Findings</strong></h2>
+	
+				
+                  <div id="userResultfirst1" ><p class="small">Several affected and unaffected individuals of the 22 hypotrichosis families underwent examination at local government hospitals...<a id="userResultButton1" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+	                
+   <div id="userResultEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+Several affected and unaffected individuals of the 22 hypotrichosis families underwent examination at local government hospitals. The affected individuals <a  id="drag1" style="text-decoration:none; cursor:pointer; color:#0000FF;">(Fig. 2) </a>showed typical features of hereditary hypotrichosis including sparse or absent scalp hair, sparse eyebrows and eyelashes, sparse axillary and body hair. Affected adult males have normal beard hair. At birth, hairs were present on scalp, but regrew sparsely after ritual shaving, which is usually performed a week after birth. Teeth, nails and sweating were normal in all affected individuals. Heterozygous carrier individuals had normal hair, and were clinically indistinguishable from genotypically unaffected individuals.<div><img src="images/BioChem_fig1.png" height="200" width="200" alt="Figure1" title="Figure1" /></div> <a id="userResultRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		  
+	
+<div id="userResultfirst2" ><p class="small">Scalp skin biopsy from an affected individual (IV-4) of family HPT-15 revealed the complete absence of normal
+hair follicle structures...<a id="userResultButton2" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+Scalp skin biopsy from an affected individual (IV-4) of family HPT-15 revealed the complete absence of normal hair follicle structures  <a  id="drag2" style="text-decoration:none; cursor:pointer; color:#0000FF;">(Fig. 2c)</a>. These structures were replaced by comedo-like remnants hair follicle. The remnants of the hair follicle infundibulum undergo hyperkeratinization. Despite the disintegration of the hair follicles, the sebaceous glands appear morphologically normal but lost their connections with the remnants of the hair follicle infundibulum.
+<a id="userResultRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+<h2 style="font-size:16px"><strong>3.2 Genotyping and mutation analysis</strong></h2>	
+
+		
+
+<div><p class="small">Genotyping was performed using highly polymorphic microsatellite markers linked to DSG4 gene on chromosome 18q12.1, LIPH gene on chromosome 3q27.3, and P2RY5 gene on chromosome 13q14-21. Of the 22 families tested for linkage or exclusion, 14 families showed linkage to P2RY5 and 2 families to LIPH gene. The six other families failed to establish linkages to known loci.</p></div>
+
+<div id="userResultfirst3" ><p class="small">The entire coding and flanking sequences of the P2RY5 gene were then directly sequenced in two affected and one
+unaffected individual from each of the 14 families linked to LAH3 locus...<a id="userResultButton3" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+The entire coding and flanking sequences of the P2RY5 gene were then directly sequenced in two affected and one
+unaffected individual from each of the 14 families linked to LAH3 locus. All the 14 families were positive for potentially functional sequence variants  <a  id="drag4" style="text-decoration:none; cursor:pointer; color:#0000FF;">(Table 1)</a>. Eight families (HPT-4, HPT-7, HPT-8, HPT-9, HPT-11, HPT-17, HPT-19, HPT-21) had previously published variants, c.69insCATG (p.24insHfsX52), c.188A > T (p.D63V), c.565G > A (p.E189K). Six other families (HPT-1, HPT-2, HPT-5, HPT-13, HPT-15, HPT-22) possessed novel sequence variants <a  id="drag3" style="text-decoration:none; cursor:pointer; color:#0000FF;"> (Fig. 3</a>;  <a  id="drag5" style="text-decoration:none; cursor:pointer; color:#0000FF;">Table 1)</a>. In family HPT-13, sequence analysis </p><div><img src="images/BioChem_fig2.png" height="200" width="200" alt="Figure2" title="Figure2" /><br /><img src="images/BioChem_table1.png" height="120" width="200" alt="Table1" title="Table1" /><br /><img src="images/BioChem_fig3.png" height="200" width="200" alt="Figure3" title="Figure3" /></div><p class="small">detected an insertion of a single nucleotide A at nucleotide position 36 (c.36insA) leading to a frameshift and premature termination codon 8 bp (p.D13RfsX16) downstream. In family HPT-15, insertion of a nucleotide A has been detected at nucleotide position 160 (c.160insA) leading to a frameshift and premature termination codon 10 bp (p.N54TfsX58) downstream in the gene. In three families (HPT-1, HPT-2 and HPT-5), a single homozygous base pair substitution of G to A was found at nucleotide position 436 (c.436G > A), resulting in glycine to arginine amino acid substitution at codon 146 (p.G146R). One family, HPT-22, had a G to C transition at nucleotide position 8 (c.8G > C), resulting in the replacement of serine with threonine (p.S3T). The mutations detected were present in the heterozygous state in obligate heterozygous carriers within the respective families. The four novel and three recurrent mutations reported here segregate with the disease in the respective families. 
+<a id="userResultRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+
+ 
+ <div><p class="small">To ensure that the four novel mutations identified in the present study do not represent neutral polymorphisms in this population, a panel of 150 unrelated unaffected individuals of Pakistani origin was screened for the mutations. However, the mutations were not identified in any individual outside the respective families. </p></div>
+</fieldset> 
+</div> </div>
+ </div></div></div>
+ 
+ 
+ <div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small6">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small6" >4. DISCUSSION</p>
+      <div id="d_small"><p>In the present study, 14 of the 22 families with autosomal recessive hypotrichosis showed linkage to LAH3 locus on
+chromosome 13q14.11–q21.32...</p>
+  <p >Two recent reports by <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> and <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a>have shown the disruption of a
+G protein coupled-receptor gene, P2RY5, located at LAH3 locus, in several Saudi Arabian and Pakistani families with autsomal recessive hypotrichosis simplex and autosomal recessive woolly hair, respectively...</p>   
+	<p >The P2RY5 gene encodes 344 amino acids of P2Y5 protein<a href="#footnote_ref3" style="text-decoration:none; color:#0000FF"> (Herzog et al. 1996)</a>. This contains four potential extracellular domains, four cytoplasmic domains and seven predicted hydrophobic transmembrane regions (http://au.expasy.org/uniprot/P43657)...</p>	 
+	  </div>
+</div>
+ 
+ 
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="discusion">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_discusion" style="width:99%">4. DISCUSSION</p> <div class="ui-widget-content" >
+ <a id="expand_All5" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all5" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a><div id="resizable5" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; padding: 5px 5px 5px 5px;">
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">     
+		  <fieldset id="foottip">
+			<div id="userDiscussionfirst1" ><p class="small">In the present study, 14 of the 22 families with autosomal recessive hypotrichosis showed linkage to LAH3 locus on
+chromosome 13q14.11–q21.32...<a id="userDiscussionButton1" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userDiscussionEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">
+In the present study, 14 of the 22 families with autosomal recessive hypotrichosis showed linkage to LAH3 locus on chromosome 13q14.11–q21.32. Affected individuals of all the 22 families, presented here, and those reported earlier for mapping LAH1, LAH2, LAH3 and hypotrichosis simplex loci <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF">(Rafique et al. 2003</a>;<a href="#footnote_ref2" style="text-decoration:none; color:#0000FF"> Aslam et al. 2004</a>; <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">Wali et al. 2007</a>; <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">Pasternack et al. 2008)</a> have common clinical features. The woolly hair in the affected individuals of the families, reported by <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a>, has not been observed in any of these families.
+<a id="userDiscussionRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+
+
+<div id="userDiscussionfirst2" ><p class="small">Two recent reports by <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> and <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a>have shown the disruption of a
+G protein coupled-receptor gene, P2RY5, located at LAH3 locus, in several Saudi Arabian and Pakistani families with autsomal recessive hypotrichosis simplex and autosomal recessive woolly hair, respectively...<a id="userDiscussionButton2" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userDiscussionEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">
+Two recent reports by <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> and <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a> have shown the disruption of a G protein coupled-receptor gene, P2RY5, located at LAH3 locus, in several Saudi Arabian and Pakistani families with autsomal recessive hypotrichosis simplex and autosomal recessive woolly hair, respectively. Sequence analysis of the P2RY5 gene in 14 Pakistani families, linked to LAH3 locus, revealed four novel (p.S3T, p.D13RfsX16, p.N54TfsX58, p.G146R) and three previously described mutations (p.24insHfsX52, p.D63V, p.E189K). 
+<a id="userDiscussionRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+
+<div id="userDiscussionfirst3" ><p class="small">The P2RY5 gene encodes 344 amino acids of P2Y5 protein<a href="#footnote_ref3" style="text-decoration:none; color:#0000FF"> (Herzog et al. 1996)</a>. This contains four potential extracellular domains, four cytoplasmic domains and seven predicted hydrophobic transmembrane regions (http://au.expasy.org/uniprot/P43657)...<a id="userDiscussionButton3" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userDiscussionEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small"> The P2RY5 gene encodes 344 amino acids of P2Y5 protein <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Herzog et al. 1996)</a>. This contains four potential extracellular domains, four cytoplasmic domains and seven predicted hydrophobic transmembrane regions (http://au.expasy.org/uniprot/P43657). Four novel mutations (p.S3T, p.D13RfsX16, p.N54TfsX58, p.G146R), identified in the present study, are located in the first extracellular domain (amino acids 1–19), the first cytoplasmic domain (amino acids 47–55) and fourth transmembrane domain (amino acids 134–154). Two frameshift mutations p.D13RfsX16 and p.N54TfsX58 result in 15 and 57 amino acids truncated P2Y5 protein, respectively. <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> have shown that, in contrast to wild-type P2Y5, which co-localized at the plasma membrane with cadherins, truncated P2Y5 encoded by mutated P2RY5 gene accumulate in the endoplasmic reticulum, suggesting a loss-of-function effect. The two missense mutations p.S3T and p.G146R, located in first extracellular and fourth transmembrane domains, respectively would probably affect the binding of P2Y5 with its ligand lysophosphatidic acid. Using several in vitro assays <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Pasternack et al. 2008)</a> have shown that LPA, the product of lipase H (LIPH),interacts with P2Y5 to control the growth of hair. Expression of P2RY5 in suprabasal layers of the epidermis and both Henle’s and Huxley’s layers of inner root sheaths (IRS) of hair follicle <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Shimomura et al. 2008)</a> suggest that mutations in the P2RY5 gene probably disrupt the structure of IRS of hair follicles.
+<a id="userDiscussionRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+</fieldset>
+              </div></div>
+            </div>
+          </div>
+ </div>
+
+
+
+ 
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small5">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small5" >5. REFERENCES</p>
+      <div id="r_small"><ol style="padding-left:3em;">
+				<li>
+				Ali G, Chishti MS, Raza SI, John P, Ahmad W (2007) A mutation in the lipase H (LIPH) gene underlie autosomal recessive hypotrichosis. Hum Genet 121:319–325
+</li><li>
+
+
+Aslam M, Chahrour MH, Razzaq A, Haque S, Yan K, Leal SM, Ahmad W (2004) A novel locus for autosomal recessive form of hypotrichosis maps to chromosome 3q26.33-q27.3. J Med Genet 41:849–852
+
+</li><li>
+
+Herzog H, Darby K, Hort YJ, Shine J (1996) Intron 17 of the human retinoblastoma susceptibility gene encodes an actively transcribed G protein-coupled receptor gene. Genome Res 6:858–861
+
+</li><li>
+
+Kazantseva A, Goltsov A, Zinchenko R, Grigorenko AP, Abrukova AV, Moliaka YK, Kirillov AG, Guo Z, Lyle S, Ginter EK, Rogaev EI (2006) Human hair growth deWciency is linked to a genetic defect in the phospholipase gene LIPH. Science 314:982–985
+
+</li><li>
+
+Kljuic A, Bazzi H, Sundberg JP, Martinez-Mir A, O’Shaughnessy R, Mahoney MG, Levy M, Montagutelli X, Ahmad W, Aita VM, Gordon D, Uitto J, Whiting D, Ott J, Fischer S, Gilliam TC, Jahoda CA, Morris RJ, Panteleyev AA, Nguyen VT, Christiano AM (2003) Desmoglein 4 in hair follicle differentiation and epidermal adhesion: evidence from inherited hypotrichosis and acquired pemphigus vulgaris. Cell 113:249–260
+
+</li><li>
+
+Pasternack SM, von Kügelgen I, Aboud KA, Lee YA, Rüschendorf F, Voss K, Hillmer AM, Molderings GJ, Franz T, Ramirez A, Nürnberg P, Nöthen MM, Betz RC (2008) G protein-coupled receptor P2Y5 and its ligand LPA are involved in maintenance of human hair growth. Nat Genet 40:329–334
+
+</li><li>
+
+Rafiq MA, Ansar M, Mahmood S, Haque S, Faiyaz-ul-Haque M, Leal SM, Ahmad W (2004) A recurrent intragenic deletion mutation in DSG4 gene in three Pakistani families with autosomal recessive hypotrichosis. J Invest Dermatol 123:247–248
+
+</li><li>
+
+Rafique MA, Ansar M, Jamal SM, Malik S, Sohail M, Faiyaz- Ul-Haque M, Haque S, Leal SM, Ahmad W (2003) A locus for hereditary hypotrichosis localized to human chromosome 18q21.1. Eur J Hum Genet 11:623–628
+
+</li><li>
+
+
+Shimomura Y, Wajid M, Ishii Y, Shapiro L, Petukhova L, Gordon D, Christiano AM (2008) Disruption of P2RY5, an orphan G protein-coupled receptor, underlies autosomal recessive woolly hair. Nat Genet 40:335–339
+</li><li>
+
+
+Wali A, Chishti MS, Ayub M, Yasinzai M, Kafaitullah, Ali G, John P, Ahmad W (2007) Localization of a novel autosomal recessive hypotrichosis locu  (LAH3) to chromosome 13q14.11-q21.32.Clin Genet 72:23–29
+</li>					
+				</ol><br/>
+      </div>
+</div>
+    
+
+<div class="thelanguage" id="reference" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+<p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_reference" style="width:99%">5. REFERENCES</p><div class="ui-widget-content" >
+ <a id="r_default" style="cursor:pointer; font-size:9px;text-decoration:none;"	>Default</a>&nbsp;&nbsp;
+	  <a id="r_date" style="cursor:pointer;  font-size:9px;text-decoration:none;">By Date of Publication</a>&nbsp;&nbsp;
+	  <a id="r_author" style="cursor:pointer; font-size:9px; text-decoration:none;  ">By Author Name</a>
+	  <div id="resizable10" style="overflow:hidden;  font:Arial, Helvetica, sans-serif; font-size:12px;  padding: 5px 5px 5px 5px; ">
+  <div style="overflow:auto; height:100%; padding:2px;" id="rdefault">           
+				
+				<ol style="padding-left:3em;">
+					<li>
+				Ali G, Chishti MS, Raza SI, John P, Ahmad W (2007) A mutation in the lipase H (LIPH) gene underlie autosomal recessive hypotrichosis. Hum Genet 121:319–325
+</li><li>
+
+
+Aslam M, Chahrour MH, Razzaq A, Haque S, Yan K, Leal SM, Ahmad W (2004) A novel locus for autosomal recessive form of hypotrichosis maps to chromosome 3q26.33-q27.3. J Med Genet 41:849–852
+
+</li><li>
+
+Herzog H, Darby K, Hort YJ, Shine J (1996) Intron 17 of the human retinoblastoma susceptibility gene encodes an actively transcribed G protein-coupled receptor gene. Genome Res 6:858–861
+
+</li><li>
+
+Kazantseva A, Goltsov A, Zinchenko R, Grigorenko AP, Abrukova AV, Moliaka YK, Kirillov AG, Guo Z, Lyle S, Ginter EK, Rogaev EI (2006) Human hair growth deWciency is linked to a genetic defect in the phospholipase gene LIPH. Science 314:982–985
+
+</li><li>
+
+Kljuic A, Bazzi H, Sundberg JP, Martinez-Mir A, O’Shaughnessy R, Mahoney MG, Levy M, Montagutelli X, Ahmad W, Aita VM, Gordon D, Uitto J, Whiting D, Ott J, Fischer S, Gilliam TC, Jahoda CA, Morris RJ, Panteleyev AA, Nguyen VT, Christiano AM (2003) Desmoglein 4 in hair follicle differentiation and epidermal adhesion: evidence from inherited hypotrichosis and acquired pemphigus vulgaris. Cell 113:249–260
+
+</li><li>
+
+Pasternack SM, von Kügelgen I, Aboud KA, Lee YA, Rüschendorf F, Voss K, Hillmer AM, Molderings GJ, Franz T, Ramirez A, Nürnberg P, Nöthen MM, Betz RC (2008) G protein-coupled receptor P2Y5 and its ligand LPA are involved in maintenance of human hair growth. Nat Genet 40:329–334
+
+</li><li>
+
+Rafiq MA, Ansar M, Mahmood S, Haque S, Faiyaz-ul-Haque M, Leal SM, Ahmad W (2004) A recurrent intragenic deletion mutation in DSG4 gene in three Pakistani families with autosomal recessive hypotrichosis. J Invest Dermatol 123:247–248
+
+</li><li>
+
+Rafique MA, Ansar M, Jamal SM, Malik S, Sohail M, Faiyaz- Ul-Haque M, Haque S, Leal SM, Ahmad W (2003) A locus for hereditary hypotrichosis localized to human chromosome 18q21.1. Eur J Hum Genet 11:623–628
+
+</li><li>
+
+
+Shimomura Y, Wajid M, Ishii Y, Shapiro L, Petukhova L, Gordon D, Christiano AM (2008) Disruption of P2RY5, an orphan G protein-coupled receptor, underlies autosomal recessive woolly hair. Nat Genet 40:335–339
+</li><li>
+
+
+Wali A, Chishti MS, Ayub M, Yasinzai M, Kafaitullah, Ali G, John P, Ahmad W (2007) Localization of a novel autosomal recessive hypotrichosis locu  (LAH3) to chromosome 13q14.11-q21.32.Clin Genet 72:23–29
+</li>					
+				</ol>
+							
+            </div>
+              
+            <div style="overflow:auto; height:100%; padding:2px;" id="rdate">
+   
+				
+				<ol style="padding-left:3em;">
+					<li>
+
+
+Pasternack SM, von Kügelgen I, Aboud KA, Lee YA, Rüschendorf F, Voss K, Hillmer AM, Molderings GJ, Franz T, Ramirez A, Nürnberg P, Nöthen MM, Betz RC <b>(2008)</b> G protein-coupled receptor P2Y5 and its ligand LPA are involved in maintenance of human hair growth. Nat Genet 40:329–334
+
+</li><li>
+Shimomura Y, Wajid M, Ishii Y, Shapiro L, Petukhova L, Gordon D, Christiano AM  <b>(2008)</b> Disruption of P2RY5, an orphan G protein-coupled receptor, underlies autosomal recessive woolly hair. Nat Genet 40:335–339
+</li><li>
+
+Ali G, Chishti MS, Raza SI, John P, Ahmad W  <b>(2007)</b> A mutation in the lipase H (LIPH) gene underlie autosomal recessive hypotrichosis. Hum Genet 121:319–325
+</li><li>
+Wali A, Chishti MS, Ayub M, Yasinzai M, Kafaitullah, Ali G, John P, Ahmad W  <b>(2007) </b>Localization of a novel autosomal recessive hypotrichosis locu  (LAH3) to chromosome 13q14.11-q21.32.Clin Genet 72:23–29
+</li><li>
+
+Kazantseva A, Goltsov A, Zinchenko R, Grigorenko AP, Abrukova AV, Moliaka YK, Kirillov AG, Guo Z, Lyle S, Ginter EK, Rogaev EI  <b>(2006)</b> Human hair growth deWciency is linked to a genetic defect in the phospholipase gene LIPH. Science 314:982–985
+
+</li><li>
+Aslam M, Chahrour MH, Razzaq A, Haque S, Yan K, Leal SM, Ahmad W  <b>(2004)</b> A novel locus for autosomal recessive form of hypotrichosis maps to chromosome 3q26.33-q27.3. J Med Genet 41:849–852
+</li><li>
+
+Rafiq MA, Ansar M, Mahmood S, Haque S, Faiyaz-ul-Haque M, Leal SM, Ahmad W  <b>(2004)</b> A recurrent intragenic deletion mutation in DSG4 gene in three Pakistani families with autosomal recessive hypotrichosis. J Invest Dermatol 123:247–248
+
+</li><li>
+
+Kljuic A, Bazzi H, Sundberg JP, Martinez-Mir A, O’Shaughnessy R, Mahoney MG, Levy M, Montagutelli X, Ahmad W, Aita VM, Gordon D, Uitto J, Whiting D, Ott J, Fischer S, Gilliam TC, Jahoda CA, Morris RJ, Panteleyev AA, Nguyen VT, Christiano AM  <b>(2003)</b> Desmoglein 4 in hair follicle differentiation and epidermal adhesion: evidence from inherited hypotrichosis and acquired pemphigus vulgaris. Cell 113:249–260
+</li><li>
+
+Rafique MA, Ansar M, Jamal SM, Malik S, Sohail M, Faiyaz- Ul-Haque M, Haque S, Leal SM, Ahmad W  <b>(2003) </b>A locus for hereditary hypotrichosis localized to human chromosome 18q21.1. Eur J Hum Genet 11:623–628
+
+</li><li>
+Herzog H, Darby K, Hort YJ, Shine J  <b>(1996)</b> Intron 17 of the human retinoblastoma susceptibility gene encodes an actively transcribed G protein-coupled receptor gene. Genome Res 6:858–861
+</li>
+
+				</ol>								
+            </div>
+        
+            <div style="overflow:auto; height:100%; padding:2px;" id="rauthor">
+               
+				
+				<ol style="padding-left:3em;">
+				<li>
+			 <b>	Ali G, Chishti MS, Raza SI, John P, Ahmad W </b>(2007) A mutation in the lipase H (LIPH) gene underlie autosomal recessive hypotrichosis. Hum Genet 121:319–325
+</li><li>
+
+ <b>
+Aslam M, Chahrour MH, Razzaq A, Haque S, Yan K, Leal SM, Ahmad W </b>(2004) A novel locus for autosomal recessive form of hypotrichosis maps to chromosome 3q26.33-q27.3. J Med Genet 41:849–852
+
+</li><li>
+ <b>
+Herzog H, Darby K, Hort YJ, Shine J </b>(1996) Intron 17 of the human retinoblastoma susceptibility gene encodes an actively transcribed G protein-coupled receptor gene. Genome Res 6:858–861
+
+</li><li>
+ <b>
+Kazantseva A, Goltsov A, Zinchenko R, Grigorenko AP, Abrukova AV, Moliaka YK, Kirillov AG, Guo Z, Lyle S, Ginter EK, Rogaev EI </b>(2006) Human hair growth deWciency is linked to a genetic defect in the phospholipase gene LIPH. Science 314:982–985
+
+</li><li>
+ <b>
+Kljuic A, Bazzi H, Sundberg JP, Martinez-Mir A, O’Shaughnessy R, Mahoney MG, Levy M, Montagutelli X, Ahmad W, Aita VM, Gordon D, Uitto J, Whiting D, Ott J, Fischer S, Gilliam TC, Jahoda CA, Morris RJ, Panteleyev AA, Nguyen VT, Christiano AM </b>(2003) Desmoglein 4 in hair follicle differentiation and epidermal adhesion: evidence from inherited hypotrichosis and acquired pemphigus vulgaris. Cell 113:249–260
+
+</li><li>
+ <b>
+Pasternack SM, von Kügelgen I, Aboud KA, Lee YA, Rüschendorf F, Voss K, Hillmer AM, Molderings GJ, Franz T, Ramirez A, Nürnberg P, Nöthen MM, Betz RC </b>(2008) G protein-coupled receptor P2Y5 and its ligand LPA are involved in maintenance of human hair growth. Nat Genet 40:329–334
+
+</li><li>
+ <b>
+Rafiq MA, Ansar M, Mahmood S, Haque S, Faiyaz-ul-Haque M, Leal SM, Ahmad W </b>(2004) A recurrent intragenic deletion mutation in DSG4 gene in three Pakistani families with autosomal recessive hypotrichosis. J Invest Dermatol 123:247–248
+
+</li><li>
+ <b>
+Rafique MA, Ansar M, Jamal SM, Malik S, Sohail M, Faiyaz- Ul-Haque M, Haque S, Leal SM, Ahmad W </b>(2003) A locus for hereditary hypotrichosis localized to human chromosome 18q21.1. Eur J Hum Genet 11:623–628
+
+</li><li>
+
+ <b>
+Shimomura Y, Wajid M, Ishii Y, Shapiro L, Petukhova L, Gordon D, Christiano AM </b>(2008) Disruption of P2RY5, an orphan G protein-coupled receptor, underlies autosomal recessive woolly hair. Nat Genet 40:335–339
+</li><li>
+
+ <b>
+Wali A, Chishti MS, Ayub M, Yasinzai M, Kafaitullah, Ali G, John P, Ahmad W </b>(2007) Localization of a novel autosomal recessive hypotrichosis locu  (LAH3) to chromosome 13q14.11-q21.32.Clin Genet 72:23–29
+</li>					
+				</ol>							  
+            </div>
+</div></div></div>
+
+
+
+
+
+
+ 
+	
+  
+<! refrence sections>
+       <div id="footnote_ref1" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Ali G, Chishti MS, Raza SI, John P, Ahmad W<br/>
+            <strong> Title:</strong>A mutation in the lipase H (LIPH) gene underlie autosomal recessive hypotrichosis. <br />
+          Hum Genet 121:319–325</div>
+          <div id="footnote_ref2" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Aslam M, Chahrour MH, Razzaq A, Haque S, Yan K, Leal SM, Ahmad W <br />
+            <strong> Title:</strong>A novel locus for autosomal recessive form of hypotrichosis maps to chromosome 3q26.33-q27.3.<br />
+            <i>J Med Genet 41:849–852</i></div>
+          <div id="footnote_ref3" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Herzog H, Darby K, Hort YJ, Shine J<br/>
+            <strong> Title:</strong>Intron 17 of the human retinoblastoma susceptibility gene encodes an actively transcribed G protein-coupled receptor gene.<br />
+            Genome Res 6:858–861</div>		
+			
+			
+			
+          <div id="footnote_ref4" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Kazantseva A, Goltsov A, Zinchenko R, Grigorenko AP, Abrukova AV, Moliaka YK, Kirillov AG, Guo Z, Lyle S, Ginter EK, Rogaev EI <br/>
+            <strong> Title:</strong>Human hair growth deWciency is linked to a genetic defect in the phospholipase gene LIPH.<br />
+            Science 314:982–985</div>
+          <div id="footnote_ref5" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Kljuic A, Bazzi H, Sundberg JP, Martinez-Mir A, O’Shaughnessy R, Mahoney MG, Levy M, Montagutelli X, Ahmad W, Aita VM, Gordon D, Uitto J, Whiting D, Ott J, Fischer S, Gilliam TC, Jahoda CA, Morris RJ, Panteleyev AA, Nguyen VT, Christiano AM<br/>
+            <strong> Title:</strong>Desmoglein 4 in hair follicle differentiation and epidermal adhesion: evidence from inherited hypotrichosis and acquired pemphigus vulgaris.<br />
+            Cell 113:249–260</div>
+			
+			
+			
+          <div id="footnote_ref6" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Pasternack SM, von Kügelgen I, Aboud KA, Lee YA, Rüschendorf F, Voss K, Hillmer AM, Molderings GJ, Franz T, Ramirez A, Nürnberg P, Nöthen MM, Betz RC<br/>
+            <strong> Title:</strong>G protein-coupled receptor P2Y5 and its ligand LPA are involved in maintenance of human hair growth. <br />
+            Nat Genet 40:329–334</div>
+          <div id="footnote_ref7" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Rafiq MA, Ansar M, Mahmood S, Haque S, Faiyaz-ul-Haque M, Leal SM, Ahmad W <br/>
+            <strong> Title:</strong>A recurrent intragenic deletion mutation in DSG4 gene in three Pakistani families with autosomal recessive hypotrichosis. <br />
+            J Invest Dermatol 123:247–248</div>
+			
+			
+          <div id="footnote_ref8" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Rafique MA, Ansar M, Jamal SM, Malik S, Sohail M, Faiyaz- Ul-Haque M, Haque S, Leal SM, Ahmad W <br/>
+            <strong> Title:</strong>A locus for hereditary hypotrichosis localized to human chromosome 18q21.1.<br />
+            Eur J Hum Genet 11:623–628</div>
+          <div id="footnote_ref9" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Shimomura Y, Wajid M, Ishii Y, Shapiro L, Petukhova L, Gordon D, Christiano AM<br/>
+            <strong> Title:</strong>Disruption of P2RY5, an orphan G protein-coupled receptor, underlies autosomal recessive woolly hair.<br />
+            Nat Genet 40:335–339</div>
+          <div id="footnote_ref10" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Wali A, Chishti MS, Ayub M, Yasinzai M, Kafaitullah, Ali G, John P, Ahmad W<br/>
+            <strong> Title:</strong>Localization of a novel autosomal recessive hypotrichosis locu  (LAH3) to chromosome 13q14.11-q21.32. <br />
+            Clin Genet 72:23–29</div>
+          <! End refrence section>
+		  
+		  
+ <div id="draggable" style="position:absolute; width:600px; z-index:500;display:none; border:none;"><img src="images/BioChem_fig1.png" style="border:solid; width:600px; border-color:#FFCC00;" /><br /><a style="cursor:pointer" id="closedrag"><img src="images/Close.png" width="15px" /></a></div>
+          <div id="draggable1" style="position:absolute; z-index:500;display:none; border:none;"><img src="images/BioChem_fig2.png" style="border:solid; border-color:#FFCC00;"/><br /> <a style="cursor:pointer" id="closedrag1"><img src="images/Close.png" width="15px" /></a></div>
+		   <div id="draggable3" style="position:absolute; z-index:500;display:none; border:none;"><img src="images/BioChem_fig3.png" style="border:solid; border-color:#FFCC00;"/><br /> <a style="cursor:pointer" id="closedrag3"><img src="images/Close.png" width="15px" /></a></div>
+		     <div id="draggable2" style="position:absolute; z-index:500;display:none; border:none;"><img src="images/BioChem_table1.png" style="border:solid; border-color:#FFCC00;"/><br /> <a style="cursor:pointer" id="closedrag2"><img src="images/Close.png" width="15px" /></a></div>
+     </fieldset>
+       
+<script language="javascript">
+	var name = "#floatMenu";
+	var menuYloc = null;
+	
+		$(document).ready(function(){
+			menuYloc = parseInt($(name).css("top").substring(0,$(name).css("top").indexOf("px")))
+			$(window).scroll(function () { 
+				offset = menuYloc+$(document).scrollTop()+"px";
+				$(name).animate({top:offset},{duration:500,queue:false});
+			});
+		}); 
+	 </script>	
+	
+	
+	<div id="floatMenu"  >
+ 
+  <ul class="menu2 style9 style8">
+   <li class="style10" ><a  id="f_abstract" onclick="$.scrollTo( '#abstract', 800, {duration:3000} );"> ABSTRACT </a></li>
+  <li class="style10"><a id="f_introduction" onclick="$.scrollTo( '#introduction', 800, {duration:3000} );">INTRODUCTION</a></li>
+  <li class="style10"><a id="f_extension" onclick="$.scrollTo( '#extension', 800, {duration:3000} );">MATERIALS AND<br /> METHODS</a></li>  
+  <li class="style10"><a id="f_result" onclick="$.scrollTo( '#result', 800, {duration:3000} );"> RESULT </a></li>
+  <li class="style10"><a id="f_discussion" onclick="$.scrollTo( '#discussion', 800, {duration:3000} );"> DISCUSSION </a></li>  
+  <li class="style10"><a id="f_reference" onclick="$.scrollTo( '#reference', 800, {duration:3000} );"> REFERENCES </a></li>
+  <li class="style10"><a  id="drag7" style="cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/BioChem_fig1.png" height="120" width="100" /></div></a></li>
+  <li class="style10"><a  id="drag8" style="cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/BioChem_fig2.png" height="120" width="100" /></div></a></li>
+  <li class="style10"><a  id="drag9" style="cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/BioChem_fig3.png" height="120" width="100" /></div></a></li>
+  <li class="style10"><a  id="drag10" style="cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/BioChem_table1.png" height="120" width="100" /></div></a></li>
+  </ul>
+  </ul>
+</div>
+
+</body>
+</html>
+

@@ -1,0 +1,2514 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"  xml:lang="en">
+<head>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml2/DTD/xhtml1-strict.dtd">
+
+
+<script type="text/javascript" src="js/google.js"></script>
+
+<script type="text/javascript" src="js/ddaccordion.js">
+
+/***********************************************
+* Accordion Content script- (c) Dynamic Drive DHTML code library (www.dynamicdrive.com)
+* Visit http://www.dynamicDrive.com for hundreds of DHTML scripts
+* This notice must stay intact for legal use
+***********************************************/
+
+</script>
+<style type="text/css">
+	#sortable { list-style-type: none; margin: 0; padding: 0; width: 100%; }
+	#sortable li { padding-left: 1.5em; font-size: 1.4em; }
+	
+	</style>
+
+<style type="text/css">
+.p_tech{ /*header of 2nd demo*/
+display:block;
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+margin: 0px 0;
+
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+
+padding:0.5em 0.5em 0.5em 2.2em;
+
+}
+
+#small, #small1,#small2,#small3,#small4,#small5,#small6,#small7,#small8,#small9{width:180px; padding-left:0em; margin-left:68px; margin-top:10px; font-size:5pt; height:75px; position:relative}
+	#draggable { width: 150px; height: 150px; padding: 0.5em; }
+	</style>
+	<script type="text/javascript">
+	
+
+	$(document).ready(function(){
+	
+	function closeAll(){
+			var a=$('#small').css('display');
+			if(a!='none'){
+			
+			$('#small').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000});
+			}
+			 
+			 var a=$('#small1').css('display');
+			if(a!='none'){
+			$('#small1').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   }
+   
+   var a=$('#small2').css('display');
+			if(a!='none'){
+    $('#small2').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+	  
+	  }
+	  
+	  var a=$('#small3').css('display');
+			if(a!='none'){
+	   $('#small3').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+   
+	}
+	var a=$('#small4').css('display');
+			if(a!='none'){		
+			
+			$('#small4').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   }
+   
+   var a=$('#small5').css('display');
+			if(a!='none'){
+   $('#small5').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}	
+		var a=$('#small6').css('display');
+			if(a!='none'){
+   $('#small6').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small7').css('display');
+			if(a!='none'){
+   $('#small7').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small8').css('display');
+			if(a!='none'){
+   $('#small8').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		var a=$('#small9').css('display');
+			if(a!='none'){
+   $('#small9').stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+		}
+		
+		
+		
+		 
+		};
+
+	
+	
+
+	
+	
+	$("p#p_small").click(function () { 
+    $("#abstract").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con'});
+	
+	$("#small").stop().unbind('mouseout');
+	$("#small").stop().hide('fast');	
+	 $("#abstract").stop().show('fast'); 
+   });
+	
+
+	$("p#p_small1").click(function () {
+    $("#introduction").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con'});
+	$("#small1").stop().unbind('mouseout');
+	 $("#small1").hide('fast');
+	 $("#introduction").show('fast');
+	 
+	 
+	 
+   });
+
+	$("p#p_small2").click(function () {
+    $("#extension").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p' ,containment: '#con'});
+	 $("#small2").stop().unbind('mouseout');
+	 $("#small2").hide('fast');
+	 $("#extension").show('fast');
+	 
+	});
+   
+   
+			
+	
+
+	
+		$("p#p_small3").click(function () {
+    $("#prototype").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p',containment: '#con' });
+	 $("#small3").stop().unbind('mouseout');
+	 $("#small3").hide('fast');
+	 $("#prototype").show('fast');
+	
+	 
+	
+   });
+
+		$("p#p_small4").click(function () {
+    $("#conclusion").draggable({ stack: { group:  '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 }, handle: 'p' ,containment: '#con'});
+	
+	 $("#small4").hide('fast');
+	 $("#conclusion").show('fast');
+	 $("#small4").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+
+		$("p#p_small5").click(function () {
+    $("#reference").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small5").hide('fast');
+	 $("#reference").show('fast');
+	 $("#small5").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   		$("p#p_small6").click(function () {
+    $("#discusion").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small6").hide('fast');
+	 $("#discusion").show('fast');
+	 $("#small6").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   
+   
+   		$("p#p_small7").click(function () {
+    $("#related").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small7").hide('fast');
+	 $("#related").show('fast');
+	 $("#small7").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   		$("p#p_small8").click(function () {
+    $("#future").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small8").hide('fast');
+	 $("#future").show('fast');
+	 $("#small8").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+   	$("p#p_small9").click(function () {
+    $("#con1").draggable({ stack: { group: '#abstract, #introduction, #extension, #prototype, #conclusion,#discusion,#future,#related,#con1, #reference', min:1 } , handle: 'p',containment: '#con' });
+	
+	 $("#small9").hide('fast');
+	 $("#con1").show('fast');
+	 $("#small9").unbind('mouseout');
+	 
+	 //$("#small").css('z-index','1000');
+   });
+  $("#abstract").dblclick(function () {
+   $("#small").css('font-size','5pt');
+	 $("#small").css('width','180px');
+   	 $("#small").show('fast');
+	 $("#abstract").hide('fast');
+	 $("#small").css('font-size','5pt');
+	 $("#small").css('width','180px');
+	 
+   });
+$("#introduction").dblclick(function () {
+   $("#small1").css('font-size','5pt');
+	 $("#small1").css('width','180px');
+   	 $("#small1").show('fast');
+	 $("#introduction").hide('fast');
+	 $("#small1").css('font-size','5pt');
+	 $("#small1").css('height','75px'); 
+	
+   });
+	
+	$("#extension").dblclick(function () {
+   $("#small2").css('font-size','5pt');
+	 $("#small2").css('width','180px');
+   	$("#small2").show('fast');
+	 $("#extension").hide('fast');
+	 $("#small2").css('font-size','5pt');	 
+	 $("#small2").css('height','75px');	 
+	  
+   });
+		
+
+
+ $("#prototype").dblclick(function () {
+   $("#small3").css('font-size','5pt');
+	 $("#small3").css('width','180px');
+   	
+	 $("#prototype").hide('fast');
+	 $("#small3").css('font-size','5pt');
+	 $("#small3").css('width','180px');
+	  $("#small3").show('fast');
+	 
+   });
+   
+
+
+   
+   $("#conclusion").dblclick(function () {
+   $("#small4").css('font-size','5pt');
+	 $("#small4").css('width','180px');
+   	 
+	 $("#conclusion").hide('fast');
+	 $("#small4").css('font-size','5pt');
+	 $("#small4").css('width','180px');
+	  $("#small4").show('fast'); 
+	  
+   });
+	
+	$("#discusion").dblclick(function () {
+   $("#small6").css('font-size','5pt');
+	 $("#small6").css('width','180px');
+   	 
+	 $("#discusion").hide('fast');
+	 $("#small6").css('font-size','5pt');
+	 $("#small6").css('width','180px');
+	  $("#small6").show('fast'); 
+	  
+   });
+   	$("#related").dblclick(function () {
+   $("#small7").css('font-size','5pt');
+	 $("#small7").css('width','180px');
+   	 
+	 $("#related").hide('fast');
+	 $("#small7").css('font-size','5pt');
+	 $("#small7").css('width','180px');
+	  $("#small7").show('fast'); 
+	  
+   });	
+     	$("#future").dblclick(function () {
+   $("#small8").css('font-size','5pt');
+	 $("#small8").css('width','180px');
+   	 
+	 $("#future").hide('fast');
+	 $("#small8").css('font-size','5pt');
+	 $("#small8").css('width','180px');
+	  $("#small8").show('fast'); 
+	  
+   });	
+      	$("#con1").dblclick(function () {
+   $("#small9").css('font-size','5pt');
+	 $("#small9").css('width','180px');
+   	 
+	 $("#con1").hide('fast');
+	 $("#small9").css('font-size','5pt');
+	 $("#small9").css('width','180px');
+	  $("#small9").show('fast'); 
+	  
+   });	
+	 
+   $("#reference").dblclick(function () {
+   $("#small5").css('font-size','5pt');
+	 $("#small5").css('width','180px');
+   		 
+	 $("#reference").hide('fast');
+	 $("#small5").css('font-size','5pt');
+	 $("#small5").css('width','180px');
+	  $("#small5").show('fast'); 
+	
+	 
+   });
+
+	
+	$('#o_small').toggle(function() {closeAll();
+	$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt'}, 
+			{duration:1000})
+			}, function() {
+ 
+	
+   $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000});
+			 
+});
+
+	$('#i_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt', height:'150px'}, 
+			{duration:1000})
+   	 
+}, function() {
+ $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt', height:'75px'}, 
+			{duration:1000})
+  
+	  
+});
+
+
+
+	$('#e_small').toggle(function() {
+	closeAll();
+  	$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',height:'150px'}, 
+			{duration:1000});
+			
+}, function() {
+  $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt',height:'75'}, 
+			{duration:1000})
+   
+     
+});
+	
+
+
+	$('#pr_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt'}, 
+			{duration:1000})
+      
+}, function() {
+  $(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+   
+});
+	
+
+$('#c_small').toggle(function() {closeAll();
+  $(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt'}, 
+			{duration:1000})
+      
+}, function() {
+  	$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+ 
+});
+	
+	$('#r_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',float:'right'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   
+});
+
+	$('#d_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',float:'right'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   
+});
+	$('#rw_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',float:'right'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   
+});
+	$('#fw_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',float:'right'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   
+});
+	$('#co_small').toggle(function() {closeAll();
+  
+		$(this).parent().stop().animate(
+			{width:"838px",fontSize:'10pt',float:'right'}, 
+			{duration:1000})
+     
+}, function() {
+$(this).parent().stop().animate(
+			{width:"180px",fontSize:'5pt'}, 
+			{duration:1000})
+  
+   
+});
+
+
+   
+ 	$("#r_date").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rdate").show('fast');
+	     
+    });
+	
+	$("#r_default").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rdefault").show('fast');
+	     
+    });
+	
+	$("#r_author").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rauthor").show('fast');
+    
+	     
+    });  
+   
+   
+  
+	});
+	
+	
+	$(function() {
+		$("#draggable").draggable();
+		$("#draggable1").draggable();
+	});
+	
+	</script>
+
+
+<style type="text/css">
+
+.openpet{ /*class added to contents of 1st demo when they are open*/
+background: yellow;
+}
+
+.technology{ /*header of 2nd demo*/
+display:block;
+
+width:845px;
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+height:25px;
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+padding-top:5px;
+padding-left:5px;
+margin:0;
+}
+
+.thelanguage{ /*class added to contents of 2nd demo when they are open*/
+width:838px;
+
+}
+
+
+.openlanguage{ /*class added to contents of 2nd demo when they are open*/
+color: green;
+}
+
+.closedlanguage{ /*class added to contents of 2nd demo when they are closed*/
+
+}
+
+</style>
+<link type="text/css" href="css/black-tie/jquery-ui-1.7.2.custom.css" rel="Stylesheet" />	
+<script type="text/javascript" src="js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="js/jquery-ui-1.7.2.custom.min.js"></script>
+<link rel="stylesheet" href="css/jquery.tooltip.css" />
+<link rel="stylesheet" href="css/screen.css" />
+<script src="js/jquery.bgiframe.js" type="text/javascript"></script>
+<script src="js/jquery.dimensions.js" type="text/javascript"></script>
+<script src="js/jquery.tooltip.js" type="text/javascript"></script>
+<script type="text/javascript">
+$(function() {
+$('#set1 *').tooltip();
+
+$("#foottip a").tooltip({
+	bodyHandler: function() {
+		return $($(this).attr("href")).html();
+	},
+	showURL: false
+});
+
+$('#tonus').tooltip({
+	delay: 0,
+	showURL: false,
+	bodyHandler: function() {
+		return $("<img/>").attr("src", this.src);
+	}
+});
+
+$('#yahoo a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	fade: 250
+});
+
+$("select").tooltip({
+	left: 25
+});
+
+$("map > area").tooltip({ positionLeft: true });
+
+$("#fancy, #fancy2").tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	fixPNG: true,
+	showBody: " - ",
+	extraClass: "pretty fancy",
+	top: -15,
+	left: 5
+});
+
+$('#pretty').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	extraClass: "pretty",
+	fixPNG: true,
+	left: -120,
+	left: 0
+});
+
+$('#right a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	extraClass: "right"
+});
+$('#right2 a').tooltip({ showURL: false, positionLeft: true });
+
+$("#block").click($.tooltip.block);
+
+});
+</script>
+<script src="js/chili-1.7.pack.js" type="text/javascript"></script>
+<style type="text/css">
+	#resizable { width: 840px; height:88px; padding: 5px; overflow:hidden;}
+	#resizable2 { width: 840px; height:810px; padding: 5px; overflow:hidden;}
+	#resizable3 { width: 840px; height:650px; padding: 5px; overflow:hidden;}
+	#resizable4 { width: 840px; height:510px; padding: 5px; overflow:hidden;}
+	#resizable5 { width: 840px; height:510px; padding: 5px; overflow:hidden;}
+	#resizable6 { width: 840px; height:560px; padding: 5px; overflow:hidden;}
+	#resizable7 { width: 840px; height:165px; padding: 5px; overflow:hidden;}
+	#resizable8 { width: 840px; height:280px; padding: 5px; overflow:hidden;}
+	#resizable9 { width: 840px; height:280px; padding: 5px; overflow:hidden;}
+	#resizable10 { width: 840px; height:180px; padding: 5px; overflow:hidden;}
+	
+	#resizable h3 { text-align: center; margin: 0; }
+	#accordion h3 { text-align: left; margin: 0; font-size:14px; }
+	</style>
+	<script type="text/javascript">
+	$(function() {
+		$("#resizable").resizable({
+			maxHeight: 150,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+	});
+	$(function() {
+		$("#resizable1").resizable({
+			maxHeight:1165,
+			minHeight: 10,
+			minWidth: 818,
+			maxWidth: 818,
+
+		});
+	});
+	$(function() {
+		$("#resizable2").resizable({
+			maxHeight:940,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+		
+	});
+	$(function() {
+		$("#resizable3").resizable({
+			maxHeight:690,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});
+		$("#resizable4").resizable({
+			maxHeight:1250,
+			maxWidth: 818,
+			minHeight: 20,
+			minWidth: 818
+		});
+		$("#resizable10").resizable({
+			maxHeight:540,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});
+	});
+		$(function() {
+		$("#resizable7").resizable({
+			maxHeight:190,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+		$("#resizable5").resizable({
+			maxHeight:420,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+
+		});
+		$("#resizable6").resizable({
+			maxHeight:390,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});	
+		$("#resizable8").resizable({
+			maxHeight:365,
+			maxWidth: 818,
+			minHeight: 10,
+			minWidth: 818
+		});	
+			
+	});
+	</script>
+<script type="text/javascript">
+	$(function() {
+		$("#accordion").accordion();
+	});
+	</script>
+	
+	<style type="text/css">
+		
+		
+		
+		#effect h3 { margin: 0; padding: 0.4em; text-align: center; }
+.style5 {font-size: 24px}
+    .style6 {font-size: 24}
+    .p_tech1 {display:block;
+
+
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+margin: 0px 0;
+
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+
+padding:0.5em 0.5em 0.5em 2.2em;
+}
+    </style>
+	<script type="text/javascript">
+	$(document).ready(function(){
+
+	 $("#effect2").hide();
+	 $("#effect11").hide();	 
+
+	 $("#effect3").hide();	 
+   
+$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable3").css('height','100%');
+      
+    });
+	
+	$("#button12").click(function () {
+   $("#first12").hide();
+   $("#effect12").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button13").click(function () {
+   $("#first13").hide();
+   $("#effect13").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button25").click(function () {
+   $("#first25").hide();
+   $("#effect25").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	
+	$("#button26").click(function () {
+   $("#first26").hide();
+   $("#effect26").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button27").click(function () {
+   $("#first27").hide();
+   $("#effect27").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	$("#button28").click(function () {
+   $("#first28").hide();
+   $("#effect28").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+		$("#button29").click(function () {
+   $("#first29").hide();
+   $("#effect29").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+		$("#button30").click(function () {
+   $("#first30").hide();
+   $("#effect30").show('slow');
+      $("#resizeable1").css('height','100%');
+    });
+	
+$("#revertButton").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandButton").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide('fast');
+	     
+    });
+	
+	
+	
+$("#button21").click(function () {
+   $("#first21").hide();
+   $("#effect21").show('slow');
+       $("#resizeable2").css('height','100%');
+    });
+	
+	$("#button22").click(function () {
+   $("#first22").hide();
+   $("#effect22").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+			
+	$("#button32").click(function () {
+   $("#first32").hide();
+   $("#effect32").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button33").click(function () {
+   $("#first33").hide();
+   $("#effect33").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button34").click(function () {
+   $("#first34").hide();
+   $("#effect34").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button35").click(function () {
+   $("#first35").hide();
+   $("#effect35").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button36").click(function () {
+   $("#first36").hide();
+   $("#effect36").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button37").click(function () {
+   $("#first37").hide();
+   $("#effect37").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button38").click(function () {
+   $("#first38").hide();
+   $("#effect38").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button39").click(function () {
+   $("#first39").hide();
+   $("#effect39").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#button40").click(function () {
+   $("#first40").hide();
+   $("#effect40").show('slow');
+    $("#resizeable2").css('height','100%');      
+    });
+	
+	
+$("#button2").click(function () {
+   $("#first2").hide();
+      $("#effect2").show('slow');
+    });
+	
+$("#button11").click(function () {
+   $("#first11").hide();
+   $("#effect11").show('slow');
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');
+   
+      
+    });
+	
+ $("#revertButton11").click(function () {
+   $("#first11").show('slow');
+   $("#effect11").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');
+   
+      
+    });
+	 $("#revertButton12").click(function () {
+   $("#first12").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton13").click(function () {
+   $("#first13").show('slow');
+   $("#effect13").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton25").click(function () {
+   $("#first25").show('slow');
+   $("#effect25").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton26").click(function () {
+   $("#first26").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton27").click(function () {
+   $("#first27").show('slow');
+   $("#effect27").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton28").click(function () {
+   $("#first28").show('slow');
+   $("#effect28").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton29").click(function () {
+   $("#first29").show('slow');
+   $("#effect29").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	$("#revertButton30").click(function () {
+   $("#first30").show('slow');
+   $("#effect30").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable1").css('height','100%');      
+    });
+	
+$("#drag").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#drag_figure1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#closedrag").click(function(e) {
+
+      $("#draggable").hide('slow');
+    });
+	$("#drag1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	
+	$("#drag2").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag3").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag4").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	$("#closedrag1").click(function(e) {
+
+      $("#draggable1").hide('slow');
+    });
+	
+	$("#closedrag2").click(function(e) {
+
+      $("#draggable2").hide('slow');
+    });	
+	
+	
+	
+	
+	$("#userStudyButton1").click(function () {
+   $("#userStudyfirst1").hide();
+   $("#userStudyEffect1").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton1").click(function () {
+   $("#userStudyfirst1").show('slow');
+   $("#userStudyEffect1").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	$("#userStudyButton2").click(function () {
+   $("#userStudyfirst2").hide();
+   $("#userStudyEffect2").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton2").click(function () {
+   $("#userStudyfirst2").show('slow');
+   $("#userStudyEffect2").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyButton3").click(function () {
+   $("#userStudyfirst3").hide();
+   $("#userStudyEffect3").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#userStudyRevertButton3").click(function () {
+   $("#userStudyfirst3").show('slow');
+   $("#userStudyEffect3").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	$("#userResultButton1").click(function () {
+   $("#userResultfirst1").hide();
+   $("#userResultEffect1").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton1").click(function () {
+   $("#userResultfirst1").show('slow');
+   $("#userResultEffect1").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton2").click(function () {
+   $("#userResultfirst2").hide();
+   $("#userResultEffect2").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton2").click(function () {
+   $("#userResultfirst2").show('slow');
+   $("#userResultEffect2").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	
+	$("#userResultButton3").click(function () {
+   $("#userResultfirst3").hide();
+   $("#userResultEffect3").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton3").click(function () {
+   $("#userResultfirst3").show('slow');
+   $("#userResultEffect3").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton4").click(function () {
+   $("#userResultfirst4").hide();
+   $("#userResultEffect4").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton4").click(function () {
+   $("#userResultfirst4").show('slow');
+   $("#userResultEffect4").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton5").click(function () {
+   $("#userResultfirst5").hide();
+   $("#userResultEffect5").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton5").click(function () {
+   $("#userResultfirst5").show('slow');
+   $("#userResultEffect5").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton6").click(function () {
+   $("#userResultfirst6").hide();
+   $("#userResultEffect6").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton6").click(function () {
+   $("#userResultfirst6").show('slow');
+   $("#userResultEffect6").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton7").click(function () {
+   $("#userResultfirst7").hide();
+   $("#userResultEffect7").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton7").click(function () {
+   $("#userResultfirst7").show('slow');
+   $("#userResultEffect7").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton8").click(function () {
+   $("#userResultfirst8").hide();
+   $("#userResultEffect8").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton8").click(function () {
+   $("#userResultfirst8").show('slow');
+   $("#userResultEffect8").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton9").click(function () {
+   $("#userResultfirst9").hide();
+   $("#userResultEffect9").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton9").click(function () {
+   $("#userResultfirst9").show('slow');
+   $("#userResultEffect9").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton10").click(function () {
+   $("#userResultfirst10").hide();
+   $("#userResultEffect10").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton10").click(function () {
+   $("#userResultfirst10").show('slow');
+   $("#userResultEffect10").hide();
+    $("#resizeable7").css('height','100%');      
+    });	
+	
+
+	$("#userDiscussionButton1").click(function () {
+   $("#userDiscussionfirst1").hide();
+   $("#userDiscussionEffect1").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton1").click(function () {
+   $("#userDiscussionfirst1").show('slow');
+   $("#userDiscussionEffect1").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+		$("#userDiscussionButton2").click(function () {
+   $("#userDiscussionfirst2").hide();
+   $("#userDiscussionEffect2").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton2").click(function () {
+   $("#userDiscussionfirst2").show('slow');
+   $("#userDiscussionEffect2").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+		$("#userDiscussionButton3").click(function () {
+   $("#userDiscussionfirst3").hide();
+   $("#userDiscussionEffect3").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton3").click(function () {
+   $("#userDiscussionfirst3").show('slow');
+   $("#userDiscussionEffect3").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+	
+	
+	
+	$("#userWorkButton1").click(function () {
+   $("#userWorkfirst1").hide();
+   $("#userWorkEffect1").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton1").click(function () {
+   $("#userWorkfirst1").show('slow');
+   $("#userWorkEffect1").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+		$("#userWorkButton2").click(function () {
+   $("#userWorkfirst2").hide();
+   $("#userWorkEffect2").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton2").click(function () {
+   $("#userWorkfirst2").show('slow');
+   $("#userWorkEffect2").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+		$("#userWorkButton3").click(function () {
+   $("#userWorkfirst3").hide();
+   $("#userWorkEffect3").show('slow');
+    $("#resizeable6").css('height','100%');      
+    });
+	$("#userWorkRevertButton3").click(function () {
+   $("#userWorkfirst3").show('slow');
+   $("#userWorkEffect3").hide();
+    $("#resizeable6").css('height','100%');      
+    });
+	
+	
+	$("#userConclusionButton1").click(function () {
+   $("#userConclusionfirst1").hide();
+   $("#userConclusionEffect1").show('slow');
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userConclusionRevertButton1").click(function () {
+   $("#userConclusionfirst1").show('slow');
+   $("#userConclusionEffect1").hide();
+    $("#resizeable4").css('height','100%');      
+    });
+	
+	$("#userFurtherButton1").click(function () {
+   $("#userFurtherfirst1").hide();
+   $("#userFurtherEffect1").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton1").click(function () {
+   $("#userFurtherfirst1").show('slow');
+   $("#userFurtherEffect1").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherButton2").click(function () {
+   $("#userFurtherfirst2").hide();
+   $("#userFurtherEffect2").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton2").click(function () {
+   $("#userFurtherfirst2").show('slow');
+   $("#userFurtherEffect2").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherButton3").click(function () {
+   $("#userFurtherfirst3").hide();
+   $("#userFurtherEffect3").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userFurtherRevertButton3").click(function () {
+   $("#userFurtherfirst3").show('slow');
+   $("#userFurtherEffect3").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+	
+	
+$("#revertButton21").click(function () {
+    $("#first21").show('slow');
+    $("#effect21").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton22").click(function () {
+    $("#first22").show('slow');
+    $("#effect22").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton31").click(function () {
+    $("#first31").show('slow');
+    $("#effect31").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton32").click(function () {
+    $("#first32").show('slow');
+    $("#effect32").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton33").click(function () {
+    $("#first33").show('slow');
+    $("#effect33").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton34").click(function () {
+    $("#first34").show('slow');
+    $("#effect34").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton35").click(function () {
+    $("#first35").show('slow');
+    $("#effect35").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton36").click(function () {
+    $("#first36").show('slow');
+    $("#effect36").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton37").click(function () {
+    $("#first37").show('slow');
+    $("#effect37").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton38").click(function () {
+    $("#first38").show('slow');
+    $("#effect38").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton39").click(function () {
+    $("#first39").show('slow');
+    $("#effect39").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton40").click(function () {
+    $("#first40").show('slow');
+    $("#effect40").hide();
+    $("#resizeable2").css('height','100%');      
+    });
+	
+	
+	
+	$("#all").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandall").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide();
+	     
+    });	
+	
+	
+		
+$("#all1").click(function () {
+    $("#effect11").hide('fast');
+    $("#effect12").hide('fast');
+	$("#effect13").hide('fast');
+	$("#effect25").hide('fast');
+	$("#effect26").hide('fast');
+	$("#effect27").hide('fast');
+	$("#effect28").hide('fast');
+	$("#effect29").hide('fast');
+	$("#effect30").hide('fast');
+	$("#resizable1").css('height','100%');
+	
+	$("#first11").show('slow');
+    $("#first12").show('slow');
+	$("#first13").show('slow');
+	$("#first25").show('slow');
+	$("#first26").show('slow');
+	$("#first27").show('slow');
+	$("#first28").show('slow');
+	$("#first29").show('slow');
+	$("#first30").show('slow');
+      
+    });
+	
+	$("#expandAll").click(function () {
+    $("#effect11").show('slow');
+    $("#effect12").show('slow');
+	$("#effect13").show('slow');
+	$("#effect25").show('slow');
+	$("#effect26").show('slow');
+	$("#effect27").show('slow');
+	$("#effect28").show('slow');
+	$("#effect29").show('slow');
+	$("#effect30").show('slow');
+	$("#resizable1").css('height','100%');
+	
+	$("#first11").hide('fast');
+    $("#first12").hide('fast');
+	$("#first13").hide('fast');
+	$("#first25").hide('fast');
+	$("#first26").hide('fast');
+	$("#first27").hide('fast');
+	$("#first28").hide('fast');
+	$("#first29").hide('fast');
+	$("#first30").hide('fast');
+      
+    });
+	
+$("#all2").click(function () {
+	
+    $("#effect21").hide('fast');
+    $("#effect22").hide('fast');
+	$("#effect31").hide('fast');
+	$("#effect32").hide('fast');
+	$("#effect33").hide('fast');
+	$("#effect34").hide('fast');
+	$("#effect35").hide('fast');
+	$("#effect36").hide('fast');
+	$("#effect37").hide('fast');
+	$("#effect38").hide('fast');
+	$("#effect39").hide('fast');
+	$("#effect40").hide('fast');
+	  
+	$("#first21").show('slow');
+	$("#first22").show('slow');
+	$("#first31").show('slow');
+	$("#first32").show('slow');
+	$("#first33").show('slow');
+	$("#first34").show('slow');
+	$("#first35").show('slow');
+	$("#first36").show('slow');
+	$("#first37").show('slow');
+	$("#first38").show('slow');
+	$("#first39").show('slow');
+	$("#first40").show('slow');
+	$("#resizable2").css('height','100%');
+	});
+	
+	$("#expandAll2").click(function () {	
+    $("#effect21").show('slow');
+    $("#effect22").show('slow');	
+	$("#effect31").show('slow');
+	$("#effect32").show('slow');
+	$("#effect33").show('slow');
+	$("#effect34").show('slow');
+	$("#effect35").show('slow');
+	$("#effect36").show('slow');
+	$("#effect37").show('slow');
+	$("#effect38").show('slow');
+		  
+	$("#first21").hide('fast');
+	$("#first22").hide('fast');
+	$("#first31").hide('fast');
+	$("#first32").hide('fast');
+	$("#first33").hide('fast');
+	$("#first34").hide('fast');
+	$("#first35").hide('fast');
+	$("#first36").hide('fast');
+	$("#first37").hide('fast');
+	$("#first38").hide('fast');
+	
+	
+	$("#resizable2").css('height','100%');
+	});
+	
+
+	$("#all3").click(function () {
+    $("#userStudyEffect1").hide('fast');
+	$("#userStudyEffect2").hide('fast');
+	$("#userStudyEffect3").hide('fast');
+	
+	$("#resizable3").css('height','100%');    
+	$("#userStudyfirst1").show('slow');
+	$("#userStudyfirst2").show('slow');
+	$("#userStudyfirst3").show('slow');
+    });
+	$("#expand_All3").click(function () {
+    $("#userStudyfirst1").hide();
+	$("#userStudyfirst2").hide();
+	$("#userStudyfirst3").hide();
+	$("#resizable3").css('height','100%');    
+	$("#userStudyEffect1").show('slow');
+	$("#userStudyEffect2").show('slow');
+	$("#userStudyEffect3").show('slow');
+    });
+	
+
+	
+$("#all4").click(function () {
+    $("#userResultEffect1").hide('fast');
+	$("#userResultEffect2").hide('fast');
+	$("#userResultEffect3").hide('fast');
+	$("#userResultEffect4").hide('fast');
+	$("#userResultEffect5").hide('fast');
+	$("#userResultEffect6").hide('fast');
+	$("#userResultEffect7").hide('fast');
+	$("#userResultEffect8").hide('fast');
+	$("#userResultEffect9").hide('fast');
+	$("#userResultEffect10").hide('fast');
+	
+	$("#resizable4").css('height','100%');    
+	$("#userResultfirst1").show('slow');
+	$("#userResultfirst2").show('slow');
+	$("#userResultfirst3").show('slow');
+	$("#userResultfirst4").show('slow');
+	$("#userResultfirst5").show('slow');
+	$("#userResultfirst6").show('slow');
+	$("#userResultfirst7").show('slow');
+	$("#userResultfirst8").show('slow');
+	$("#userResultfirst9").show('slow');
+	$("#userResultfirst10").show('slow');
+    });
+	$("#expand_All4").click(function () {
+    $("#userResultfirst1").hide();
+	$("#userResultfirst2").hide();
+	$("#userResultfirst3").hide();
+	$("#userResultfirst4").hide();
+	$("#userResultfirst5").hide();
+	$("#userResultfirst6").hide();
+	$("#userResultfirst7").hide();
+	$("#userResultfirst8").hide();
+	$("#userResultfirst9").hide();
+	$("#userResultfirst10").hide();
+	$("#resizable4").css('height','100%');    
+	$("#userResultEffect1").show('slow');
+	$("#userResultEffect2").show('slow');
+	$("#userResultEffect3").show('slow');
+	$("#userResultEffect4").show('slow');
+	$("#userResultEffect5").show('slow');
+	$("#userResultEffect6").show('slow');
+	$("#userResultEffect7").show('slow');
+	$("#userResultEffect8").show('slow');
+	$("#userResultEffect9").show('slow');
+	$("#userResultEffect10").show('slow');
+    });
+	
+	
+$("#all5").click(function () {
+    $("#userDiscussionEffect1").hide('fast');
+	$("#userDiscussionEffect2").hide('fast');
+	$("#userDiscussionEffect3").hide('fast');	
+	$("#resizable5").css('height','100%');    
+	$("#userDiscussionfirst1").show('slow');
+	$("#userDiscussionfirst2").show('slow');
+	$("#userDiscussionfirst3").show('slow');	
+    });
+	$("#expand_All5").click(function () {
+    $("#userDiscussionfirst1").hide();
+	$("#userDiscussionfirst2").hide();
+	$("#userDiscussionfirst3").hide();	
+	$("#resizable5").css('height','100%');    
+	$("#userDiscussionEffect1").show('slow');
+	$("#userDiscussionEffect2").show('slow');
+	$("#userDiscussionEffect3").show('slow');
+	
+    });
+	
+	$("#all6").click(function () {
+    $("#userWorkEffect1").hide('fast');
+	$("#userWorkEffect2").hide('fast');
+	$("#userWorkEffect3").hide('fast');	
+	$("#resizable6").css('height','100%');    
+	$("#userWorkfirst1").show('slow');
+	$("#userWorkfirst2").show('slow');
+	$("#userWorkfirst3").show('slow');	
+    });
+	$("#expand_All6").click(function () {
+    $("#userWorkfirst1").hide();
+	$("#userWorkfirst2").hide();
+	$("#userWorkfirst3").hide();	
+	$("#resizable6").css('height','100%');    
+	$("#userWorkEffect1").show('slow');
+	$("#userWorkEffect2").show('slow');
+	$("#userWorkEffect3").show('slow');
+	
+    });
+	
+$("#all7").click(function () {
+    $("#userConclusionEffect1").hide('fast');
+	$("#resizable7").css('height','100%');    
+	$("#userConclusionfirst1").show('slow');
+	
+    });
+	$("#expand_All7").click(function () {
+    $("#userConclusionfirst1").hide();
+	
+	$("#resizable7").css('height','100%');    
+	$("#userConclusionEffect1").show('slow');	
+    });
+	
+
+	$("#all8").click(function () {
+    $("#userFurtherEffect1").hide('fast');
+	$("#userFurtherEffect2").hide('fast');
+	$("#userFurtherEffect3").hide('fast');	
+	$("#resizable8").css('height','100%');    
+	$("#userFurtherfirst1").show('slow');
+	$("#userFurtherfirst2").show('slow');
+	$("#userFurtherfirst3").show('slow');	
+    });
+	$("#expand_All8").click(function () {
+    $("#userFurtherfirst1").hide();
+	$("#userFurtherfirst2").hide();
+	$("#userFurtherfirst3").hide();	
+	$("#resizable8").css('height','100%');    
+	$("#userFurtherEffect1").show('slow');
+	$("#userFurtherEffect2").show('slow');
+	$("#userFurtherEffect3").show('slow');
+	
+    });
+		
+	
+$("#r_date").click(function () {
+    $("#rauthor").hide('fast');	 
+	  $("#rdefault").hide('fast');
+	$("#rdate").show('fast');
+	
+    });
+	
+	$("#r_default").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');	 
+	$("#rdefault").show('fast');	     
+    });
+	
+	
+	$("#r_author").click(function () {    
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rauthor").show('fast');
+    });	
+	
+
+	$("#qw").click(function () {
+   
+	$("#resizable4").css('height','100px');
+    
+	     
+    });
+///////////////////////	/////////////////////// TABS //////////////////////////////////////////////////////////////////////////
+	
+	
+
+	
+
+  });
+
+	$(function() {
+
+		//run the currently selected effect
+		function runEffect(){
+			//get effect type from 
+						$('#first').hide('slow');
+						
+			var selectedEffect = $('#effectTypes').val();
+			
+			//most effect types need no options passed by default
+			var options = {};
+			//check if it's scale, transfer, or size - they need options explicitly set
+			if(selectedEffect == 'scale'){  options = {percent: 100}; }
+			else if(selectedEffect == 'transfer'){ options = { to: "#button", className: 'ui-effects-transfer' }; }
+			else if(selectedEffect == 'size'){ options = { to: {width: 280,height: 185} }; }
+			
+			//run the effect
+			$("#effect").show(selectedEffect,options,500,callback);
+		};
+		
+		//callback function to bring a hidden box back
+		function callback(){
+			$('#first').hide();
+		};
+		
+		//set effect from select menu value
+		$("#button1111").click(function() {
+		$("#resizeable").css('height','100px');
+			runEffect();
+			return false;
+		});
+		
+		$("#effect").hide();
+	});
+	
+	</script>
+
+
+
+
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+
+<table width="685" height="80" border="0" align="center" >
+  <tr>
+    <td colspan="4" align="center">&nbsp;</td>
+  </tr>
+  
+  <tr>
+    <td colspan="3" align="center"><span class="style6"></span><span class="style6"></span><span class="style6"></span><span class="style6"><span class="style5">Improving Skim Reading for Document Triage</span></span></td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="315" align="center"><span class="style6">  	
+George Buchanan</span></td>
+    <td width="11" align="center">&nbsp;</td>
+    <td width="297" align="center"><span class="style6">Tom Owen</span></td>
+    <td width="44" align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">Future Interaction Technology Laboratory 
+      Swansea University 
+    Swansea, UK</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">Future Interaction Technology Laboratory 
+      Swansea University 
+    Swansea, UK</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">g.r.buchanan@swansea.ac.uk</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">t.owen@swansea.ac.uk</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+
+
+
+
+	
+	<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small"> 
+<p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small">&nbsp;&nbsp;ABSTRACT</p>
+<div id="o_small">When users seek for information, they repeatedly make relevance judgements on individual documents: the act of document triage....</div></div>
+	<div id="one"></div>
+    <div id="two"></div>
+		    
+
+<div id="abstract" style="display:none; margin-left:auto; margin-right:auto; width:838px; height:100%" >
+
+<div id="resizable" class="ui-widget-content" style="overflow:hidden" ><p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_abstract" style="width:99%">ABSTRACT</p>
+ <a id="expandall" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+  
+  <div style="overflow:auto; height:100%">
+
+
+	<div id="first"><p class="small">When users seek for information, they repeatedly make relevance judgements on individual documents: the act of document triage....<a  id="expandButton"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect" class="ui-widget-content ui-corner-all" style="border:none"><p class="small">When users seek for information, they repeatedly make relevance judgements on individual documents: the act of document triage. Recent research monstrates that document triage decisions are prone to significant error rates. Document triage also affects the future course of information seeking: users form beliefs about the availability of information, determine new information goals and conclude others. Developing effective interactions to support document triage is therefore critical. This paper investigates how improve support for the quick review of a document, exploiting the principle of semantic zooming. We discover that applying semantic zooming improves the legibility of heading text during the rapid scrolling and overview reading that is associated with the earliest phases of document triage.<a id="revertButton" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p> </div></div></div></div>
+
+
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small1" >
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small1" >&nbsp;&nbsp;1. INTRODUCTION</p>
+      <div id="i_small">
+       <div id="first11" style="padding-top:10px"><p class="small">Document triage is a critical part of the information seeking process, where a user determines the relevance of a specific document in the context of their current information needs. Recent research has shown that there are multiple facets to the act of triage <a href="#footnote_ref2" style="text-decoration:none; color:#0000FF">[2]</a>.
+                  
+                  , and that there are significant error rates in the execution of the task <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> ...</p></div>
+          <p class="small">Fundamental research on information triage generally, and information seeking in the broader sense, has consistently shown that document triage has a widespread effect on the information seeking process <a href="#footnote_ref3" style="text-decoration:none; color:#0000FF">[3</a> ,<a href="#footnote_ref13" style="text-decoration:none; color:#0000FF"> 13]</a> ... </p>
+        </div>
+      </div>
+    
+	
+<div id="introduction" class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+  <div id="resizable1" class="ui-widget-content" style="height:100%" >
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_introduction" style="width:99%">1. INTRODUCTION</p>
+ <a id="expandAll" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all1" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+  
+  <div style="overflow:auto; height:100%">
+
+  <div style=" padding-top:10px; height:100%"><fieldset id="foottip">
+	<div id="first11" style="padding-top:10px"><p class="small">Document triage is a critical part of the information seeking process, where a user determines the relevance of a specific document in the context of their current information needs. Recent research has shown that there are multiple facets to the act of triage <a href="#footnote_ref2" style="text-decoration:none; color:#0000FF">[2]</a>.
+                  
+                  , and that there are significant error rates in the execution of the task <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> ...<a id="button11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect11"  >
+                    <p class="small">Document triage is a critical part of the information seeking process, where a user determines the relevance of a specific document in the context of their current information needs. Recent research has shown that there are multiple facets to the act of triage <a href="#footnote_ref2" style="text-decoration:none; color:#0000FF">[2]</a>.	
+                      
+                      , and that there are significant error rates in the execution of the task <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a>.
+                      While human subjective judgement will inevitably vary between individuals, the errors made appear to have systematic properties. The presence of discernable patterns of error suggests that some features of the triage process, or the medium through which it is performed, have an effect beyond that of individual variation between users.<a id="revertButton11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <! Para graph 2>
+                <div id="first12">
+                  <p class="small">Fundamental research on information triage generally, and information seeking in the broader sense, has consistently shown that document triage has a widespread effect on the information seeking process <a href="#footnote_ref3" style="text-decoration:none; color:#0000FF">[3</a> ,<a href="#footnote_ref13" style="text-decoration:none; color:#0000FF"> 13]</a> ...<a id="button12"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                </div>
+                  <div id="effect12" style="display:none">
+                  <p class="small">Fundamental research on information triage generally, and information seeking in the broader sense, has consistently shown that document triage has a widespread effect on the information seeking process <a href="#footnote_ref3" style="text-decoration:none; color:#0000FF">[3</a> , <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF"> 13]</a> . While briefly reading a document to determine its relevance, a user may serendipitously identify further information goals, satisfy or revise an existing one, or significantly revise their entire information strategy. It is therefore a strategically important activity within the information seeking task. <a id="revertButton12" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+				  
+				  
+                  <! Para graph 3>
+                <h2 style="font-size:16px"><b>1.1 Understanding Document Triage</b></h2>
+                  <div id="first13">
+                  <p class="small">In contrast with focussed, active reading <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">[1]</a> , the act of document triage is usually brief. A recent study <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> has demonstrated that the actual relevance decision is made in much less than one minute ...<a  id="button13"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect13" style="display:none">
+                  <p class="small"> In contrast with focussed, active reading <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">[1]</a> , the act of document triage is usually brief. A recent study <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> has demonstrated that the actual relevance decision is made in much less than one minute. When further time is spent reading, this is substantially intended to confirm an initial impression, rather than to test it systematically. During this short period, the pattern of user behaviour is consistent with quick and relatively superficial “provisional” reading <a href="#footnote_ref12" style="text-decoration:none; color:#0000FF">[12</a> , <a href="#footnote_ref14" style="text-decoration:none; color:#0000FF"> 14]</a> rather than deep, detailed study.<a id="revertButton13" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+                  </div>
+                  <div id="first25">
+                  <p class="small">These observations also concur with the outcomes of user studies that elicit which features of documents are most exploited or used during triage <a href="#footnote_ref16" style="text-decoration:none; color:#0000FF">[16</a> , <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF"> 8]</a> ...<a  id="button25"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect25" style="display:none">
+                  <p class="small"> These observations also concur with the outcomes of user studies that elicit which features of documents are most exploited or used during triage <a href="#footnote_ref16" style="text-decoration:none; color:#0000FF">[16</a> , <a href="#footnote_ref8" style="text-decoration:none; color:#0000FF"> 8]</a> . This research has provided empirical evidence of the importance of readily accessed features such as title, abstract and heading text, and the (relatively) low importance of the content of the main body of the document, during triage. When making relevance judgements, users focus on these features, and pay little attention to most of the document text.<a id="revertButton25" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="first26">
+                  <p class="small">The quick, incomplete reading demonstrated in document triage is not well understood. Indeed, there is no detailed knowledge of the interactional requirements of any form of selective reading ...<a  id="button26"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect26" style="display:none">
+                  <p class="small"> The quick, incomplete reading demonstrated in document triage is not well understood. Indeed, there is no detailed knowledge of the interactional requirements of any form of selective reading. The research community therefore faces a significant long–term challenge to first construct a detailed understanding of such tasks, and subsequently develop digital interactions that maximise the effectiveness of users in performing this work.<a id="revertButton26" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="first27">
+                  <p class="small">The current state–of–the–art in terms of digital document readers is demonstrably far below the standard that can be achieved. Cathy Marshall <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF">[13]</a> has shown that current reader software provides significant impediments to users’ interaction with documents ...<a  id="button27"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect27" style="display:none">
+                  <p class="small"> The current state–of–the–art in terms of digital document readers is demonstrably far below the standard that can be achieved. Cathy Marshall <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF">[13]</a> has shown that current reader software provides significant impediments to users’ interaction with documents. When digital and printed media are compared, reading on screen is associated with inferior performance in most measurements (e.g. speed, accuracy) <a href="#footnote_ref12" style="text-decoration:none; color:#0000FF">[12</a> , <a href="#footnote_ref14" style="text-decoration:none; color:#0000FF"> 14]</a> . We therefore have consistent evidence that digital reading hinders users. <a id="revertButton27" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="first28">
+                  <p class="small">Given the quick reading demonstrated during triage, the partial understanding of requirements for rapid reading, and the interactive deficits of document reader software, we can expect the use of a digital medium to impact on the triage process. A recent study <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> has confirmed that the medium being used has indeed a significant impact on user behaviour. In that experiment, participants who used digital texts exploited a much narrower set of document features and viewed a particularly small portion of the document content, when compared to the observable behaviour of participants handling paper texts ...<a  id="button28"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect28" style="display:none">
+                  <p class="small"> Given the quick reading demonstrated during triage, the partial understanding of requirements for rapid reading, and the interactive deficits of document reader software, we can expect the use of a digital medium to impact on the triage process. A recent study <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> has confirmed that the medium being used has indeed a significant impact on user behaviour. In that experiment, participants who used digital texts exploited a much narrower set of document features and viewed a particularly small portion of the document content, when compared to the observable behaviour of participants handling paper texts. The limited pattern of reading in the digital medium appears to have its origins in the relatively arduous nature of intra–document navigation in electronic documents <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4</a> , <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF"> 13</a> , <a href="#footnote_ref14" style="text-decoration:none; color:#0000FF"> 14]</a>.<a id="revertButton28" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <h2 style="font-size:16px"><b>1.2 Assisting Triage</b></h2>
+                  <div id="first29">
+                  <p class="small">There are many possible avenues for improving the support for users engaged in document triage. In this paper,we investigate a focussed improvement to document reader software ...<a  id="button29"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect29" style="display:none">
+                  <p class="small">There are many possible avenues for improving the support for users engaged in document triage. In this paper, we investigate a focussed improvement to document reader software. During triage, users place a high priority on signposting within documents (e.g. headers) and on locating key parts of papers (e.g. conclusions). This is primarily a navigational task, and there is an active body of contemporary research on supporting navigation within documents. One key method to supporting users in both gaining an overview of, and moving within, documents is the thumbnail view. This is a common feature of document reader software, and is readily modified to reify new designs.<a id="revertButton29" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+                  </div>
+                  <div >
+                  <p class="small">This paper introduces a novel presentation of document overview thumbnails that improves the legibility of the features users are known to rely on when making document relevance judgements, including title, heading and caption text. This presentation uses semantic zooming <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">[15]</a> to improve the visibility of this significant text, and our approach can be used in conjunction with a variety of other navigational methods (e.g. SDAZ<a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">[9]</a>), to provide a quick, fluid overview of a document and facilitate movement within it.</p>
+                  </div>
+                  <div id="first30">
+                  <p class="small">The paper continues with a brief introduction to our semantic zoom presentation. This is followed by a laboratory–based user study that was undertaken to evaluate the new presentation method ...<a  id="button30"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect30" style="display:none">
+                  <p class="small"> The paper continues with a brief introduction to our semantic zoom presentation. This is followed by a laboratory–based user study that was undertaken to evaluate the new presentation method. After reflecting on the findings of the study, we relate our method to existing techniques for document overview and navigation. We conclude by returning to the question of document triage, and identifying future challenges for ongoing research. <a id="revertButton30" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div></fieldset>
+  </div>
+  </div></div>
+
+</div>
+	
+	
+	<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small2">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small2" >2. SEMENTIC THUMBNAILS</p>
+     
+      <div id="e_small">
+        Thumbnails are often used to support user navigation in document readers. They provide a visual cue that enables a user to view an entire page in a small space ...</div>
+      </div>
+
+
+<div id="extension" class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+<div id="resizable2" class="ui-widget-content" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+ <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_extension" style="width:99%">2. SEMENTIC THUMBNAILS</p>
+<a id="expandAll2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all2" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="overflow:auto; height:100%">
+  <div style="padding-top:10px;height:100%"><fieldset id="foottip">
+	  <div id="first21"  >Thumbnails are often used to support user navigation in document readers. They provide a visual cue that enables a user to view an entire page in a small space ...<a  id="button21"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></div>
+          <div id="effect21" class="ui-widget-content ui-corner-all" style="border:none; display:none">Thumbnails are often used to support user navigation in document readers. They provide a visual cue that enables a user to view an entire page in a small space. In Adobe Acrobat and similar reader software, they often appear at the side of the main document display area in a scrollable column, through which the user can rapidly move to a specific page, or gain some rapid overview of the document.<a id="revertButton21" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a>
+              <p class="small"></p>
+          </div>
+          <div id="first22">
+            <p class="small">There are, however, limitations to thumbnails: their small size necessarily means that some elements of the page become invisible or indistinct. Cockburn and others <a href="#footnote_ref5" style="text-decoration:none; color:#0000FF">[5</a> ,<a href="#footnote_ref7" style="text-decoration:none; color:#0000FF"> 7]</a> have noted that these difficulties are much smaller when a document is familiar, and become more problematic on a previously unseen text ...<a  id="button22"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect22" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">There are, however, limitations to thumbnails: their small size necessarily means that some elements of the page become invisible or indistinct. Cockburn and others <a href="#footnote_ref5" style="text-decoration:none; color:#0000FF">[5</a> ,<a href="#footnote_ref7" style="text-decoration:none; color:#0000FF"> 7]</a> have noted that these difficulties are much smaller when a document is familiar, and become more problematic on a previously unseen text. In supporting document triage, we are addressing an environment in which a text being inspected is very likely to be unfamiliar. We therefore need to provide navigational assistance that mitigates the known problemsof thumbnails, and supports the legibility and locatability of the elements of the document that are known to determine users’ relevance decisions.<a id="revertButton22" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first31">
+            <p class="small">Semantic zooming <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">[15]</a> provides one potential solution for this problem. In semantic zooming, the scaling applied to an object depends on its relative significance ...<a  id="button31"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect31" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Semantic zooming <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">[15]</a> provides one potential solution for this problem. In semantic zooming, the scaling applied to an object depends on its relative significance. This approach is often used in cartography: a map of a country will retain critical information, such as the location of its capital, regardless of scale. Relatively minor information – for instance a small city – will diminish in its presentation rapidly as the scale increases, and will disappear when too small.<a id="revertButton31" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <h2 style="font-size:16px"><b>2.1 Design and Implementation</b></h2>
+          <div id="first32">
+            <p class="small">Semantic zooming <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">[15]</a> provides one potential solution for this problem. In semantic zooming, the scaling applied to an object depends on its relative significance ...<a  id="button32"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect32" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Semantic zooming <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">[15]</a> provides one potential solution for this problem. In semantic zooming, the scaling applied to an object depends on its relative significance. This approach is often used in cartography: a map of a country will retain critical information, such as the location of its capital, regardless of scale. Relatively minor information – for instance a small city – will diminish in its presentation rapidly as the scale increases, and will disappear when too small.<a id="revertButton32" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first33">
+            <p class="small"> <a  id="drag" style="text-decoration:none; cursor:pointer; color:#0000FF;">Figure 1</a> shows the interface of our document reader, which is similar to Adobe Acrobat. The navigational thumbnails appear on the left–hand side of the display ...<a  id="button33"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect33" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small"> <a  id="drag_figure1" style="text-decoration:none; cursor:pointer; color:#0000FF;">Figure 1</a> shows the interface of our document reader, which is similar to Adobe Acrobat. The navigational thumbnails appear on the left–hand side of the display. Our method of presentation brings two improvements.<a id="revertButton33" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first34">
+            <p class="small">The first enhancement is that when scrolling is rapid, we present only minimal information (i.e. title/header text) and only display further content, in descending order of triage significance, when the free computational resources of the application allow. This provides a highly fluid scrolling technique, which readily keeps pace with the user’s movement ...<a  id="button34"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect34" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">The first enhancement is that when scrolling is rapid, we present only minimal information (i.e. title/header text) and only display further content, in descending order of triage significance, when the free computational resources of the application allow. This provides a highly fluid scrolling technique, which readily keeps pace with the user’s movement. One common user complaint about digital document reading is the slow redraw speed that occurs during rapid scrolling navigation, and our method is targeted to mitigate this problem.<a id="revertButton34" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first35">
+            <p class="small">Our second improvement is to the thumbnails on the left of the display. In a traditional linear magnification, all text has an identical level of zoom applied ...<a  id="button35"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect35" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Our second improvement is to the thumbnails on the left of the display. In a traditional linear magnification, all text has an identical level of zoom applied. (See <a id="drag1" style="text-decoration:none; cursor:pointer; color:#0000FF;">Figure 2</a>, right).  owever, in our method (<a  id="drag2" style="text-decoration:none; cursor:pointer; color:#0000FF;">Figure 2</a> , left), we apply semantic zooming, increasing the relative size of title, heading, caption and emphasised text. Body text is initially reduced at the usual magnification, but on small scales (as in <a  id="drag3" style="text-decoration:none; cursor:pointer; color:#0000FF;">Figure 2</a> ) is simply “greeked”. Body content that would appear in the or very close to the extended header space is suppressed, ensuring the maximum legibility of prioritised information.<a id="revertButton35" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first36">
+            <p class="small">One underlying challenge is to identify the “critical content” that should be prioritised during scaling. We apply spatial parsing <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">[10]</a> and typographical heuristics to select key content ...<a  id="button36"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect36" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">One underlying challenge is to identify the “critical content” that should be prioritised during scaling. We apply spatial parsing <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">[10]</a> and typographical heuristics to select key content. Many investigations have shown that during triage and general reading, users regularly scan for heading text <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4</a>, <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF">13]</a>. Heading text is, thankfully, readily identified by its typographical emphasis: typically consisting of increased text size, application of emphasis (italic, bold or capitalisation), and change in face (e.g. a sans serif font).<a id="revertButton36" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first37">
+            <p class="small">Consistent typography within a document supports the identification of the pattern of typographical expression. Simple heuristics also improve feature extraction ...<a  id="button37"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect37" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">Consistent typography within a document supports the identification of the pattern of typographical expression. Simple heuristics also improve feature extraction. For example, the title usually appears at or near the top of the first page, and captions occur above or below their respective diagram or table. In total, we apply semantic priority in decreasing order to the document title, headings and sub–headings, captions and emphasised body text.<a id="revertButton37" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first38">
+            <p class="small">We also use spatial parsing <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">[10]</a> to identify margins, columns and other key layout features. Consequently, we limit sub– heading and other column–specific text to within the constraints of the original layout ...<a  id="button38"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect38" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">We also use spatial parsing <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">[10]</a> to identify margins, columns and other key layout features. Consequently, we limit sub– heading and other column–specific text to within the constraints of the original layout. Heading text is word–wrapped at its new relative text size: text that originally was on a single line may appear on multiple lines, and hyphenation is recalculated. Such an adjustment can be seen, for example, in the “Approaches to Navigation”header seen in Figure 2. We term our approach “Semantically Enhanced Thumbnails” (or SET).<a id="revertButton38" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first39">
+            <p class="small">Our current implementa<span class="style7">tion is built on the JPedal1 Java PDF renderer. We implemented a traditional linear zoom interface using JPedal’s thumbnail extraction facilities, and then a second interface using</span> the SET technique. </p>
+          </div></fieldset>
+</div></div>
+</div>
+</div>
+
+
+
+
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small3" >
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small3" >3. USER STUDY</p>
+	  <div id="pr_small">     
+     To evaluate the effectiveness of the SET method, we undertook a laboratory–based user study....</div>
+    </div>
+
+
+
+<div id="prototype" class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" >
+
+<div id="resizable3" class="ui-widget-content" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_prototype" style="width:99%">3. USER STUDY</p>
+  <a id="expand_All3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all3" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="overflow:auto; height:100%">
+  <div style="padding-top:10px; height:100%"><fieldset id="foottip">
+	 <div id="userStudyfirst1" ><p class="small">To evaluate the effectiveness of the SET method, we undertook a laboratory–based user study. The primary goal of the study was to identify the impact of the semantic zoom method on the readability of the document text ...<a id="userStudyButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+  	                
+   <div id="userStudyEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+To evaluate the effectiveness of the SET method, we undertook a laboratory–based user study. The primary goal of the study was to identify the impact of the semantic zoom method on the readability of the document text. While increasing the relative size of text – e.g. in the case of headings – clearly makes the individual words larger, this also impacts on the legibility of nearby text, which may be entirely occluded or made less readable. We therefore had a second goal of discerning the negative impact on the standard body text that was not scaled semantically.
+<a id="userStudyRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+					
+			<div>	<p class="small">Distortions of document content are also known to have a deleterious effect on user satisfaction with users rating “doctored” documents as having less authority and authenticity <a href="#footnote_ref17" style="text-decoration:none; color:#0000FF">[17]</a>. This leads to a third objective of judging the scale of negative impact of semantic zooming on subjective authority of the text.</p></div>
+  
+<h2><strong>3.1 Study Design</strong></h2>
+
+<div><p class="small">We recruited twelve participants for the study: a range of graduate, post–graduate students, research assistants and faculty staff from a department of computer science. Their ages ranged from 21 to 52, and included 10 males and 2 females.</p></div>  
+ <div><p class="small">The experiment followed a within–subjects design, with each participant using two different systems: the semantic zoom interface and a traditional scaled zoom interface. Two different corpora of documents were used, and a squared–design method was applied to both the mix of corpora and interface and to the ordering of use of the interfaces. Consequently, the effects from learning, ordering and document set should be balanced across the participants.</p></div> 
+ 
+<div id="userStudyfirst2" ><p class="small">Each participant session commenced with the elicitation of some basic demographic data and a summary of their existing use of document reader software. This was followed by two experimental sessions involving one interface each, in the order selected for the individual participant ...<a id="userStudyButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+	                
+   <div id="userStudyEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+Each participant session commenced with the elicitation of some basic demographic data and a summary of their existing use of document reader software. This was followed by two experimental sessions involving one interface each, in the order selected for the individual participant. Each experimental session started with an introduction to the reader software on a small set of documents not used in the experiment, and a self–directed period of familiarisation. Following this step, the experiment was undertaken on a fixed set of documents and a battery of document navigation tasks. During this period, a number of timings were taken, and observational data was gathered on the participant’s behaviour. Each experimental session concluded with obtaining the user’s subjective evaluation of the interface. The entire session ended with a semi–structured post–completion interview that elicited the user’s overall preferences between the two systems.
+<a id="userStudyRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+                             
+   
+
+<div id="userStudyfirst3" ><p class="small">The tasks are similar to those of Cockburn et al <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a>. Cockburn’s task set was targeted on supporting within–document navigation on a known text. In contrast, during document triage navigation is targeted on locating familiar word patterns, with a priority given to certain text areas (e.g. title and headings) ...<a id="userStudyButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+	                
+   <div id="userStudyEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+The tasks are similar to those of Cockburn et al <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a>. Cockburn’s task set was targeted on supporting within–document navigation on a known text. In contrast, during document triage navigation is targeted on locating familiar word patterns, with a priority given to certain text areas (e.g. title and headings). We therefore tailored our tasks to reproduce these known navigational patterns from document triage. Each task set contained six individual tasks: two overview tasks (identify overall document structure); two focussed tasks (locate a specific heading: one with an exact heading match, one with an approximate match); two tasks to locate detailed information not corresponding to document structure (one for a caption, one for text).
+<a id="userStudyRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+
+<div><p class="small">The task documents were taken from the ACM digital library. We anticipated that the familiar format would encourage natural behaviour. The content was from a range of topics, so there was unlikely to be any specific effect from topic expertise within computer science. All documents were 12 pages or less.</p></div>
+</fieldset>	<br />
+</div></div>
+</div></div>
+
+	
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small4">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small4">4. RESULT</p>
+ <div id="c_small"> 
+In this section, we will commence by reporting the initial information we obtained during the pre–study questionnaire, before continuing to the main subjective feedback received from our participants....</div></div>
+
+
+
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="conclusion"><div id="resizable4" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px;  padding: 5px 5px 5px 5px;">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_conclusion" style="width:99%">4. RESULT</p>
+   <a id="expand_All4" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all4" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="overflow:auto; height:100%">
+  <div style="padding-top:10px; height:100%"><fieldset id="foottip">
+      	<div><p class="small">In this section, we will commence by reporting the initial information we obtained during the pre–study questionnaire, before continuing to the main subjective feedback received from our participants. Performance data is not systematically reported here as our focus is on legibility and user requirements, rather than speed on a closed task.</p></div>
+				
+	<h2><strong>4.1 Participant Profiles</strong></h2>
+	
+				
+                  <div id="userResultfirst1" ><p class="small">Basic demographic data on our participants was reported
+above. The pre–test questionnaire obtained details on their
+existing use of digital documents ...<a id="userResultButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+	                
+   <div id="userResultEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+Basic demographic data on our participants was reported above. The pre–test questionnaire obtained details on their existing use of digital documents. Eight participants reported using digital documents on a daily basis, and all would be fairly characterised as intensive users of digital documents. Eleven participants preferred the medium of paper for their reading. Seven reported this preference for all uses, whilst others reported the same preference subject to exceptional circumstances: e.g. four reported using electronic documents for skim reading documents.
+<a id="userResultRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		  
+	
+<div><p class="small">Browsing was the predominant reported strategy used to assess the structure of a printed text (9 participants), with five participants noting the use of tables of contents. Other factors reflected the known prioritised parts of documents during triage, such as abstracts (3 participants), and exploiting their domain specific knowledge of standard document structures. Turning to digital texts, the same strategies were reported, with one new tactic: the use of the within–document search facility (3 participants).</p></div>	
+
+<h2><strong>4.2 Quantitative Results</strong></h2>	
+
+<div id="userResultfirst2" ><p class="small">Participants successfully completed all the tasks in all conditions. They rated the legibility of five elements of the document: titles, headings, sub–headings, captions and body text ...<a id="userResultButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+Participants successfully completed all the tasks in all conditions. They rated the legibility of five elements of the document: titles, headings, sub–headings, captions and body text. Each of these were scored on a six–point scale, from “easy to read” to “cannot read anything”. In addition, the clarity of document structure was scored on a four–point scale, and three summative measures (ease–of–use, practicality and overall) were taken on a ten–point score.
+<a id="userResultRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+<div><p class="small">The ease–of–use for the semantic zoom system was rated at 8.27 (sd=1.10), while the traditional linear zoom scored 5.82 (sd=2.14); this difference proved statistically significant (p &lt;0.01; t=4.04 using Student’s t–test). The other summative scores provided similar values.</p></div>
+
+<div id="userResultfirst3" ><p class="small">The difference in legibility between the two interfaces varied across different elements of the text. The scores for body text were very similar: SET scoring 1.42 (sd=0.51) versus 1.50 (sd=0.52) for the traditional presentation ...<a id="userResultButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+The difference in legibility between the two interfaces varied across different elements of the text. The scores for body text were very similar: SET scoring 1.42 (sd=0.51) versus 1.50 (sd=0.52) for the traditional presentation. As the two interfaces scaled body text in the same manner, but with loss of content in the case of the semantic zoom interface, this outcome is unsurprising. In both interfaces, the legibility was consistently descriptively rated as either “cannot read: looks like words” or “cannot read anything”. The other text items were consistently rated as retaining better legibility, but with mixed results in terms of absolute readability. Captions remained hard to read, with the typical rating being “barely readable” in the SET mode, while 10 users rated the linear view “cannot read anything”.
+<a id="userResultRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+<div id="userResultfirst4" ><p class="small">The impact of the different presentations on performance varied in degree. For the focussed navigation tasks, the SET method prove consistently faster (1.79s versus 3.51s averages, p&lt;0.05) ...<a id="userResultButton4"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect4" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+The impact of the different presentations on performance varied in degree. For the focussed navigation tasks, the SET method prove consistently faster (1.79s versus 3.51s averages, p&lt;0.05). However, for the overview tasks, the impact was diluted with participants spending more time reading and skimming text rather than simply locating chosen head-ings. The SET average time was 28.9s versus 30.1s for the linear scaling method. The differentiation in these tasks came more from the user behaviour and satisfaction than the time taken.
+<a id="userResultRevertButton4" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+  <h2><strong>4.3 Qualitative Data</strong></h2>
+  
+  <div id="userResultfirst5" ><p class="small">Participants’ qualitative feedback uncovered both the benefits of the new system and their inherent interaction requirements during triage. Document structure prove to be a lynchpin to the experience of users. ...<a id="userResultButton5"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect5" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">                   				
+Participants’ qualitative feedback uncovered both the benefits of the new system and their inherent interaction requirements during triage. Document structure prove to be a lynchpin to the experience of users. Our new system rated higher for clarity of document structure (again see 
+ <a  id="drag4" style="text-decoration:none; cursor:pointer; color:#0000FF;">table 1</a>
+
+), and the visibility and legibility prove to be critical when our participants explained their rating. Participant 9 said of linear zoom that“everything on the page is so small it looks the same”, whereas for the semantic zoom they reported that “I can see the headings at a glance when scrolling”. It should be noted that scrolling was the navigational option preferred by 9 of our twelve participants.
+<a id="userResultRevertButton5" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+  
+ <div id="userResultfirst6" ><p class="small">However, we were concerned about the necessary distortions – or more precisely omissions – that occurred to give additional space for headings and captions. As anticipated, some users did observe and criticise these ...<a id="userResultButton6"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect6" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+However, we were concerned about the necessary distortions – or more precisely omissions – that occurred to give additional space for headings and captions. As anticipated, some users did observe and criticise these. The preservation of title data came at the expense of sometime losing author’s names, which was noted by participant 11. Two other participants complained about distortion or loss more broadly: e.g. participant 4 valued that the linear zoom was a “true representation” of the page, though they rated the SET view higher for document structure clarity.<a id="userResultRevertButton6" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		 
+ 
+ <div id="userResultfirst7" ><p class="small"> Our participants also reflected on the significance of knowing a document on their use of thumbnails. In our pre– study interview, one participant noted that they only used thumbnails for navigation when using a familiar document ...<a id="userResultButton7"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    <div id="userResultEffect7" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+Our participants also reflected on the significance of knowing a document on their use of thumbnails. In our pre– study interview, one participant noted that they only used thumbnails for navigation when using a familiar document. In the post–study interview, three further participants observed that the linear zoom thumbnails were satisfactory for familiar documents only. No such reservations were made concerning the SET thumbnails.<a id="userResultRevertButton7" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	 
+<h2><strong>4.4 Observational Data</strong></h2> 
+  <div id="userResultfirst8" ><p class="small"> The behavioural patterns of our participants corroborated the self–reported behaviours that emerged in the pre–test questionnaire and post–completion interviews. When using the traditional interface, 10 participants read texts linearly, using the standard page controls or scrolling ...<a id="userResultButton8"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    <div id="userResultEffect8" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">                  				
+The behavioural patterns of our participants corroborated the self–reported behaviours that emerged in the pre–test questionnaire and post–completion interviews. When using the traditional interface, 10 participants read texts linearly, using the standard page controls or scrolling. An alternative strategy, used by all participants for at least one task, was to guess the likely location of target content, based on their domain–specific knowledge of typical document structure. This approximation would be revised in light of the content found at the chosen destination.<a id="userResultRevertButton8" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+ 
+ <div><p class="small">During the study, participants showed little use of thumbnails for navigation in the traditional presentation. What use there was occurred predominantly in those who used that interface second (following the SET condition), and was coupled with the approximate navigation strategy just discussed. In contrast, thumbnail use was much higher in the SET condition, with all participants interacting with the thumbnail list during each task ...</p></div>
+</fieldset> 
+</div> 
+ </div></div></div>
+ 
+ 
+ <div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small6">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small6" >5. DISCUSSION</p>
+      <div id="d_small"> [1] D. Cutting, D. Karger, J. Pedersen, and J. Tukey. &ldquo;Scatter/Gather: A Cluster-based Approach to Browsing Large Document Collections&rdquo;. Proc. Of 15th SIGIR (1992).<br/>
+        [2] P. Pirolli. Information Foraging Theory. Oxford University Press (2007).<br/>
+      </div>
+</div>
+ 
+ 
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="discusion"><div id="resizable5" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; padding: 5px 5px 5px 5px;">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_discusion" style="width:99%">4. DISCUSSION</p> 
+ <a id="expand_All5" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all5" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">     
+		  <fieldset id="foottip">
+				<div><p class="small">The patterns of within–document navigation we observed, including linearity and selective drill–down, mirrored that reported related research <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4]</a> and earlier research on reading in digital documents generally <a href="#footnote_ref12" style="text-decoration:none; color:#0000FF">[12]</a>. This provides supporting evidence for the validity of our other findings.</p></div>
+				
+<div id="userDiscussionfirst1" ><p class="small">As we have already noted, researchers have anticipated that use and usefulness of thumbnails would vary between known and unknown documents. To our knowledge this behaviour has not been experimentally evidenced before ...<a id="userDiscussionButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userDiscussionEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">
+As we have already noted, researchers have anticipated that use and usefulness of thumbnails would vary between known and unknown documents. To our knowledge this behaviour has not been experimentally evidenced before. The study confirms this extant expectation. Thumbnail interaction researchers such as Cockburn <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a> target navigation on known documents. Our data suggests that the findings of their research will need reinterpretation, and probably re–evaluation, for unseen content.
+<a id="userDiscussionRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+
+
+<div id="userDiscussionfirst2" ><p class="small">The SET thumbnails were consistently rated as providing more readable text. Despite the fact that under most conditions, the body text in the SET display was certainly illegible (as it was greeked), this had no negative impact on our users’ rating of the main text display ...<a id="userDiscussionButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userDiscussionEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">
+The SET thumbnails were consistently rated as providing more readable text. Despite the fact that under most conditions, the body text in the SET display was certainly illegible (as it was greeked), this had no negative impact on our users’ rating of the main text display. The slight distortion of content was only noted by a third of our users. The SET thumbnails were consistently rated as having higher readability than traditional thumbnails. This seems to have positively affected the participant’s sense of document structure. The small penalty of sacrificing further the already poor display of body text was more than offset by the benefits in the readability of headings and captions.
+<a id="userDiscussionRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+
+<div id="userDiscussionfirst3" ><p class="small">An alternative to thumbnails is to use a supplementary outliner–view alongside the main document display. This can be done, with additional mark–up, in any PDF document ...<a id="userDiscussionButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userDiscussionEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small"> An alternative to thumbnails is to use a supplementary outliner–view alongside the main document display. This can be done, with additional mark–up, in any PDF document. However, in practice many PDFs lack this explicit information. Our review of literature for this research was surprisingly silent on the use of this feature, and it may be that its infrequent presence leads to low take–up. In contrast, scrolling is frequently reported as the dominant overview technique <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">[4</a>, <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF">13]</a>, and SET can improve that interaction. Our text extraction techniques could easily provide an additional outline view, and a comparison of SET versus an outline or table–of–contents view is a worthwhile avenue for further research
+<a id="userDiscussionRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+<div><p class="small">It should be noted that the documents that our participants worked with were relatively short. We anticipate that the benefits of the SET or similar approaches would become more pronounced in longer texts such as books.</p></div>  
+</fieldset>
+              </div>
+            </div>
+          </div>
+ </div>
+ 
+ 	
+	
+
+ <div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small7">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small7" >6. RELATED WORK</p>
+      <div id="rw_small"> Considerable attention has been paid in recent years to within–document navigation techniques. One leading researcher in this area is Cockburn, who has introduced and refined a number of techniques such as Speed Dependent Automatic Zooming <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">[9</a>, <a href="#footnote_ref7" style="text-decoration:none; color:#0000FF">7]</a>, and Space–Filling Thumbnails <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a> ...<br/>
+      </div>
+</div>
+ 
+ 
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="related"><div d="resizable6" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px;  padding: 5px 5px 5px 5px;">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_related" style="width:99%">6. RELATED WORK</p> 
+  <a id="expand_All6" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all6" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">  
+<fieldset id="foottip">	
+<div id="userWorkfirst1" ><p class="small">Considerable attention has been paid in recent years to within–document navigation techniques. One leading researcher in this area is Cockburn, who has introduced and refined a number of techniques such as Speed Dependent Automatic Zooming <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">[9</a>, <a href="#footnote_ref7" style="text-decoration:none; color:#0000FF">7]</a>, and Space–Filling Thumbnails <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a> ...<a id="userWorkButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userWorkEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">
+Considerable attention has been paid in recent years to within–document navigation techniques. One leading researcher in this area is Cockburn, who has introduced and refined a number of techniques such as Speed Dependent Automatic Zooming <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">[9</a>, <a href="#footnote_ref7" style="text-decoration:none; color:#0000FF">7]</a>, and Space–Filling Thumbnails <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">[6]</a>. However, as we noted above, 
+<a href="#section" id="usersection" style="font-size:8px; text-decoration:none; cursor:pointer" >
+Sec. 3</a>
+<a>
+</a>
+, these methods have been assessed in their ability to support navigation within a known document.
+<a id="userWorkRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+
+<div id="userWorkfirst2" ><p class="small">Cockburn and others have noted the problems of legibility in such methods. All text suffers significantly, as displayed content changes both size and location dynamically <a href="#footnote_ref5" style="text-decoration:none; color:#0000FF">[5</a>, <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">6]</a> ...<a id="userWorkButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userWorkEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">
+Cockburn and others have noted the problems of legibility in such methods. All text suffers significantly, as displayed content changes both size and location dynamically <a href="#footnote_ref5" style="text-decoration:none; color:#0000FF">[5</a>, <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">6]</a>. Tracking a moving target whose size alters at the same time causes major problems to the human eye. However, overall patterns (e.g. of whitespace, headings, etc.) remain sufficiently clear to allow the user to identify their location in the text. Our technique limits both the changes in location and size for the critical elements used by users during triage skimming. Our method outperforms simple linear zooming, which outperforms SDAZ and SFT methods in terms of retaining legibility.
+<a id="userWorkRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>			
+
+
+<div><p class="small">The semantically enhanced view technique can readily be combined with the SDAZ or SFT methods. A SET view can be rendered rapidly, and our implementation suppresses full rendering during rapid movement. This retains a smooth scrolling or zooming behaviour, which is a prerequisite for the SDAZ interaction.</p></div>
+
+<div id="userWorkfirst3" ><p class="small">Lam and Baudisch <a href="#footnote_ref11" style="text-decoration:none; color:#0000FF">[11]</a> also applied a form of semantic zooming to a document reader. However, in their case, the goal was to support reading within a single web page on a small screen display. To achieve this, small–sized (body) text was cropped and abbreviated en masse to minimise the total required display space, and interaction allowed the user to reveal hidden text on a topic of interest ...<a id="userWorkButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userWorkEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small"> Lam and Baudisch <a href="#footnote_ref11" style="text-decoration:none; color:#0000FF">[11]</a> also applied a form of semantic zooming to a document reader. However, in their case, the goal was to support reading within a single web page on a small screen display. To achieve this, small–sized (body) text was cropped and abbreviated en masse to minimise the total required display space, and interaction allowed the user to reveal hidden text on a topic of interest. Their general findings are supportive of the use of semantic zooming: e.g. that its use reduces the amount of zoom magnification change required to read a document. However, the task model is of drilling down within a document to a pre– determined point, rather than to evaluate a document as a whole, or identify its structure. Our objectives are therefore complementary and widen the scientific understanding of how semantic zoom can be used. <a id="userWorkRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+     </fieldset>         </div>
+            </div>
+          </div>
+ </div>
+ 
+ 
+  <div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small8">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small8" >7. FUTURE WORK</p>
+      <div id="fw_small"> The research reported here demonstrates that the utility of thumbnails for within–document navigation during triage can readily be improved.....<br/>
+      </div>
+</div>
+ 
+ 
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="future"><div d="resizable8" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; padding: 5px 5px 5px 5px;">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_future" style="width:99%">7. FUTURE WORK</p> 
+  <a id="expand_All8" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all8" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">  
+	<fieldset id="foottip">
+ <div id="userFurtherfirst1" ><p class="small">The research reported here demonstrates that the utility of thumbnails for within–document navigation during triage can readily be improved. However, our current findings cannot be considered as canonical, final evidence ...<a id="userFurtherButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userFurtherEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The research reported here demonstrates that the utility of thumbnails for within–document navigation during triage can readily be improved. However, our current findings cannot be considered as canonical, final evidence. Further studies will need to investigate SET thumbnails and other approaches that give greater visibility to triage–sensitive content. SET needs to be compared against alternative approaches, to discover both the underlying principles of enhanced presentation that best support triage work and the best reification of those principles in a working software tool. From this viewpoint, this paper can only be the starting point in a much more systematic and thorough investigation of support for document triage.<a id="userFurtherRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+	 <div id="userFurtherfirst2" ><p class="small">In addition to exploring further avenues for providing enhanced overviews, there are also a number of opportunities for improving the current SET approach. The absence of integration with the user’s wider information seeking activity is one clear route for future work in this area ...<a id="userFurtherButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userFurtherEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">In addition to exploring further avenues for providing enhanced overviews, there are also a number of opportunities for improving the current SET approach. The absence of integration with the user’s wider information seeking activity is one clear route for future work in this area. Even the relatively naive method of ingesting the user’s search terms and then treating those as prioritised content within the SET thumbnails may give an improvement, as the current technique, which often greeks body text, fails to make visible non–heading content that better matches the user’s needs. Such a simple approach can be rendered more sophisticated using a number of methods for finding alternative terms through synonyms or documents in the user’s personal collection of material.<a id="userFurtherRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+	 
+	 <div id="userFurtherfirst3" ><p class="small">The design of the experiment did not investigate the impact of the new design on the users’ actual relevance judgements. Further study on this, including the impact on wider information seeking behaviour is required ...<a id="userFurtherButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+	 <div id="userFurtherEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The design of the experiment did not investigate the impact of the new design on the users’ actual relevance judgements. Further study on this, including the impact on wider information seeking behaviour is required. Our dependency on full, paginated documents means that many extant corpora for rigorous evaluation cannot be used, as they only contain plain text documents. There are also significant methodological issues to be resolved on how to measure and evaluate changes to information seeking goals.<a id="userFurtherRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	 	
+   </fieldset>           </div>
+            </div>
+          </div>
+ </div>
+ 
+
+
+
+
+  <div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small9">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small9" >8. CONCLUSSION</p>
+      <div id="co_small"> The process of document triage plays a critical role in the information activity of users. Traditional thumbnail representations, though commonplace in document reader software, suffer low readability and only provide useful support in familiar documents ...<br/>
+      </div>
+</div>
+ 
+ 
+
+
+<div class="thelanguage" style="display:none; margin-left:auto; margin-right:auto; width:838px" id="con1">
+<div d="resizable7" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; padding: 5px 5px 5px 5px;">
+  <p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_con1" style="width:99%">8. CONCLUSSION</p> 
+  <a id="expand_All7" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all7" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">  
+	<fieldset id="foottip">
+  	<div id="userConclusionfirst1" ><p class="small">The process of document triage plays a critical role in the information activity of users. Traditional thumbnail representations, though commonplace in document reader software, suffer low readability and only provide useful support in familiar documents ...<a id="userConclusionButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userConclusionEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The process of document triage plays a critical role in the information activity of users. Traditional thumbnail representations, though commonplace in document reader software, suffer low readability and only provide useful support in familiar documents. Semantic thumbnails provide a means for improving the effectiveness of users’ interactions with new literature, through enhanced readability of headings and other content that are particularly exploited during the relevance judgement process.<a id="userConclusionRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+<div><p class="small"> Further research is needed to identify the impact of improved navigation on the precision of document triage. It also may alter the impact of triage on the information seeking context, through changing the pattern of users discovering or resolving their information goals. There is a complementary challenge in discovering how much the user’s context can be used to highlight or make visible content of likely relevance to the user.  </p></div> 	
+   </fieldset>           </div>
+            </div>
+          </div>
+ </div>
+ 
+
+
+ 
+
+
+
+ 
+ 
+
+<div class="ui-widget-content style6 ui-tabs-panel ui-widget-content ui-corner-bottom" id="small5">
+      <p class="ui-accordion-header ui-helper-reset ui-state-default ui-corner-all" id="p_small5" >9. REFERENCES</p>
+      <div id="r_small"><ol> <li>
+						A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen. A diary study of work-related reading: design implications for digital reading devices. <i>In CHI’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, 1998. ACM Press/Addison-Wesley Publishing Co.</i> 
+				  </li>					
+					</ol><br/>
+      </div>
+</div>
+    
+
+<div class="thelanguage" id="reference" style="display:none; margin-left:auto; margin-right:auto; width:838px">
+
+<div id="resizable10" class="ui-widget-content" style="overflow:hidden;  font:Arial, Helvetica, sans-serif; font-size:12px;  padding: 5px 5px 5px 5px; "><p class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_reference" style="width:99%">9. REFERENCES</p>
+ <a id="r_default" style="cursor:pointer; font-size:9px;text-decoration:none;"	>Default</a>&nbsp;&nbsp;
+	  <a id="r_date" style="cursor:pointer;  font-size:9px;text-decoration:none;">By Date of Publication</a>&nbsp;&nbsp;
+	  <a id="r_author" style="cursor:pointer; font-size:9px; text-decoration:none;  ">By Author Name</a>
+  <div style="overflow:auto; height:100%; padding:2px;" id="rdefault">           
+				
+				<ol>
+					<li>
+						A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen. A diary study of work-related reading: design implications for digital reading devices. <i>In CHI’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, 1998. ACM Press/Addison-Wesley Publishing Co.</i> 
+				  </li>					
+					<li>
+						R. Badi, S. Bae, J. M. Moore, K. Meintanis, A. Zacchi, H. Hsieh, F. Shipman, and C. C. Marshall. Recognizing user interest and document value from reading and organizing activities in document triage. <i>In Procs. IUI ’06, pages 218–225. ACM Press, 2006.</i>
+					</li>					
+					<li>
+						M. J. Bates. The design of browsing and berrypicking techniques for the online search interface. <i>Online Review, 13(5):407–424, 1989.</i>
+					</li>					
+					<li>
+						G. Buchanan and F. Loizides. Investigating document triage on paper and electronic media. <i>In Proc. European Conference on Digital Libraries, pages 416–426. Springer, 2007.</i>
+					</li>					
+					<li>
+						N. Chen, F. Guimbretiere, M. Dixon, C. Lewis, and M. Agrawala. Navigation techniques for dual-display e-book readers. In CHI ’08: Proceeding of the navigation.<i> In JCDL 05: Proceedings of the tweenty-sixeth annual SIGCHI conference on Human factor in computer system, pages 1779-1788, New York, NY, USA, 2008. ACM.</i>
+					</li>					
+					<li>
+						A. Cockburn, C. Gutwin, and J. Alexander. Faster document navigation with space-filling thumbnails.<i> In CHI ’06: Proceedings of the SIGCHI conference on Human Factors in computing systems, pages 1–10, New York, NY, USA, 2006. ACM.</i>
+					</li>					
+					<li>
+						A. Cockburn, J. Savage, and A. Wallace. Tuning and testing scrolling interfaces that automatically zoom. <i>In CHI ’05: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 71–80. ACM, 2005.</i>
+					</li>					
+					<li>
+						C. Cool, N. J. Belkin, and P. B. Kantor. Characteristics of text a
+ecting relevance judgments. <i>In Procs. 14th National Online Meeting, pages 77–84. Learned Society, 1993.</i>
+					</li>										
+					<li>
+						T. Igarashi and K. Hinckley. Speed-dependent automatic zooming for browsing large documents. <i>In UIST ’00: Proceedings of the 13th annual ACM symposium on User interface software and technology, pages 139–148, New York, NY, USA, 2000. ACM.</i>
+					</li>
+					
+					<li>
+						F. Lakin. Visual grammars for visual languages. <i>In Proceedings AAAI-87, pages 683–688, July 1987.</i>
+					</li>
+					
+					<li>
+						H. Lam and P. Baudisch. Summary thumbnails: readable overviews for small screen web browsers. <i>In Proceedings SIGCHI Conference, pages 681–690. ACM, 2005.</i>
+					</li>
+					
+					<li>
+						Z. Liu. Reading behavior in the digital environment. <i>Journal of Documentation, 60:700–712, 2005.</i>
+					</li>
+					
+					<li>
+						C. C. Marshall and S. Bly. Turning the page on navigation. <i>In JCDL ’05: Proceedings of the 5th ACM/IEEE-CS joint conference on Digital libraries, pages 225–234, New York, NY, USA, 2005. ACM.</i>
+					</li>
+					
+					<li>
+						K. O’Hara and A. Sellen. A comparison of reading paper and on-line documents. <i>In CHI ’97: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 335–342, New York, NY, USA, 1997. ACM.</i>
+					</li>
+					
+					<li>
+						K. Perlin and D. Fox. Pad: an alternative approach to the computer interface. <i>In SIGGRAPH ’93: Proceedings of the 20th annual conference on Computer graphics and interactive techniques, pages 57–64, New York, NY, USA, 1993. ACM.</i>
+					</li>
+					
+					<li>
+						T. Saracevic. Comparative effects of titles, abstracts and full text on relevance judgments. <i>Journal of the American Society for Inf. Science, 22:126–139, 1969.</i>
+					</li>
+					
+					<li>
+						C. Warwick, M. Terras, P. Huntington, and N. Pappa. If you build it will they come? the lairah study: Quantifying the use of online resources in the arts and humanities through statistical analysis of user log data. <i>Literary and Linguistic Computing, 23:85–102, 2008.</i>
+					</li>
+					
+				</ol>
+							
+            </div>
+              
+            <div style="overflow:auto; height:100%; padding:2px;" id="rdate">
+   
+				
+				<ol>
+					<li>
+						C. Warwick, M. Terras, P. Huntington, and N. Pappa. If you build it will they come? the lairah study: Quantifying the use of online resources in the arts and humanities through statistical analysis of user log data. <i>Literary and Linguistic Computing, 23:85–102, <b>2008</b>.</i>
+					</li>
+					
+					<li>
+						N. Chen, F. Guimbretiere, M. Dixon, C. Lewis, and M. Agrawala. Navigation techniques for dual-display e-book readers. In CHI ’08: Proceeding of the navigation.<i> In JCDL 05: Proceedings of the tweenty-sixeth annual SIGCHI conference on Human factor in computer system, pages 1779-1788, New York, NY, USA, <b>2008</b>. ACM.</i>
+					</li>
+					
+					<li>
+						G. Buchanan and F. Loizides. Investigating document triage on paper and electronic media. <i>In Proc. European Conference on Digital Libraries, pages 416–426. Springer, <b>2007</b>.</i>
+					</li>
+					
+					<li>
+						A. Cockburn, C. Gutwin, and J. Alexander. Faster document navigation with space-filling thumbnails.<i> In CHI ’06: Proceedings of the SIGCHI conference on Human Factors in computing systems, pages 1–10, New York, NY, USA, <b>2006</b>. ACM.</i>
+					</li>
+					
+					<li>
+						R. Badi, S. Bae, J. M. Moore, K. Meintanis, A. Zacchi, H. Hsieh, F. Shipman, and C. C. Marshall. Recognizing user interest and document value from reading and organizing activities in document triage. <i>In Procs. IUI ’06, pages 218–225. ACM Press, <b>2006</b>.</i>
+					</li>
+					
+					<li>
+						A. Cockburn, J. Savage, and A. Wallace. Tuning and testing scrolling interfaces that automatically zoom. <i>In CHI ’05: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 71–80. ACM, <b>2005</b>.</i>
+					</li>
+					
+					<li>
+						C. C. Marshall and S. Bly. Turning the page on navigation. <i>In JCDL ’05: Proceedings of the 5th ACM/IEEE-CS joint conference on Digital libraries, pages 225–234, New York, NY, USA, <b>2005</b>. ACM.</i>
+					</li>
+					
+					<li>
+						H. Lam and P. Baudisch. Summary thumbnails: readable overviews for small screen web browsers. <i>In Proceedings SIGCHI Conference, pages 681–690. ACM, <b>2005</b>.</i>
+					</li>
+					
+						<li>
+						Z. Liu. Reading behavior in the digital environment. <i>Journal of Documentation, 60:700–712, <b>2005</b>.</i>
+					</li>
+					
+						<li>
+						T. Igarashi and K. Hinckley. Speed-dependent automatic zooming for browsing large documents. <i>In UIST ’00: Proceedings of the 13th annual ACM symposium on User interface software and technology, pages 139–148, New York, NY, USA, <b>2000</b>. ACM.</i>
+					</li>
+					
+					<li>
+						A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen. A diary study of work-related reading: design implications for digital reading devices. <i>In CHI’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, <b>1998</b>. ACM Press/Addison-Wesley Publishing Co.</i>
+					</li>
+					
+					<li>
+						K. O’Hara and A. Sellen. A comparison of reading paper and on-line documents. <i>In CHI ’97: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 335–342, New York, NY, USA, <b>1997</b>. ACM.</i>
+					</li>
+					
+					<li>
+						C. Cool, N. J. Belkin, and P. B. Kantor. Characteristics of text a
+ecting relevance judgments. <i>In Procs. 14th National Online Meeting, pages 77–84. Learned Society, <b>1993</b>.</i>
+					</li>
+					
+					<li>
+						K. Perlin and D. Fox. Pad: an alternative approach to the computer interface. <i>In SIGGRAPH ’93: Proceedings of the 20th annual conference on Computer graphics and interactive techniques, pages 57–64, New York, NY, USA, <b>1993</b>. ACM.</i>
+					</li>
+					
+					<li>
+						M. J. Bates. The design of browsing and berrypicking techniques for the online search interface. <i>Online Review, 13(5):407–424, <b>1989</b>.</i>
+					</li>
+					
+					<li>
+						F. Lakin. Visual grammars for visual languages. <i>In Proceedings AAAI-87, pages 683–688, July <b>1987</b>.</i>
+					</li>
+					
+					<li>
+						T. Saracevic. Comparative effects of titles, abstracts and full text on relevance judgments. <i>Journal of the American Society for Inf. Science, 22:126–139, <b>1969</b>.</i>
+					</li>
+				</ol>
+														
+            </div>
+        
+            <div style="overflow:auto; height:100%; padding:2px;" id="rauthor">
+               
+				
+				<ol>
+					<li>
+						<b>A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen.</b> A diary study of work-related reading: design implications for digital reading devices. <i>In CHI’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, 1998. ACM Press/Addison-Wesley Publishing Co.</i>
+					</li>
+					
+					<li>
+						<b>A. Cockburn, C. Gutwin, and J. Alexander. </b>Faster document navigation with space-filling thumbnails.<i> In CHI ’06: Proceedings of the SIGCHI conference on Human Factors in computing systems, pages 1–10, New York, NY, USA, 2006. ACM.</i>
+					</li>
+					
+					<li>
+						<b>A. Cockburn, J. Savage, and A. Wallace. </b>Tuning and testing scrolling interfaces that automatically zoom. <i>In CHI ’05: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 71–80. ACM, 2005.</i>
+					</li>
+					
+					<li>
+						<b>C. C. Marshall and S. Bly. </b>Turning the page on navigation. <i>In JCDL ’05: Proceedings of the 5th ACM/IEEE-CS joint conference on Digital libraries, pages 225–234, New York, NY, USA, 2005. ACM.</i>
+					</li>
+					
+					<li>
+						<b>C. Cool, N. J. Belkin, and P. B. Kantor. </b>Characteristics of text a
+ecting relevance judgments. <i>In Procs. 14th National Online Meeting, pages 77–84. Learned Society, 1993.</i>
+					</li>
+					
+					<li>
+						<b>C. Warwick, M. Terras, P. Huntington, and N. Pappa. </b>If you build it will they come? the lairah study: Quantifying the use of online resources in the arts and humanities through statistical analysis of user log data. <i>Literary and Linguistic Computing, 23:85–102, 2008.</i>
+					</li>
+					
+					<li>
+						<b>F. Lakin. </b>Visual grammars for visual languages. <i>In Proceedings AAAI-87, pages 683–688, July 1987.</i>
+					</li>
+					
+					<li>
+						<b>G. Buchanan and F. Loizides.</b> Investigating document triage on paper and electronic media. <i>In Proc. European Conference on Digital Libraries, pages 416–426. Springer, 2007.</i>
+					</li>
+					
+					<li>
+						<b>H. Lam and P. Baudisch. </b>Summary thumbnails: readable overviews for small screen web browsers. <i>In Proceedings SIGCHI Conference, pages 681–690. ACM, 2005.</i>
+					</li>
+					
+					<li>
+						<b>K. O’Hara and A. Sellen. </b>A comparison of reading paper and on-line documents. <i>In CHI ’97: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 335–342, New York, NY, USA, 1997. ACM.</i>
+					</li>
+					
+					<li>
+						<b>K. Perlin and D. Fox. </b>Pad: an alternative approach to the computer interface. <i>In SIGGRAPH ’93: Proceedings of the 20th annual conference on Computer graphics and interactive techniques, pages 57–64, New York, NY, USA, 1993. ACM.</i>
+					</li>
+					
+					<li>
+						<b>M. J. Bates.</b> The design of browsing and berrypicking techniques for the online search interface. <i>Online Review, 13(5):407–424, 1989.</i>
+					</li>
+					
+					<li>
+						<b>N. Chen, F. Guimbretiere, M. Dixon, C. Lewis, and M. Agrawala.</b> Navigation techniques for dual-display e-book readers. In CHI ’08: Proceeding of the navigation.<i> In JCDL 05: Proceedings of the tweenty-sixeth annual SIGCHI conference on Human factor in computer system, pages 1779-1788, New York, NY, USA, 2008. ACM.</i>
+					</li>
+					
+					<li>
+						<b>R. Badi, S. Bae, J. M. Moore, K. Meintanis, A. Zacchi, H. Hsieh, F. Shipman, and C. C. Marshall.</b> Recognizing user interest and document value from reading and organizing activities in document triage. <i>In Procs. IUI ’06, pages 218–225. ACM Press, 2006.</i>
+					</li>
+					
+					<li>
+						<b>T. Igarashi and K. Hinckley. </b>Speed-dependent automatic zooming for browsing large documents. <i>In UIST ’00: Proceedings of the 13th annual ACM symposium on User interface software and technology, pages 139–148, New York, NY, USA, 2000. ACM.</i>
+					</li>
+					
+					<li>
+						<b>T. Saracevic. </b>Comparative effects of titles, abstracts and full text on relevance judgments. <i>Journal of the American Society for Inf. Science, 22:126–139, 1969.</i>
+					</li>
+					
+					<li>
+						<b>Z. Liu. </b>Reading behavior in the digital environment. <i>Journal of Documentation, 60:700–712, 2005.</i>
+					</li>
+					
+				</ol>								  
+            </div>
+</div></div>
+
+
+
+
+
+
+ 
+	
+  
+<! refrence sections>
+        <div id="footnote_ref1" style="display:none; width:100px; height:100px"> <strong>Author: </strong>A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen.<br/>
+            <strong> Title:</strong>A diary study of work-related reading: design implications for digital reading devices. <br />
+          In CHI ’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, 1998. ACM Press/Addison-Wesley Publishing Co.</div>
+          <div id="footnote_ref2" style="display:none; width:100px; height:100px"> <strong>Author: </strong>R. Badi, S. Bae, J. M. Moore, K. Meintanis, A. Zacchi, H. Hsieh, F. Shipman, and C. C. Marshall.<br />
+            <strong> Title:</strong>Recognizing user interest and document value from reading and organizing activities in document 				triage.<br />
+            <i>In Procs. IUI ’06, pages 218–225. ACM Press, 2006.</i></div>
+          <div id="footnote_ref3" style="display:none; width:100px; height:100px"> <strong>Author: </strong>M. J. Bates.<br/>
+            <strong> Title:</strong>The design of browsing and berrypicking techniques for the online search interface. <br />
+            Online Review, 13(5):407–424, 1989.</div>
+          <div id="footnote_ref4" style="display:none; width:100px; height:100px"> <strong>Author: </strong>G. Buchanan and F. Loizides.<br/>
+            <strong> Title:</strong>Investigating document triage on paper and electronic media. <br />
+            In Proc. European Conference on Digital Libraries, pages 416–426. Springer, 2007.</div>
+          <div id="footnote_ref5" style="display:none; width:100px; height:100px"> <strong>Author: </strong>N. Chen, F. Guimbretiere, M. Dixon, C. Lewis, and M. Agrawala.<br/>
+            <strong> Title:</strong>Navigation techniques for dual-display e-book readers. <br />
+            In CHI ’08: Proceeding of the twenty-sixth annual SIGCHI conference on Human factors in computing systems, pages 1779–1788, New York, NY, USA, 2008. ACM.</div>
+          <div id="footnote_ref6" style="display:none; width:100px; height:100px"> <strong>Author: </strong>A. Cockburn, C. Gutwin, and J. Alexander.<br/>
+            <strong> Title:</strong>Faster document navigation with space-filling thumbnails. <br />
+            In CHI ’06: Proceedings of the SIGCHI conference on Human Factors in computing systems, pages 1–10, New York, NY, USA, 2006. ACM.</div>
+          <div id="footnote_ref7" style="display:none; width:100px; height:100px"> <strong>Author: </strong>A. Cockburn, J. Savage, and A. Wallace.<br/>
+            <strong> Title:</strong>Tuning and testing scrolling interfaces that automatically zoom. <br />
+            In CHI ’05: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 71–80. ACM, 2005.</div>
+          <div id="footnote_ref8" style="display:none; width:100px; height:100px"> <strong>Author: </strong>C. Cool, N. J. Belkin, and P. B. Kantor.<br/>
+            <strong> Title:</strong>Characteristics of text affecting relevance judgments. <br />
+            In Procs. 14th National Online Meeting, pages 77–84. Learned Society, 1993.</div>
+          <div id="footnote_ref9" style="display:none; width:100px; height:100px"> <strong>Author: </strong>T. Igarashi and K. Hinckley.<br/>
+            <strong> Title:</strong>Speed-dependent automatic zooming for browsing large documents. <br />
+            In UIST ’00: Proceedings of the 13th annual ACM symposium on User interface software and technology, pages 139–148, New York, NY, USA, 2000. ACM.</div>
+          <div id="footnote_ref10" style="display:none; width:100px; height:100px"> <strong>Author: </strong>F. Lakin.<br/>
+            <strong> Title:</strong>Visual grammars for visual languages. <br />
+            In Proceedings AAAI-87, pages 683–688, July 1987.</div>
+          <div id="footnote_ref11" style="display:none; width:100px; height:100px"> <strong>Author: </strong>H. Lam and P. Baudisch.<br/>
+            <strong> Title:</strong>Summary thumbnails: readable overviews for small screen web browsers. <br />
+            In Proceedings SIGCHI Conference, pages 681–690. ACM, 2005.</div>
+          <div id="footnote_ref12" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Z. Liu.<br/>
+            <strong> Title:</strong>Reading behavior in the digital environment. <br />
+            Journal of Documentation, 60:700–712, 2005.</div>
+          <div id="footnote_ref13" style="display:none; width:100px; height:100px"> <strong>Author: </strong>C. C. Marshall and S. Bly.<br/>
+            <strong> Title:</strong>Turning the page on navigation. <br />
+            In JCDL ’05: Proceedings of the 5th ACM/IEEE-CS joint conference on Digital libraries, pages 225–234, New York, NY, USA, 2005. ACM.</div>
+          <div id="footnote_ref14" style="display:none; width:100px; height:100px"> <strong>Author: </strong>K. O’Hara and A. Sellen.<br/>
+            <strong> Title:</strong>A comparison of reading paper and on-line documents. <br />
+            In CHI ’97: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 335–342, New York, NY, USA, 1997. ACM.</div>
+          <div id="footnote_ref15" style="display:none; width:100px; height:100px"> <strong>Author: </strong>K. Perlin and D. Fox.<br/>
+            <strong> Title:</strong>Pad: an alternative approach to the computer interface. <br />
+            In SIGGRAPH ’93: Proceedings of the 20th annual conference on Computer graphics and interactive techniques, pages 57–64, New York, NY, USA, 1993. ACM.</div>
+          <div id="footnote_ref16" style="display:none; width:100px; height:100px; background-color:#D8E3FA;"> <strong>Author: </strong>T. Saracevic.<br/>
+            <strong> Title:</strong>Comparative effects of titles, abstracts and full text on relevance judgments. <br />
+            Journal of the American Society for Inf. Science, 22:126–139, 1969.</div>
+          <div id="footnote_ref17" style="display:none; width:100px; height:100px; background-color:#D8E3FA;"> <strong>Author: </strong>C. Warwick, M. Terras, P. Huntington, and N. Pappa.<br/>
+            <strong> Title:</strong>If you build it will they come? the lairah study:Quantifying the use of online resources in the arts and humanities through statistical analysis of user log data. <br />
+            Literary and Linguistic Computing, 23:85–102, 2008.</div>
+          <! End refrence section>
+		  
+		  
+		  
+		  
+		  
+        <div id="draggable" style="position:absolute; z-index:2;display:none; width:400px;  border:none;"><img src="images/figure1_improving_Skimming.png" width="400px" style="border:solid; border-color:#5AB3FA;" /><a style="cursor:pointer" id="closedrag"><img src="images/Close.png" width="15px" /></a></div>
+          <div id="draggable1" style="position:absolute; z-index:2;display:none; width:400px;  border:none;"><img src="images/figure2_improving_Skimming.png" width="400px" style="border:solid; border-color:#5AB3FA;"/> <a style="cursor:pointer" id="closedrag1"><img src="images/Close.png" width="15px" /></a></div>
+		     <div id="draggable2" style="position:absolute; z-index:2;display:none; width:400px;   border:none;"><img src="images/table1_improving_Skimming.png" width="400px" style="border:solid; border-color:#5AB3FA;"/> <a style="cursor:pointer" id="closedrag2"><img src="images/Close.png" width="15px" /></a></div>
+   	
+
+</body>
+</html>
+

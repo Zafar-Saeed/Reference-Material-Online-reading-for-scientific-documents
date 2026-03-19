@@ -1,0 +1,2360 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml2/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+
+<script type="text/javascript" src="js/google.js"></script>
+<script type="text/javascript" src="js/jquery.floating.js"></script>
+
+<script type="text/javascript" src="js/ddaccordion.js">
+
+
+
+</script>
+
+<style type="text/css">
+    p.small {line-height:150%;}
+	#draggable { width: 150px; height: 150px; padding: 0.5em; }
+	#draggable1 { width: 150px; height: 150px; padding: 0.5em; }
+	#draggable2 { width: 150px; height: 150px; padding: 0.5em; }
+
+	#floatMenu {
+		position: absolute; left: 0px; top: 10px;
+		}
+		#floatMenu ul {
+			margin-bottom:20px;
+			list-style-type:none;
+			}
+			#floatMenu ul li a {
+				display:block;
+				border:1px solid #999;
+				background-color:#222;
+				border-left:6px solid #999;
+				text-decoration:none;
+				color:#ccc;
+				padding:2px 2px 2px 1px;
+				cursor:pointer;
+			}
+			#floatMenu ul li a:hover {
+				color:#fff;
+				background-color:#333333;
+			}
+			#floatMenu ul.menu1 li a:hover {
+				border-color:#09f;
+			}
+			#floatMenu ul.menu2 li a:hover {
+				border-color:#9f0;
+			}
+			#floatMenu ul.menu3 li a:hover {
+				border-color:#f09;
+			}
+
+
+
+	</style>
+	
+<script type="text/javascript">
+	$(function() {
+		$("#draggable").draggable();
+		$("#draggable1").draggable();
+		$("#draggable2").draggable();
+	});
+	</script>
+
+<style type="text/css">
+
+.openpet{ /*class added to contents of 1st demo when they are open*/
+background: yellow;
+}
+
+.technology{ /*header of 2nd demo*/
+display:block;
+width:818px;
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+height:25px;
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+padding-top:5px;
+padding-left:5px;
+
+
+}
+
+.thelanguage{ /*class added to contents of 2nd demo when they are open*/
+width:824px;
+
+}
+
+
+.openlanguage{ /*class added to contents of 2nd demo when they are open*/
+color: green;
+}
+
+.closedlanguage{ /*class added to contents of 2nd demo when they are closed*/
+
+}
+
+</style>
+
+<link type="text/css" href="css/start/jquery-ui-1.7.2.custom.css" rel="Stylesheet" />	
+<script type="text/javascript" src="js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="js/jquery-ui-1.7.2.custom.min.js"></script>
+<script type="text/javascript" src="js/jquery.scrollTo-1.4.2-min.js"></script>
+<link rel="stylesheet" href="css/jquery.tooltip.css" />
+<link rel="stylesheet" href="css/screen.css" />
+<script src="js/jquery.bgiframe.js" type="text/javascript"></script>
+<script src="js/jquery.dimensions.js" type="text/javascript"></script>
+<script src="js/jquery.tooltip.js" type="text/javascript"></script>
+<script type="text/javascript" src="js/init.js"></script>
+<script type="text/javascript">
+
+$(function() {
+$('#set1 *').tooltip();
+
+$("#foottip a").tooltip({
+	bodyHandler: function() {
+		return $($(this).attr("href")).html();
+	},
+	showURL: false
+});
+
+$('#tonus').tooltip({
+	delay: 0,
+	showURL: false,
+	bodyHandler: function() {
+		return $("<img/>").attr("src", this.src);
+	}
+});
+
+$('#yahoo a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	fade: 250
+});
+
+$("select").tooltip({
+	left: 25
+});
+
+$("map > area").tooltip({ positionLeft: true });
+
+$("#fancy, #fancy2").tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	fixPNG: true,
+	showBody: " - ",
+	extraClass: "pretty fancy",
+	top: -15,
+	left: 5
+});
+
+$('#pretty').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	showBody: " - ",
+	extraClass: "pretty",
+	fixPNG: true,
+	left: -120,
+	left: 0
+});
+
+$('#right a').tooltip({
+	track: true,
+	delay: 0,
+	showURL: false,
+	extraClass: "right"
+});
+$('#right2 a').tooltip({ showURL: false, positionLeft: true });
+
+$("#block").click($.tooltip.block);
+
+});
+</script>
+
+<script src="js/chili-1.7.pack.js" type="text/javascript"></script>
+<style type="text/css">
+	#resizable { width: 818px; height:88px; padding: 5px; }
+	#resizable2 { width: 818px; height:400px; padding: 5px; }
+	#resizable3 { width: 818px; height:250px; padding: 5px; }
+	#resizable4 { width: 818px; height:120px; padding: 5px; }
+	#resizable6 { width: 818px; height:850px; padding: 5px; }
+	#resizable7 { width: 818px; height:165px; padding: 5px; }
+	#resizable8 { width: 818px; height:480px; padding: 5px; }
+	#resizable9 { width: 818px; height:280px; padding: 5px; }
+	#resizable10 { width: 818px; height:180px; padding: 5px; }	
+	#resizable h3 { text-align: center; margin: 0; }
+	#accordion h3 { text-align: left; margin: 0; font-size:14px; }
+	</style>
+	<script type="text/javascript">
+	$(function() {
+		$("#resizable").resizable({
+			maxHeight: 230,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+
+		});
+	});
+	$(function() {
+		$("#resizable2").resizable({
+			maxHeight:710,
+			minHeight: 10,
+			minWidth: 824,
+			maxWidth: 824,
+
+		});
+	});
+	$(function() {
+		$("#resizable3").resizable({
+			maxHeight:460,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+
+		});
+		
+	});
+	$(function() {
+		$("#resizable4").resizable({
+			maxHeight:410,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+		});
+		$("#resizable5").resizable({
+			maxHeight:2800,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+		});
+		$("#resizable6").resizable({
+			maxHeight:800,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+		});
+	});
+		$(function() {
+		
+		$("#resizable8").resizable({
+			maxHeight:800,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+
+		});
+		$("#resizable9").resizable({
+			maxHeight:500,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+		});	
+		$("#resizable10").resizable({
+			maxHeight:400,
+			maxWidth: 824,
+			minHeight: 10,
+			minWidth: 824
+		});	
+			
+	});
+	</script>
+	
+<script type="text/javascript">
+	
+	</script>
+	<style type="text/css">	
+		a:link{color:#FF0000;}
+		a:visited{color:#99FF33;}
+		a:hover{color:#FF0000; }
+		a:active{color:#FF0000;}	 
+	</style>	
+	<style type="text/css">
+		
+		
+		
+		#effect h3 { margin: 0; padding: 0.4em; text-align: center; }
+		
+	</style>
+	
+	<script type="text/javascript">
+	
+	$(document).ready(function(){
+	
+	
+	
+
+	 $("#effect2").hide();
+	 $("#effect11").hide();	 
+
+	 $("#effect3").hide();	 
+   
+$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable4").css('height','100%');
+      
+    });
+	
+	$("#button12").click(function () {
+   $("#first12").hide();
+   $("#effect12").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	$("#button13").click(function () {
+   $("#first13").hide();
+   $("#effect13").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	$("#button25").click(function () {
+   $("#first25").hide();
+   $("#effect25").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	
+	$("#button26").click(function () {
+   $("#first26").hide();
+   $("#effect26").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	$("#button27").click(function () {
+   $("#first27").hide();
+   $("#effect27").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	$("#button28").click(function () {
+   $("#first28").hide();
+   $("#effect28").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+		$("#button29").click(function () {
+   $("#first29").hide();
+   $("#effect29").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+		$("#button30").click(function () {
+   $("#first30").hide();
+   $("#effect30").show('slow');
+      $("#resizeable2").css('height','100%');
+    });
+	
+$("#revertButton").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandButton").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide('fast');
+	     
+    });
+	
+	
+	
+$("#button21").click(function () {
+   $("#first21").hide();
+   $("#effect21").show('slow');
+       $("#resizeable3").css('height','100%');
+    });
+	
+	$("#button22").click(function () {
+   $("#first22").hide();
+   $("#effect22").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button31").click(function () {
+   $("#first31").hide();
+   $("#effect31").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+			
+	$("#button32").click(function () {
+   $("#first32").hide();
+   $("#effect32").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button33").click(function () {
+   $("#first33").hide();
+   $("#effect33").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button34").click(function () {
+   $("#first34").hide();
+   $("#effect34").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button35").click(function () {
+   $("#first35").hide();
+   $("#effect35").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button36").click(function () {
+   $("#first36").hide();
+   $("#effect36").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button37").click(function () {
+   $("#first37").hide();
+   $("#effect37").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button38").click(function () {
+   $("#first38").hide();
+   $("#effect38").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button39").click(function () {
+   $("#first39").hide();
+   $("#effect39").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#button40").click(function () {
+   $("#first40").hide();
+   $("#effect40").show('slow');
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	
+$("#button2").click(function () {
+   $("#first2").hide();
+      $("#effect2").show('slow');
+    });
+	
+$("#button11").click(function () {
+   $("#first11").hide();
+   $("#effect11").show('slow');
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');
+   
+      
+    });
+	
+ $("#revertButton11").click(function () {
+   $("#first11").show('slow');
+   $("#effect11").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');
+   
+      
+    });
+	 $("#revertButton12").click(function () {
+   $("#first12").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton13").click(function () {
+   $("#first13").show('slow');
+   $("#effect13").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton25").click(function () {
+   $("#first25").show('slow');
+   $("#effect25").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton26").click(function () {
+   $("#first26").show('slow');
+   $("#effect12").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton27").click(function () {
+   $("#first27").show('slow');
+   $("#effect27").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton28").click(function () {
+   $("#first28").show('slow');
+   $("#effect28").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton29").click(function () {
+   $("#first29").show('slow');
+   $("#effect29").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	$("#revertButton30").click(function () {
+   $("#first30").show('slow');
+   $("#effect30").hide();
+     //$("#resizeable2").css('overflow','auto');
+	 $("#resizeable2").css('height','100%');      
+    });
+	
+$("#drag").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#drag_figure1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#closedrag").click(function(e) {
+
+      $("#draggable").hide('slow');
+    });
+	
+	$("#drag7").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-375;
+	$("#draggable").css({top: tPosY, left: tPosX}); 
+      $("#draggable").show('slow');
+    });
+	$("#drag10").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	
+	
+	
+	
+	
+	
+	
+	
+	$("#drag1").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	
+	$("#drag2").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag3").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-330;
+	$("#draggable1").css({top: tPosY, left: tPosX}); 
+      $("#draggable1").show('slow');
+    });
+	$("#drag4").click(function(e) {
+	var tPosX=e.pageX;
+	var tPosY=e.pageY-200;
+	$("#draggable2").css({top: tPosY, left: tPosX}); 
+      $("#draggable2").show('slow');
+    });
+	$("#closedrag1").click(function(e) {
+
+      $("#draggable1").hide('slow');
+    });
+	
+	$("#closedrag2").click(function(e) {
+
+      $("#draggable2").hide('slow');
+    });	
+		
+$("#all1").click(function () {
+    $("#effect11").hide('fast');
+    $("#effect12").hide('fast');
+	$("#effect13").hide('fast');
+	$("#effect25").hide('fast');
+	$("#effect26").hide('fast');
+	$("#effect27").hide('fast');
+	$("#effect28").hide('fast');
+	$("#effect29").hide('fast');
+	$("#effect30").hide('fast');
+	$("#resizable2").css('height','100%');
+	
+	$("#first11").show('slow');
+    $("#first12").show('slow');
+	$("#first13").show('slow');
+	$("#first25").show('slow');
+	$("#first26").show('slow');
+	$("#first27").show('slow');
+	$("#first28").show('slow');
+	$("#first29").show('slow');
+	$("#first30").show('slow');
+      
+    });
+	
+	$("#expandAll").click(function () {
+    $("#effect11").show('slow');
+    $("#effect12").show('slow');
+	$("#effect13").show('slow');
+	$("#effect25").show('slow');
+	$("#effect26").show('slow');
+	$("#effect27").show('slow');
+	$("#effect28").show('slow');
+	$("#effect29").show('slow');
+	$("#effect30").show('slow');
+	$("#resizable2").css('height','100%');
+	
+	$("#first11").hide('fast');
+    $("#first12").hide('fast');
+	$("#first13").hide('fast');
+	$("#first25").hide('fast');
+	$("#first26").hide('fast');
+	$("#first27").hide('fast');
+	$("#first28").hide('fast');
+	$("#first29").hide('fast');
+	$("#first30").hide('fast');
+      
+    });
+	
+$("#all2").click(function () {
+	
+    $("#effect21").hide('fast');
+    $("#effect22").hide('fast');
+	$("#effect31").hide('fast');
+	$("#effect32").hide('fast');
+	$("#effect33").hide('fast');
+	$("#effect34").hide('fast');
+	$("#effect35").hide('fast');
+	$("#effect36").hide('fast');
+	$("#effect37").hide('fast');
+	$("#effect38").hide('fast');
+	$("#effect39").hide('fast');
+	$("#effect40").hide('fast');
+	  
+	$("#first21").show('slow');
+	$("#first22").show('slow');
+	$("#first31").show('slow');
+	$("#first32").show('slow');
+	$("#first33").show('slow');
+	$("#first34").show('slow');
+	$("#first35").show('slow');
+	$("#first36").show('slow');
+	$("#first37").show('slow');
+	$("#first38").show('slow');
+	$("#first39").show('slow');
+	$("#first40").show('slow');
+	$("#resizable3").css('height','100%');
+	});
+	
+	$("#expandAll2").click(function () {	
+    $("#effect21").show('slow');
+    $("#effect22").show('slow');	
+	$("#effect31").show('slow');
+	$("#effect32").show('slow');
+	$("#effect33").show('slow');
+	$("#effect34").show('slow');
+	$("#effect35").show('slow');
+	$("#effect36").show('slow');
+	$("#effect37").show('slow');
+	$("#effect38").show('slow');
+		  
+	$("#first21").hide('fast');
+	$("#first22").hide('fast');
+	$("#first31").hide('fast');
+	$("#first32").hide('fast');
+	$("#first33").hide('fast');
+	$("#first34").hide('fast');
+	$("#first35").hide('fast');
+	$("#first36").hide('fast');
+	$("#first37").hide('fast');
+	$("#first38").hide('fast');
+	
+	
+	$("#resizable3").css('height','100%');
+	});
+	
+
+	$("#all3").click(function () {
+    $("#userStudyEffect1").hide('fast');
+	$("#userStudyEffect2").hide('fast');
+	$("#userStudyEffect3").hide('fast');
+	
+	$("#resizable4").css('height','100%');    
+	$("#userStudyfirst1").show('slow');
+	$("#userStudyfirst2").show('slow');
+	$("#userStudyfirst3").show('slow');
+    });
+	$("#expand_All3").click(function () {
+    $("#userStudyfirst1").hide();
+	$("#userStudyfirst2").hide();
+	$("#userStudyfirst3").hide();
+	$("#resizable4").css('height','100%');    
+	$("#userStudyEffect1").show('slow');
+	$("#userStudyEffect2").show('slow');
+	$("#userStudyEffect3").show('slow');
+    });
+	
+$("#userStudyButton1").click(function () {
+   $("#userStudyfirst1").hide();
+   $("#userStudyEffect1").show('slow');
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userStudyRevertButton1").click(function () {
+   $("#userStudyfirst1").show('slow');
+   $("#userStudyEffect1").hide();
+    $("#resizeable4").css('height','100%');      
+    });
+	
+	$("#userStudyButton2").click(function () {
+   $("#userStudyfirst2").hide();
+   $("#userStudyEffect2").show('slow');
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userStudyRevertButton2").click(function () {
+   $("#userStudyfirst2").show('slow');
+   $("#userStudyEffect2").hide();
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userStudyButton3").click(function () {
+   $("#userStudyfirst3").hide();
+   $("#userStudyEffect3").show('slow');
+    $("#resizeable4").css('height','100%');      
+    });
+	$("#userStudyRevertButton3").click(function () {
+   $("#userStudyfirst3").show('slow');
+   $("#userStudyEffect3").hide();
+    $("#resizeable4").css('height','100%');      
+    });
+	
+	$("#userResultButton1").click(function () {
+   $("#userResultfirst1").hide();
+   $("#userResultEffect1").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton1").click(function () {
+   $("#userResultfirst1").show('slow');
+   $("#userResultEffect1").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton2").click(function () {
+   $("#userResultfirst2").hide();
+   $("#userResultEffect2").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton2").click(function () {
+   $("#userResultfirst2").show('slow');
+   $("#userResultEffect2").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	
+	$("#userResultButton3").click(function () {
+   $("#userResultfirst3").hide();
+   $("#userResultEffect3").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton3").click(function () {
+   $("#userResultfirst3").show('slow');
+   $("#userResultEffect3").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton4").click(function () {
+   $("#userResultfirst4").hide();
+   $("#userResultEffect4").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton4").click(function () {
+   $("#userResultfirst4").show('slow');
+   $("#userResultEffect4").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton5").click(function () {
+   $("#userResultfirst5").hide();
+   $("#userResultEffect5").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton5").click(function () {
+   $("#userResultfirst5").show('slow');
+   $("#userResultEffect5").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton6").click(function () {
+   $("#userResultfirst6").hide();
+   $("#userResultEffect6").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton6").click(function () {
+   $("#userResultfirst6").show('slow');
+   $("#userResultEffect6").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton7").click(function () {
+   $("#userResultfirst7").hide();
+   $("#userResultEffect7").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton7").click(function () {
+   $("#userResultfirst7").show('slow');
+   $("#userResultEffect7").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton8").click(function () {
+   $("#userResultfirst8").hide();
+   $("#userResultEffect8").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton8").click(function () {
+   $("#userResultfirst8").show('slow');
+   $("#userResultEffect8").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton9").click(function () {
+   $("#userResultfirst9").hide();
+   $("#userResultEffect9").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton9").click(function () {
+   $("#userResultfirst9").show('slow');
+   $("#userResultEffect9").hide();
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultButton10").click(function () {
+   $("#userResultfirst10").hide();
+   $("#userResultEffect10").show('slow');
+    $("#resizeable7").css('height','100%');      
+    });
+	$("#userResultRevertButton10").click(function () {
+   $("#userResultfirst10").show('slow');
+   $("#userResultEffect10").hide();
+    $("#resizeable7").css('height','100%');      
+    });	
+	
+
+	$("#userDiscussionButton1").click(function () {
+   $("#userDiscussionfirst1").hide();
+   $("#userDiscussionEffect1").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton1").click(function () {
+   $("#userDiscussionfirst1").show('slow');
+   $("#userDiscussionEffect1").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+		$("#userDiscussionButton2").click(function () {
+   $("#userDiscussionfirst2").hide();
+   $("#userDiscussionEffect2").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton2").click(function () {
+   $("#userDiscussionfirst2").show('slow');
+   $("#userDiscussionEffect2").hide();
+    $("#resizeable8").css('height','100%');      
+    });
+		$("#userDiscussionButton3").click(function () {
+   $("#userDiscussionfirst3").hide();
+   $("#userDiscussionEffect3").show('slow');
+    $("#resizeable8").css('height','100%');      
+    });
+	$("#userDiscussionRevertButton3").click(function () {
+   $("#userDiscussionfirst3").show('slow');
+   $("#userDiscussionEffect3").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	
+	
+	$("#userWorkButton1").click(function () {
+   $("#userWorkfirst1").hide();
+   $("#userWorkEffect1").show('slow');
+    $("#resizeable9").css('height','100%');      
+    });
+	$("#userWorkRevertButton1").click(function () {
+   $("#userWorkfirst1").show('slow');
+   $("#userWorkEffect1").hide();
+    $("#resizeable9").css('height','100%');      
+    });
+		$("#userWorkButton2").click(function () {
+   $("#userWorkfirst2").hide();
+   $("#userWorkEffect2").show('slow');
+    $("#resizeable9").css('height','100%');      
+    });
+	$("#userWorkRevertButton2").click(function () {
+   $("#userWorkfirst2").show('slow');
+   $("#userWorkEffect2").hide();
+    $("#resizeable9").css('height','100%');      
+    });
+		$("#userWorkButton3").click(function () {
+   $("#userWorkfirst3").hide();
+   $("#userWorkEffect3").show('slow');
+    $("#resizeable9").css('height','100%');      
+    });
+	$("#userWorkRevertButton3").click(function () {
+   $("#userWorkfirst3").show('slow');
+   $("#userWorkEffect3").hide();
+    $("#resizeable9").css('height','100%');      
+    });
+	
+	
+	$("#userConclusionButton1").click(function () {
+   $("#userConclusionfirst1").hide();
+   $("#userConclusionEffect1").show('slow');
+    $("#resizeable5").css('height','100%');      
+    });
+	$("#userConclusionRevertButton1").click(function () {
+   $("#userConclusionfirst1").show('slow');
+   $("#userConclusionEffect1").hide();
+    $("#resizeable5").css('height','100%');      
+    });
+	
+	$("#userFurtherButton1").click(function () {
+   $("#userFurtherfirst1").hide();
+   $("#userFurtherEffect1").show('slow');
+    $("#resizeable10").css('height','100%');      
+    });
+	$("#userFurtherRevertButton1").click(function () {
+   $("#userFurtherfirst1").show('slow');
+   $("#userFurtherEffect1").hide();
+    $("#resizeable10").css('height','100%');      
+    });
+	$("#userFurtherButton2").click(function () {
+   $("#userFurtherfirst2").hide();
+   $("#userFurtherEffect2").show('slow');
+    $("#resizeable10").css('height','100%');      
+    });
+	$("#userFurtherRevertButton2").click(function () {
+   $("#userFurtherfirst2").show('slow');
+   $("#userFurtherEffect2").hide();
+    $("#resizeable10").css('height','100%');      
+    });
+	$("#userFurtherButton3").click(function () {
+   $("#userFurtherfirst3").hide();
+   $("#userFurtherEffect3").show('slow');
+    $("#resizeable10").css('height','100%');      
+    });
+	$("#userFurtherRevertButton3").click(function () {
+   $("#userFurtherfirst3").show('slow');
+   $("#userFurtherEffect3").hide();
+    $("#resizeable10").css('height','100%');      
+    });
+	
+	
+$("#revertButton21").click(function () {
+    $("#first21").show('slow');
+    $("#effect21").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton22").click(function () {
+    $("#first22").show('slow');
+    $("#effect22").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton31").click(function () {
+    $("#first31").show('slow');
+    $("#effect31").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton32").click(function () {
+    $("#first32").show('slow');
+    $("#effect32").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton33").click(function () {
+    $("#first33").show('slow');
+    $("#effect33").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton34").click(function () {
+    $("#first34").show('slow');
+    $("#effect34").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton35").click(function () {
+    $("#first35").show('slow');
+    $("#effect35").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton36").click(function () {
+    $("#first36").show('slow');
+    $("#effect36").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton37").click(function () {
+    $("#first37").show('slow');
+    $("#effect37").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton38").click(function () {
+    $("#first38").show('slow');
+    $("#effect38").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton39").click(function () {
+    $("#first39").show('slow');
+    $("#effect39").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	$("#revertButton40").click(function () {
+    $("#first40").show('slow');
+    $("#effect40").hide();
+    $("#resizeable3").css('height','100%');      
+    });
+	
+	
+	
+	$("#all").click(function () {
+    $("#effect").hide('fast');
+	$("#resizable").css('height','100%');
+    $("#first").show('slow');
+	     
+    });
+	$("#expandall").click(function () {
+    $("#effect").show('slow');
+	$("#resizable").css('height','100%');
+    $("#first").hide();
+	     
+    });	
+	
+$("#all4").click(function () {
+    $("#userResultEffect1").hide('fast');
+	$("#userResultEffect2").hide('fast');
+	$("#userResultEffect3").hide('fast');
+	$("#userResultEffect4").hide('fast');
+	$("#userResultEffect5").hide('fast');
+	$("#userResultEffect6").hide('fast');
+	$("#userResultEffect7").hide('fast');
+	$("#userResultEffect8").hide('fast');
+	$("#userResultEffect9").hide('fast');
+	$("#userResultEffect10").hide('fast');
+	
+	$("#resizable7").css('height','100%');    
+	$("#userResultfirst1").show('slow');
+	$("#userResultfirst2").show('slow');
+	$("#userResultfirst3").show('slow');
+	$("#userResultfirst4").show('slow');
+	$("#userResultfirst5").show('slow');
+	$("#userResultfirst6").show('slow');
+	$("#userResultfirst7").show('slow');
+	$("#userResultfirst8").show('slow');
+	$("#userResultfirst9").show('slow');
+	$("#userResultfirst10").show('slow');
+    });
+	$("#expand_All4").click(function () {
+    $("#userResultfirst1").hide();
+	$("#userResultfirst2").hide();
+	$("#userResultfirst3").hide();
+	$("#userResultfirst4").hide();
+	$("#userResultfirst5").hide();
+	$("#userResultfirst6").hide();
+	$("#userResultfirst7").hide();
+	$("#userResultfirst8").hide();
+	$("#userResultfirst9").hide();
+	$("#userResultfirst10").hide();
+	$("#resizable7").css('height','100%');    
+	$("#userResultEffect1").show('slow');
+	$("#userResultEffect2").show('slow');
+	$("#userResultEffect3").show('slow');
+	$("#userResultEffect4").show('slow');
+	$("#userResultEffect5").show('slow');
+	$("#userResultEffect6").show('slow');
+	$("#userResultEffect7").show('slow');
+	$("#userResultEffect8").show('slow');
+	$("#userResultEffect9").show('slow');
+	$("#userResultEffect10").show('slow');
+    });
+	
+	
+$("#all5").click(function () {
+    $("#userDiscussionEffect1").hide('fast');
+	$("#userDiscussionEffect2").hide('fast');
+	$("#userDiscussionEffect3").hide('fast');	
+	$("#resizable8").css('height','100%');    
+	$("#userDiscussionfirst1").show('slow');
+	$("#userDiscussionfirst2").show('slow');
+	$("#userDiscussionfirst3").show('slow');	
+    });
+	$("#expand_All5").click(function () {
+    $("#userDiscussionfirst1").hide();
+	$("#userDiscussionfirst2").hide();
+	$("#userDiscussionfirst3").hide();	
+	$("#resizable8").css('height','100%');    
+	$("#userDiscussionEffect1").show('slow');
+	$("#userDiscussionEffect2").show('slow');
+	$("#userDiscussionEffect3").show('slow');
+	
+    });
+	
+	$("#all6").click(function () {
+    $("#userWorkEffect1").hide('fast');
+	$("#userWorkEffect2").hide('fast');
+	$("#userWorkEffect3").hide('fast');	
+	$("#resizable9").css('height','100%');    
+	$("#userWorkfirst1").show('slow');
+	$("#userWorkfirst2").show('slow');
+	$("#userWorkfirst3").show('slow');	
+    });
+	$("#expand_All6").click(function () {
+    $("#userWorkfirst1").hide();
+	$("#userWorkfirst2").hide();
+	$("#userWorkfirst3").hide();	
+	$("#resizable9").css('height','100%');    
+	$("#userWorkEffect1").show('slow');
+	$("#userWorkEffect2").show('slow');
+	$("#userWorkEffect3").show('slow');
+	
+    });
+	
+$("#all7").click(function () {
+    $("#userConclusionEffect1").hide('fast');
+	$("#resizable9").css('height','100%');    
+	$("#userConclusionfirst1").show('slow');
+	
+    });
+	$("#expand_All7").click(function () {
+    $("#userConclusionfirst1").hide();
+	
+	$("#resizable9").css('height','100%');    
+	$("#userConclusionEffect1").show('slow');	
+    });
+	
+
+	$("#all8").click(function () {
+    $("#userFurtherEffect1").hide('fast');
+	$("#userFurtherEffect2").hide('fast');
+	$("#userFurtherEffect3").hide('fast');	
+	$("#resizable10").css('height','100%');    
+	$("#userFurtherfirst1").show('slow');
+	$("#userFurtherfirst2").show('slow');
+	$("#userFurtherfirst3").show('slow');	
+    });
+	$("#expand_All8").click(function () {
+    $("#userFurtherfirst1").hide();
+	$("#userFurtherfirst2").hide();
+	$("#userFurtherfirst3").hide();	
+	$("#resizable10").css('height','100%');    
+	$("#userFurtherEffect1").show('slow');
+	$("#userFurtherEffect2").show('slow');
+	$("#userFurtherEffect3").show('slow');
+	
+    });
+		
+	
+$("#r_date").click(function () {
+    $("#rauthor").hide('fast');	 
+	  $("#rdefault").hide('fast');
+	$("#rdate").show('fast');
+	
+    });
+	
+	$("#r_default").click(function () {
+    $("#rauthor").hide('fast');
+	 $("#rdate").hide('fast');	 
+	$("#rdefault").show('fast');	     
+    });
+	
+	
+	$("#r_author").click(function () {    
+	 $("#rdate").hide('fast');
+	  $("#rdefault").hide('fast');
+	$("#rauthor").show('fast');
+    });	
+	
+
+	$("#qw").click(function () {
+   
+	$("#resizable4").css('height','100px');
+    
+	     
+    });
+	
+///////////////////////	/////////////////////// TABS //////////////////////////////////////////////////////////////////////////
+$("#b_abstract").click(function () {
+    $("#abstract").show('slow');
+	$("#li_abstract").hide('slow');
+	$("#tabs-1").hide('slow');
+	     
+    });
+	
+	$("#t_abstract").click(function () {
+    $("#abstract").hide('slow');
+	$("#li_abstract").show('slow');
+	$("#tabs-1").show('slow'); 
+    });
+	
+	$("#b_discussion").click(function () {
+    $("#discussion").show('slow');
+	$("#li_discussion").hide('slow');
+	$("#tabs-7").hide('slow');
+	     
+    });
+	
+	$("#t_discussion").click(function () {
+    $("#discussion").hide('slow');
+	$("#li_discussion").show('slow');
+	$("#tabs-7").show('slow'); 
+    });
+	
+	$("#b_related").click(function () {
+    $("#related").show('slow');
+	$("#li_related").hide('slow');
+	$("#tabs-8").hide('slow');
+	     
+    });
+	
+	$("#t_related").click(function () {
+    $("#related").hide('slow');
+	$("#li_related").show('slow');
+	$("#tabs-8").show('slow'); 
+    });
+	
+		$("#b_future").click(function () {
+    $("#future").show('slow');
+	$("#li_future").hide('slow');
+	$("#tabs-9").hide('slow');
+	     
+    });
+	
+	$("#t_future").click(function () {
+    $("#future").hide('slow');
+	$("#li_future").show('slow');
+	$("#tabs-9").show('slow'); 
+    });
+	
+	$("#b_conclusion").click(function () {
+    $("#conclusion").show('slow');
+	$("#li_conclusion").hide('slow');
+	$("#tabs-10").hide('slow');
+	     
+    });
+	
+	$("#t_conclusion").click(function () {
+    $("#conclusion").hide('slow');
+	$("#li_conclusion").show('slow');
+	$("#tabs-10").show('slow'); 
+    });
+	
+	
+	$("#b_introduction").click(function () {
+    $("#introduction").show('slow');
+	$("#li_introduction").hide('slow');
+	 $("#tabs-2").hide('slow');
+    });
+	
+	$("#t_introduction").click(function () {
+    $("#introduction").hide('slow');
+	$("#li_introduction").show('slow');
+	$("#tabs-2").show('slow');
+	     
+    });
+	
+	$("#b_extension").click(function () {
+    $("#extension").show('slow');
+	$("#li_extension").hide('slow');
+	$("#tabs-3").hide('slow');
+	     
+    });
+	
+	$("#t_extension").click(function () {
+    $("#extension").hide('slow');
+	$("#li_extension").show('slow');
+	$("#tabs-3").show('slow');
+	     
+    });
+	
+	$("#b_study").click(function () {
+    $("#study").show('slow');
+	$("#li_study").hide('slow');
+	$("#tabs-4").hide('slow');
+	     
+    });
+	
+	$("#t_study").click(function () {
+    $("#study").hide('slow');
+	$("#li_study").show('slow');
+	$("#tabs-4").show('slow');
+	     
+    });
+	
+		$("#b_result").click(function () {
+    $("#result").show('slow');
+	$("#li_result").hide('slow');
+	$("#tabs-5").hide('slow');
+	     
+    });
+	
+	$("#t_result").click(function () {
+    $("#result").hide('slow');
+	$("#li_result").show('slow');
+	$("#tabs-5").show('slow');
+	     
+    });
+	
+	$("#b_reference").click(function () {
+    $("#reference").show('slow');
+	$("#li_reference").hide('slow');
+	$("#tabs-6").hide('slow');
+	     
+    });
+	
+	$("#t_reference").click(function () {
+    $("#reference").hide('slow');
+	$("#li_reference").show('slow');
+	$("#tabs-6").show('slow');
+	     
+    });
+	
+	$('#open').toggle(function() {
+     $("#li_discussion").show("slow");
+	 $("#li_related").show("slow");
+	  $("#li_conclusion").show("slow");
+	 $("#li_reference").show("slow");
+	  $("#li_future").show("slow");
+	  $("#li_abstract").hide("slow");
+	 $("#li_introduction").hide("slow");
+	  $("#li_extension").hide("slow");
+	 $("#li_study").hide("slow");
+	  $("#li_result").hide("slow");
+$("#my_image").attr("src","images/back-icon.png");
+	   
+
+      
+     
+}, function() {
+ $("#li_discussion").hide("slow");
+	 $("#li_related").hide("slow");
+	  $("#li_conclusion").hide("slow");
+	 $("#li_reference").hide("slow");
+	  $("#li_future").hide("slow");
+	  $("#li_abstract").show("slow");
+	 $("#li_introduction").show("slow");
+	  $("#li_extension").show("slow");
+	 $("#li_study").show("slow");
+	  $("#li_result").show("slow");
+	  
+   $("#my_image").attr("src","images/forward-icon.png");
+});
+	
+	
+
+  });
+
+	$(function() {
+
+		//run the currently selected effect
+		function runEffect(){
+			//get effect type from 
+						$('#first').hide('slow');
+						
+			var selectedEffect = $('#effectTypes').val();
+			
+			//most effect types need no options passed by default
+			var options = {};
+			//check if it's scale, transfer, or size - they need options explicitly set
+			if(selectedEffect == 'scale'){  options = {percent: 100}; }
+			else if(selectedEffect == 'transfer'){ options = { to: "#button", className: 'ui-effects-transfer' }; }
+			else if(selectedEffect == 'size'){ options = { to: {width: 280,height: 185} }; }
+			
+			//run the effect
+			$("#effect").show(selectedEffect,options,500,callback);
+		};
+		
+		//callback function to bring a hidden box back
+		function callback(){
+			$('#first').hide();
+		};
+		
+		//set effect from select menu value
+		$("#button1111").click(function() {
+		$("#resizeable").css('height','100px');
+			runEffect();
+			return false;
+		});
+		
+		$("#effect").hide();
+	});
+	
+	</script>
+
+
+
+
+<script type="text/javascript">
+function changeui()
+	{
+	resizeable2
+	alert("scroll");
+	}
+//Initialize 2nd demo:
+/*ddaccordion.init({
+	headerclass: "technology", //Shared CSS class name of headers group
+	contentclass: "thelanguage", //Shared CSS class name of contents group
+	revealtype: "click", //Reveal content when user clicks or onmouseover the header? Valid value: "click", "clickgo", or "mouseover"
+	mouseoverdelay: 200, //if revealtype="mouseover", set delay in milliseconds before header expands onMouseover
+	collapseprev: false, //Collapse previous content (so only one open at any time)? true/false 
+	defaultexpanded: [], //index of content(s) open by default [index1, index2, etc]. [] denotes no content.
+	onemustopen: false, //Specify whether at least one header should be open always (so never all headers closed)
+	animatedefault: false, //Should contents open by default be animated into view?
+	persiststate: false, //persist state of opened contents within browser session?
+	toggleclass: ["closedlanguage", "openlanguage"], //Two CSS classes to be applied to the header when it's collapsed and expanded, respectively ["class1", "class2"]
+	togglehtml: ["prefix", "<img src='images/sarrow.png' /> ", "<img src='images/darrow.png'  /> "], //Additional HTML added to the header when it's collapsed and expanded, respectively  ["position", "html1", "html2"] (see docs)
+	animatespeed: "fast", //speed of animation: integer in milliseconds (ie: 200), or keywords "fast", "normal", or "slow"
+	oninit:function(expandedindices){ //custom code to run when headers have initalized
+		//do nothing
+	},
+	onopenclose:function(header, index, state, isuseractivated){ //custom code to run whenever a header is opened or closed
+		//do nothing
+	}
+})*/
+
+</script>
+	<style type="text/css">
+		
+		
+		
+		#effect h3 { margin: 0; padding: 0.4em; text-align: center; }
+.style5 {font-size: 24px}
+    .style6 {font-size: 24}
+    .p_tech1 {display:block;
+
+
+cursor: hand;
+cursor: pointer;
+font: bold 1em Verdana;
+margin: 0px 0;
+
+color:#1C94C4;
+background:url(css/ui-lightness/images/ui-bg_glass_100_f6f6f6_1x400.png);
+background-repeat:repeat-x;
+border:thin;
+border-style:solid;
+border-color:#CCCCCC;
+
+padding:0.5em 0.5em 0.5em 2.2em;
+}
+    .style7 {font-size: 9%}
+.style9 {font-size: 12px}
+    .style10 {font-size: 10px; }
+	.style8 {font-size: 10px}
+	
+    body {
+	background-color: #66CCFF;
+}
+</style>
+	
+<script type="text/javascript">
+	$(function() {
+		$("#tabs").tabs({ event: 'mouseover' });
+	});
+	</script>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+</head>
+
+<body>
+<table width="685" height="80" border="0" align="center">
+  <tr>
+    <td colspan="4" align="center">&nbsp;</td>
+  </tr>
+  
+    <tr>
+    <td colspan="3" align="center"><span class="style6"><span class="style5">Bioinformatics in High School Biology Curricula: A Study
+of State Science Standards</span></span></td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td width="315" align="center"><span class="style6">  	Stephen H. Wefer</span></td>
+    <td width="11" align="center">&nbsp;</td>
+    <td width="297" align="center"><span class="style6">Keith Sheppard</span></td>
+    <td width="44" align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">Sachem High School East, Farmingville, NY 11738</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">Center for Science and Math Education, Stony
+Brook University, Stony Brook, NY 11794-5233</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+  <tr>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+    <td align="center">&nbsp;</td>
+  </tr>
+</table>
+<div style=" margin-left:90px;">
+<table width="900" border="0" align="center">
+  <tr>
+    <td width="14">&nbsp;</td>
+    <td width="859">&nbsp;</td>
+    <td width="13">&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>
+	
+	
+
+<div class="demo" style="width:824px">
+
+<div id="tabs">
+	<ul>
+	
+		<li id="li_abstract"><a id="b_abstract" href="#tabs-1">ABSTRACT</a></li>
+		<li id="li_introduction"><a id="b_introduction" href="#tabs-2">1. INTRODUCTION</a></li>
+		<li id="li_extension"><a id="b_extension" href="#tabs-3">2. PURPOSE</a></li>
+		<li id="li_study"><a id="b_study" href="#tabs-4">3. METHODS</a></li>
+		<li id="li_result"><a id="b_result" href="#tabs-5">4. RESULTS</a></li>
+		<li id="li_discussion" style="display:none"><a id="b_discussion" href="#tabs-7">5. GAPS ACROSS THE STANDARDS</a></li>		
+		<li id="li_related" style="display:none"><a id="b_related" href="#tabs-8">6. DISCUSSION</a></li>
+		<li id="li_reference" style="display:none"><a id="b_reference" href="#tabs-6">8. REFERENCES</a></li><div id="open"><img id="my_image" src="images/forward-icon.png" /></div>
+	</ul>
+	
+	 <fieldset id="foottip">
+<div id="tabs-1"><p class="small">
+The proliferation of bioinformatics in modern biology marks a modern revolution in science that promises to influence science education at all levels. This study analyzed secondary school science standards of 49 U.S. states (Iowa has no science framework) and the District of Columbia for content related to bioinformatics. The bioinformatics content of each state’s biology standards was analyzed and categorized into nine areas: Human Genome Project/genomics, forensics, evolution, classification, nucleotide variations, medicine, computer use, agriculture/food technology, and science technology and society/socioscientific issues<strong>...</strong></p>
+</div>	
+
+<div id="tabs-2">
+<div><fieldset id="foottip"><p class="small"> Bioinformatics is a modern, growing scientific field created by the intersection of biology, computer science, and information technology to support the storage, organization, and retrieval of biological data. (National Center for Biotechnology Information [NCBI], 2006). Recent developments in both
+molecular biology and information technology have made biological data much more readily available to scientists and to educational institutions, and this growing amount of data has created an “absolute requirement” for the use of computers
+to organize, analyze, and process such information. A notable example from the field has been the completion of the Human Genome Project<strong>...</strong></p></div>
+
+</div>
+
+<div id="tabs-3">
+		<p class="small">Given the broadly conceived goal of scientific literacy articulated in current science education reform literature, science educators should be aware of the potential of bioinformatics to influence and enhance secondary school biology curricula (American Association for the Advancement of Science [AAAS], 1993; National Research Council, 1996)<strong>...</strong></p>
+</div>
+
+<div id="tabs-4">
+		<p class="small">State science standards across 49 U.S. states (Iowa does not have state science standards) and the District of Columbia were evaluated to assess the degree to which they incorporated bioinformatics content and related issues. State framework documents were obtained from each state’s website (data collected summer 2005), and they were reviewed for bioinformatics content<strong>...</strong></p>
+	
+</div>
+
+<div id="tabs-5">
+		<p class="small">Despite the increasing incorporation of bioinformatics into the field of biology, the term bioinformatics does not occur in any of the state standards The degree to which related bioinformatics content and issues were articulated in state standards emerged in nine distinct areas<strong>...</strong></p>
+	
+</div>
+
+<div id="tabs-6">
+		<ol>
+					<li> American Association for the Advancement of Science (<b>1993</b>). Benchmarks On-Line. http://www.project2061.org/publications/ bsl/online/bolintro.htm (accessed 5 November 2007).</li>
+					
+					<li>
+						Biology Student Workbench. (<b>2007</b>). http://bsw-uiuc.net (accessed 5 November 2007).
+					</li>
+					
+					<li>
+						Bloom, M. (<b>2001</b>). Biology in silico: the bioinformatics revolution. Am. Biol. Teach. 63, 397–402.
+					</li>
+					
+					<li>
+						Bybee, R. W. (<b>1986</b>). Science Technology Society: 1985 Yearbook of the National Science Teachers Association: Washington, DC: National Science Teachers Association.
+					</li>
+					
+					<li>
+						Cambridge Health Institute (<b>2004</b>). Ethical, Legal and Social Implications (ELSI) of Human Genetics and Genomics. http://www.cgkp. org.uk/index.htm (accessed 5 November 2007).
+					</li>
+		</ol><br />
+	<strong>...</strong><br />
+	<strong>...</strong>
+</div>
+
+
+<div id="tabs-7">
+		<p class="small"> State standards that included statements about bioinformatics were generally ambiguous and overgeneralized. Although it is possible to meet existing standards using bioinformatics lessons, it would take the motivation and initiative of individual teachers to detect the relevance of the bioinformatics topic and to incorporate it into their lessons.<strong>...</strong></p>
+	
+</div>
+<div id="tabs-8">
+		<p class="small"> Standards that were categorized into the nine emergent themes did not specifically address how to teach bioinformatics. Many standards were simply not categorized into the nine emergent bioinformatics themes because of their vague nature. However, standards could be reworked or reworded to help guide teachers in ways to incorporate bioinformatics into their lessons.<strong>...</strong></p>
+	
+</div>
+</fieldset>
+
+</div>
+
+</div>
+<!-- End demo -->
+	
+
+<div id="abstract" class="thelanguage" style="display:none;" >
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_abstract">ABSTRACT</div>
+<div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" >
+ <a id="expandall" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+  <div  id="resizable">
+  <div style="overflow:auto; height:100%; padding:2px;">
+  
+
+	<div id="first"><p class="small">The proliferation of bioinformatics in modern biology marks a modern revolution in science that promises to influence science education at all levels. This study analyzed secondary school science standards of 49 U.S. states (Iowa has no science framework) and the District of Columbia for content related to bioinformatics. The bioinformatics content of each state’s biology standards was analyzed and categorized into nine areas: Human Genome Project/genomics, forensics, evolution, classification, nucleotide variations, medicine, computer use, agriculture/food technology, and science technology and society/socioscientific issues...<a  id="expandButton"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect" class="ui-widget-content ui-corner-all" style="border:none"><p class="small">The proliferation of bioinformatics in modern biology marks a modern revolution in science that promises to influence science education at all levels. This study analyzed secondary school science standards of 49 U.S. states (Iowa has no science framework) and the District of Columbia for content related to bioinformatics. The bioinformatics content of each state’s biology standards was analyzed and categorized into nine areas: Human Genome Project/genomics, forensics, evolution, classification, nucleotide variations, medicine, computer use, agriculture/food technology, and science technology and society/socioscientific issues. Findings indicated a generally low representation of bioinformatics-related content, which varied substantially across the different areas, with Human Genome Project/genomics and computer use being the lowest (8%), and evolution being the highest (64%) among states’ science frameworks. This essay concludes with recommendations for reworking/rewording existing standards to facilitate the goal of promoting science literacy among secondary school students.<a id="revertButton" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p> </div>
+		   
+		   
+		    </div></div>
+</div></div>
+
+
+<div id="introduction" class="thelanguage" style="display:none">
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_introduction">1. INTRODUCTION</div>
+  <div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="height:100%" >
+  <a id="expandAll" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all1" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+  <div  id="resizable2" >
+<div style="padding:2px;  height:100%"> 
+ <div style="overflow:auto; height:100%">
+
+   <fieldset id="foottip">
+                
+                <div id="first11" style="padding-top:10px"><p class="small"><p class="small">Bioinformatics is a modern, growing scientific field created by the intersection of biology, computer science, and information technology to support the storage, organization, and retrieval of biological data<a href="#footnote_ref25" style="text-decoration:none; color:#0000FF"> (National Center for Biotechnology Information [NCBI], 2006)</a>...<a id="button11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+                  <div id="effect11"  >
+                    <p class="small">Bioinformatics is a modern, growing scientific field created by the intersection of biology, computer science, and information technology to support the storage, organization, and retrieval of biological data <a href="#footnote_ref25" style="text-decoration:none; color:#0000FF">(National Center for Biotechnology Information [NCBI], 2006)</a>. Recent developments in both molecular biology and information technology have made biological data much more readily available to scientists and to educational institutions, and this growing amount of data has created an “absolute requirement” for the use of computers to organize, analyze, and process such information. A notable example from the field has been the completion of the Human Genome Project <a href="#footnote_ref17" style="text-decoration:none; color:#0000FF">(International Human Genome Sequencing Consortium, 2004)</a>. According to the <a href="#footnote_ref25" style="text-decoration:none; color:#0000FF">NCBI</a>, “the ultimate goal of the field [bioinformatics] is to enable the discovery of new biological insights as well as to create a global perspective from which unifying principles in biology can be discerned” <a href="#footnote_ref25" style="text-decoration:none; color:#0000FF">(NCBI, 2006)</a>. Bioinformatics is not only revolutionizing modern biology but also redefining how biological research is carried out, and it is impacting industrial and medical practices<a href="#footnote_ref3" style="text-decoration:none; color:#0000FF"> (Bloom, 2001)</a>.<a id="revertButton11" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+                  <! Para graph 2>
+                <div id="first12">
+                  <p class="small">  <p class="small">Broadly viewed, the field of bioinformatics incorporates three main areas: 1) genomics, 2) proteomics, and 3) systems biology <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Campbell and Heyer, 2003)</a>....<a id="button12"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                </div>
+                  <div id="effect12" style="display:none">
+                  <p class="small">Broadly viewed, the field of bioinformatics incorporates three main areas: 1) genomics, 2) proteomics, and 3) systems biology<a href="#footnote_ref6" style="text-decoration:none; color:#0000FF"> (Campbell and Heyer, 2003)</a>. Genomics includes DNA sequence data, whereas proteomics specifically deals with the function, shapes, interactions, and abundance of proteins. Systems biology is the most recent and complex branch in the field of bioinformatics, and it examines the extensive role of protein and DNA interactions on the function of cells, tissues, and organs as a whole. For example, systems biology can describe the pathway of enzymes and their various metabolites by using computer data models, or it can illustrate brain function by using computer images. The field of bioinformatics makes the areas of genomics, proteomics, and systems biology possible.  <a id="revertButton12" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+				  <! Para graph 3>
+               <!-- <h2 style="font-size:16px"><b>1.1 Understanding Document Triage</b></h2> -->
+                  <div id="first13">
+                  <p class="small">
+				  Current major research and clinical applications of bioinformatics include its use to improve the diagnosis and detection of diseases, to promote vaccine development by screening databases for pathogen genomes, and to increase the understanding of evolutionary processes through analysis of nucleotide/protein sequence mutations <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Campbell and Heyer, 2003</a>;<a href="#footnote_ref5" style="text-decoration:none; color:#0000FF"> Cambridge Health Institute, 2004</a>;<a href="#footnote_ref27" style="text-decoration:none; color:#0000FF"> Oak Ridge National Laboratory [ORNL], 2006</a>;<a href="#footnote_ref25" style="text-decoration:none; color:#0000FF"> NCBI, 2006)</a>. Beyond these uses, the advent of bioinformatics poses legal, ethical, moral, and policy challenges for scientists and the public<a href="#footnote_ref3" style="text-decoration:none; color:#0000FF"> (Bloom, 2001</a>;<a href="#footnote_ref30" style="text-decoration:none; color:#0000FF"> Smith and Emmeluth, 2002</a>; <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">Gabric, 2003)</a> ...<a  id="button13"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect13" style="display:none">
+                  <p class="small">Current major research and clinical applications of bioinformatics include its use to improve the diagnosis and detection of diseases, to promote vaccine development by screening databases for pathogen genomes, and to increase the understanding of evolutionary processes through analysis of nucleotide/protein sequence mutations <a href="#footnote_ref6" style="text-decoration:none; color:#0000FF">(Campbell and Heyer, 2003</a>;<a href="#footnote_ref5" style="text-decoration:none; color:#0000FF"> Cambridge Health Institute, 2004</a>;<a href="#footnote_ref27" style="text-decoration:none; color:#0000FF"> Oak Ridge National Laboratory [ORNL], 2006</a>; <a href="#footnote_ref25" style="text-decoration:none; color:#0000FF">NCBI, 2006)</a>. Beyond these uses, the advent of bioinformatics poses legal, ethical, moral, and policy challenges for scientists and the public <a href="#footnote_ref3" style="text-decoration:none; color:#0000FF">(Bloom, 2001</a>;<a href="#footnote_ref30" style="text-decoration:none; color:#0000FF"> Smith and Emmeluth, 2002</a>; <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">Gabric, 2003)</a>. These include, for example, the possible use or misuse of biological information by employers, courts, and health insurance companies and the potential to start a new eugenics movement. A more extensive listing of the pure and applied aspects of bioinformatics and ethical, moral, and legal issues can be found in Supplemental Material 1.<a id="revertButton13" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+                  </div>
+                  <div id="first25">
+                  <p class="small">In education, the importance of bioinformatics at the postsecondary level has been recognized by a variety of initiatives <a href="#footnote_ref14" style="text-decoration:none; color:#0000FF">(Ferguson, 2002</a>; <a href="#footnote_ref10" style="text-decoration:none; color:#0000FF">Counsell, 2003)</a> and employment in bioinformatics fields is expanding rapidly<a href="#footnote_ref11" style="text-decoration:none; color:#0000FF"> (Crosby, 2003)</a>. Some online educational forums (e.g.,<a href="#footnote_ref2" style="text-decoration:none; color:#0000FF"> Biology Student Workbench, 2003)</a> and private educational institutions (e.g.,<a href="#footnote_ref12" style="text-decoration:none; color:#0000FF"> Dolan DNA Learning Center, 2007)</a> have organized bioinformatics- based lessons...<a  id="button25"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a> </p>
+                  </div>
+                  <div id="effect25" style="display:none">
+                  <p class="small">  In education, the importance of bioinformatics at the postsecondary level has been recognized by a variety of initiatives <a href="#footnote_ref14" style="text-decoration:none; color:#0000FF">(Ferguson, 2002</a>;<a href="#footnote_ref10" style="text-decoration:none; color:#0000FF"> Counsell, 2003)</a> and employment in bioinformatics fields is expanding rapidly <a href="#footnote_ref11" style="text-decoration:none; color:#0000FF">(Crosby, 2003)</a>. Some online educational forums (e.g.,<a href="#footnote_ref2" style="text-decoration:none; color:#0000FF"> Biology Student Workbench, 2003)</a> and private educational institutions (e.g.,<a href="#footnote_ref12" style="text-decoration:none; color:#0000FF"> Dolan DNA Learning Center, 2007)</a> have organized bioinformatics- based lessons. Additionally, individual bioinformatics- based lessons are emerging in both the secondary and postsecondary levels<a href="#footnote_ref18" style="text-decoration:none; color:#0000FF"> (Kossida et al., 2002</a>; <a href="#footnote_ref15" style="text-decoration:none; color:#0000FF">Gabric, 2003</a>;<a href="#footnote_ref22" style="text-decoration:none; color:#0000FF"> Lowery and Plesniak, 2003</a>;<a href="#footnote_ref31" style="text-decoration:none; color:#0000FF"> Wefer, 2003</a>;<a href="#footnote_ref23" style="text-decoration:none; color:#0000FF"> Maier, 2001</a>;<a href="#footnote_ref24" style="text-decoration:none; color:#0000FF"> Musante, 2004</a>; <a href="#footnote_ref13" style="text-decoration:none; color:#0000FF">Elwess et al., 2005)</a>. The rapid proliferation of bioinformatics and the congruent emergence of bioinformatics in education suggest a need to study how educational guidelines are institutionalizing bioinformatics content.<a id="revertButton25" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a> </p>
+                  </div>
+              </fieldset>
+  </div>
+  </div></div>
+</div></div>
+
+
+
+<div id="extension" class="thelanguage" style="display:none">
+ <div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_extension">2. PURPOSE</div>
+<div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<a id="expandAll2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all2" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div  id="resizable3" >
+ <div style="padding:2px; height:100%">
+ <div style="overflow:auto; height:100%">
+
+  <fieldset id="foottip">
+       
+          <div id="first21"  ><p class="small">Given the broadly conceived goal of scientific literacy articulated in current science education reform literature, science educators should be aware of the potential of bioinformatics to influence and enhance secondary school biology curricula <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">(American Association for the Advancement of Science [AAAS], 1993</a>; <a href="#footnote_ref26" style="text-decoration:none; color:#0000FF"> National Research Council, 1996)</a>...<a  id="button21"   style=" text-decoration:none; cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+          <div id="effect21" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">Given the broadly conceived goal of scientific literacy articulated in current science education reform literature, science educators should be aware of the potential of bioinformatics to influence and enhance secondary school biology curricula <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF"> (American Association for the Advancement of Science [AAAS], 1993</a>;  <a href="#footnote_ref26" style="text-decoration:none; color:#0000FF">National Research Council, 1996)</a>. Although the National Science Education Standards (NSES) contain no specific connections to the field of bioinformatics, Benchmarks for Scientific Literacy  <a href="#footnote_ref1" style="text-decoration:none; color:#0000FF">(AAAS, 1993)</a> provide goals for student understanding that can be tied to bioinformatics. However, the Benchmarks do not address the array of socioscientific issues posed by the advent and use of such information  <a href="#footnote_ref33" style="text-decoration:none; color:#0000FF">(Zeidler, 2001</a>; <a href="#footnote_ref34" style="text-decoration:none; color:#0000FF"> Zeidler et al., 2005)</a>. Neither the NSES nor Benchmarks are explicit, and the specificity of science content goals for high school is the responsibility of individual states.<a id="revertButton21" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+              <p class="small"></p>
+          </div>
+          <div id="first22">
+            <p class="small">An underlying rationale for the study of the incorporation of bioinformatics materials and ideas into education emerges from a Science, Technology and Society (STS) perspective  <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">(Bybee, 1986)</a>, and, more specifically, from the emerging socioscientific issues (SSI) framework  <a href="#footnote_ref34" style="text-decoration:none; color:#0000FF">(Zeidler et al., 2005)</a>...<a  id="button22"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect22" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">An underlying rationale for the study of the incorporation of bioinformatics materials and ideas into education emerges from a Science, Technology and Society (STS) perspective <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">(Bybee, 1986)</a>, and, more specifically, from the emerging socioscientific issues (SSI) framework  <a href="#footnote_ref34" style="text-decoration:none; color:#0000FF">(Zeidler et al., 2005)</a>. The incorporation of bioinformatics topics represents an opportunity to provide both content-rich and socioscientific perspectives for the science curriculum <a href="#footnote_ref28" style="text-decoration:none; color:#0000FF">(Sadler et al., 2006)</a>. By understanding how the emerging field of bioinformatics is represented and incorporated into state standards, policy makers and educators should be better equipped to promote the achievement of scientific literacy for all.<a id="revertButton22" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+          <div id="first31">
+            <p class="small">State science standard frameworks vary considerably <a href="#footnote_ref21" style="text-decoration:none; color:#0000FF">(Lerner, 2000</a>; <a href="#footnote_ref29" style="text-decoration:none; color:#0000FF">Skoog and Bilica, 2002</a>; <a href="#footnote_ref16" style="text-decoration:none; color:#0000FF">Gross, 2005)</a>...<a  id="button31"   style="border:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p>
+          </div>
+          <div id="effect31" class="ui-widget-content ui-corner-all" style="border:none; display:none">
+            <p class="small">State science standard frameworks vary considerably<a href="#footnote_ref21" style="text-decoration:none; color:#0000FF"> (Lerner, 2000</a>; <a href="#footnote_ref29" style="text-decoration:none; color:#0000FF">Skoog and Bilica, 2002</a>; <a href="#footnote_ref16" style="text-decoration:none; color:#0000FF">Gross, 2005)</a>. Previous studies of state standards have focused on curricular topics such as evolution <a href="#footnote_ref29" style="text-decoration:none; color:#0000FF">(Skoog and Bilica, 2002)</a>, curricular emphases such as STS<a href="#footnote_ref20" style="text-decoration:none; color:#0000FF"> (Kumar and Berlin, 1998)</a>, or they have “graded” the standards based upon composite scores of earth science, chemistry, physical science, biology, inquiry, and evolution content<a href="#footnote_ref21" style="text-decoration:none; color:#0000FF"> (Lerner, 2000)</a>. In this study, we sought to investigate the extent to which bioinformatics is represented in state standards for secondary schools and to ascertain what gaps, if any, exist in these standards. It is inevitable that bioinformatics will continue to infiltrate into secondary curricula, and state standards will need to be reorganized or reworked to efficiently reflect this infiltration. Although <a href="#footnote_ref16" style="text-decoration:none; color:#0000FF">Gross (2005)</a> has criticized the length of many state standards, complaining about their burgeoning volume, we seek to reorganize standards by making existing standards more inclusive, rather than adding to the list as scientific discoveries emerge.<a id="revertButton31" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p>
+          </div>
+	 </fieldset> 
+</div></div></div></div>
+</div>
+
+
+<div id="study" class="thelanguage" style="display:none" >
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_study">3. METHODS</div>
+<div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<a id="expand_All3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all3" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a><div id="resizable4" >
+<div style="padding:2px; height:100%">
+<div style="overflow:auto; height:100%">
+  
+  <fieldset id="foottip">
+	 <div id="userStudyfirst1" ><p class="small">State science standards across 49 U.S. states (Iowa does not have state science standards) and the District of Columbia were evaluated to assess the degree to which they incorporated bioinformatics content and related issues...<a id="userStudyButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+  	                
+   <div id="userStudyEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">State science standards across 49 U.S. states (Iowa does not have state science standards) and the District of Columbia were evaluated to assess the degree to which they incorporated bioinformatics content and related issues. State framework documents were obtained from each state’s website (data collected summer 2005), and they were reviewed for bioinformatics content <a href="#footnote_ref9" style="text-decoration:none; color:#0000FF">(Council of Chief State School Officers, 2005)</a>. Because individual states vary in the way that they structure their required science courses, standards from a state’s high school-level Introductory Biology course were analyzed.<a id="userStudyRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+					
+<div id="userStudyfirst2" ><p class="small">>Although definitions of bioinformatics vary, given the broad nature and rapid proliferation of the field, this investigation was confined to the meta-definitions that illustrate the applications and socioscientific implications of bioinformatics...<a id="userStudyButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userStudyEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">Although definitions of bioinformatics vary, given the broad nature and rapid proliferation of the field, this investigation was confined to the meta-definitions that illustrate the applications and socioscientific implications of bioinformatics. That is, standards that articulated the pure or applied applications of bioinformatics, or that related to the socioscientific aspects of bioinformatics, were categorized based on the common themes that emerged. The number of states that were represented in each category was used to calculate the percentage representation of each of the nine emergent categories. The methodology was consistent in the way that each standard was examined to determine whether bioinformatics was or was not articulated by comparing each standard to the meta-definitions of bioinformatics. For example, the science frameworks for both Tennessee and South Carolina both specifically mention the Human Genome Project, and so they were counted in this category. To increase the validity of the data collected, the methodology was validated by two senior science educators, and the bioinformatics content identified in the standards was reviewed for accuracy and inclusiveness by a scientist in the field of bioinformatics. In some cases, standards contained information that was used in multiple categories, so a multiple coding scheme was used to categorize all instances of bioinformatics whether they occurred individually or embedded multiply within a state standard. The results were tabulated, and the percentages of the various areas for each state were calculated <a  id="drag4" style="text-decoration:none; cursor:pointer; color:#0000FF;">(Table 1)</a>.
+<a id="userStudyRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+</fieldset> 
+</div></div>
+</div></div>
+</div>
+
+
+<div id="result" class="thelanguage" style="display:none">
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_result">4. RESULT</div>
+<div  class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<a id="expand_All4" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all4" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div id="resizable5">
+<div style="padding:2px; height:100%"><div style="overflow:auto; height:100%">
+  
+ <fieldset id="foottip">		
+	<div><p class="small">Despite the increasing incorporation of bioinformatics into the field of biology, the term bioinformatics does not occur in any of the state standards The degree to which related bioinformatics content and issues were articulated in state
+standards emerged in nine distinct areas: <br />1) Human Genome Project/genomics, <br />2) forensics, <br />3) evolution, <br />4) classification, <br />5) nucleotide variations, <br />6) medicine, <br />7) computer use, <br />8) agriculture/food technology, and <br />9) science, technology and society/socioscientific issues (STS/SSI). The emergent category STS/SSI delineated standards that specifically described content and issues relating to bioinformatics on moral, ethical, legal, or social grounds.</p></div>
+	<div><p class="small">Some concepts in biology may nonspecifically reflect bioinformatics content in a broad sense. For example, a central theme in biology, the concept of “form fits function,” can be vaguely linked to nearly all of the bioinformatics applications; although form fits function did emerge across many states, it was not delineated specifically as a bioinformatics category.</p></div>	
+
+<h2><strong>4.1 Human Genome Project/Genomics</strong></h2>	
+<div id="userResultfirst2" ><p class="small">Bioinformatics has played a key role in the Human Genome Project<a href="#footnote_ref8" style="text-decoration:none; color:#0000FF"> (Cordon and Liu, 2002</a>; <a href="#footnote_ref17" style="text-decoration:none; color:#0000FF">International Human Genome Sequencing Consortium, 2004)</a>...<a id="userResultButton2"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect2" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">Bioinformatics has played a key role in the Human Genome Project<a href="#footnote_ref8" style="text-decoration:none; color:#0000FF"> (Cordon and Liu, 2002</a>; <a href="#footnote_ref17" style="text-decoration:none; color:#0000FF">International Human Genome Sequencing Consortium, 2004)</a>. Rapid DNA sequencing that can then be stored in digital format has enabled researchers to carry out a multitude of research and clinical applications. States that mentioned human genomics, genetic mapping, or the Human Genome Project were grouped together. Surprisingly, only four states (8%) specifically included direct mention of the Human Genome Project in their standards. Standards citing the Human Genome Project frequently were coupled with some description of its potential impact on society. For example, consider the standards for Tennessee and South Carolina. <a id="userResultRevertButton2" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+<div><p class="small"><b><i>Tennessee.</i></b> Participate in a classroom debate regarding the scientific and ethical issues surrounding current emerging DNA technologies and/or the Human Genome Project.</p></div>	 <div><p class="small"><b><i>South Carolina</i></b>. Evaluate the impact of DNA technology on society (e.g., bioengineering, forensics, genome project, DNA fingerprinting).</p></div>
+
+<h2><strong>4.2 Forensics</strong></h2>	
+<div id="userResultfirst3" ><p class="small">The use of DNA technology in forensics has become increasingly popular in the media, as exemplified by crime scene investigations, identification of accident victims, and paternity and child support cases...<a id="userResultButton3"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The use of DNA technology in forensics has become increasingly popular in the media, as exemplified by crime scene investigations, identification of accident victims, and paternity and child support cases. Forensics is defined by ORNL as “The use of DNA for identification” <a href="#footnote_ref27" style="text-decoration:none; color:#0000FF">(ORNL, 2006)</a>. Bioinformatics plays a key role in forensics, through DNA storage databases, such as Combined DNA Index System <a href="#footnote_ref7" style="text-decoration:none; color:#0000FF">(CODIS; 2005)</a>. Individual DNA samples may be either sequenced or DNA fingerprinted to determine the identity of the individual from which the sample derived. The advent of forensic technology highlights one of bioinformatics’ direct applications to society.<a id="userResultRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>		
+
+<div><p class="small">State standards that suggest teaching about the specific use of DNA/molecular data, advances in DNA technology applied toward forensic analysis, or of DNA fingerprinting were included in this category. Twelve states (24%) made some mention of issues in forensics. For example, consider Delaware.</p></div>
+
+<div><p class="small"><b><i>Delaware</i></b>. Examine a DNA profile, produced by gel electrophoresis, or participate in a simulation activity to identify and compare the DNA “fingerprint” in different samples of DNA. Discuss how DNA fingerprinting is used in criminal trials . . .</p></div>
+
+<div><p class="small">In some cases (e.g., Mississippi), states were less specific, but used forensics as an example of what could be taught through the advent of DNA technology (deductive bioinformatics).</p>
+<p><b><i>Mississippi</i></b>. Analyze the applications of DNA technology (forensics, medicine, agriculture).</p></div>
+
+
+<h2><strong>4.3 Evolution</strong></h2>	
+
+<div><p class="small">Bioinformatics is modifying current theories in evolution. By comparing nucleotide sequences, amino acid sequences, or both, using computer programs, scientists are able to create new evolutionary models for organisms.</p></div>
+	
+
+  
+  <div id="userResultfirst5" ><p class="small">Bioinformatics is modifying current theories in evolution. By comparing nucleotide sequences, amino acid sequences, or both, using computer programs, scientists are able to create new evolutionary models for organisms...<a id="userResultButton5"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                
+   <div id="userResultEffect5" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">Bioinformatics is modifying current theories in evolution. By comparing nucleotide sequences, amino acid sequences, or both, using computer programs, scientists are able to create new evolutionary models for organisms. State standards that mention the use of molecular evidence, DNA sequences, or amino acid sequences to examine evolutionary concepts were categorized together. General statements for comparing species to determine evolutionary relationships were excluded. Thirty-two states (64%) incorporated some mention of evolution, when describing bioinformatics concepts. This represented the highest area ofbioinformatics-related content. California and Maine are listed here as examples. 
+<a id="userResultRevertButton5" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+  
+  <div><p class="small"> <i><b>California.</b></i> Students know how to use comparative embryology, DNA or protein sequence comparisons, and other independent sources of data to create a branching diagram (cladogram) that shows probable evolutionary relationships. 
+   <br /><i><b>Maine.</b></i> Explain the role of DNA in resolving questions of relationship and evolutionary change.</p></div>
+ <h2><strong>4.4 Classification</strong></h2> 
+  <div id="userResultfirst8" ><p class="small"> Similar to evolution, bioinformatics is also modifying the models of classification that are used. Species are compared using multiple alignment programs to group organisms based on DNA/amino acid sequences...<a id="userResultButton8"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    <div id="userResultEffect8" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">Similar to evolution, bioinformatics is also modifying the models of classification that are used. Species are compared using multiple alignment programs to group organisms based on DNA/amino acid sequences. Similarly, novel species are identified and grouped with existing organisms using genetic databases, based on molecular similarities. Classification emerged as a separate category from the evolution category. Standards that suggested teaching the use of DNA and/or amino acid sequences to classify organisms were grouped in this category. Twenty-two states (44%) were categorized as having relevance to bioinformatics in classification, including Arizona.
+
+<p><b><i>Arizona</i></b>. Analyze, using a biological classification system (i.e., cladistics, phylogeny, morphology, DNA analysis), the degree of relatedness among various species.</p>
+<p>In some instances (e.g., Nevada), the same standard included both classification and evolutionary models using molecular data. In such a case, the same standard was included in both the classification and evolution category.</p>
+<p><b><i>Nevada</i></b>. Explain how the classification of species is based on similarities (e.g., structural, genetic, molecular) which indicate evolutionary relationships.</p>
+  <a id="userResultRevertButton8" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+
+ <h2><strong>4.5 Nucleotide Variations</strong></h2> 
+  <div id="userResultfirst6" ><p class="small">The emergence of nucleotide variations touches on a variety of applications of bioinformatics. Bioinformatics allows scientists to quickly analyze nucleotide sequences on computer programs and search for aberrations in normal sequences. Mutations can be stored, identified, and analyzed using bioinformatics...<a id="userResultButton6"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    <div id="userResultEffect6" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">The emergence of nucleotide variations touches on a variety of applications of bioinformatics. Bioinformatics allows scientists to quickly analyze nucleotide sequences on computer programs and search for aberrations in normal sequences. Mutations can be stored, identified, and analyzed using bioinformatics. A researcher can query a nucleotide sequence by using online databases to identify known mutations that exist as alternative alleles. The use of bioinformatics makes the identification of new alleles in populations or of new variations of an infectious/genetic disease easier. States were included as addressing this category when the standards contained ideas related to how changes in DNA sequences can cause mutation and variation. Standards that specifically suggested teaching disease identification though mutation analysis were also grouped in the bioinformatics in medicine category. Twentynine states (58%), including Tennessee and Massachusetts, contained standards related to nucleotide mutations that can be generally categorized as relevant to bioinformatics.
+<p><b><i>Tennessee</i></b>. Analyze a series of DNA bases to determine the sequence which demonstrates a mutation.</p>
+<p><b><i>Massachusetts</i></b>. Explain how mutations in the DNA sequence of a gene may be silent or result in phenotypic change in an organism and in its offspring.</p><a id="userResultRevertButton6" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+  
+
+ <h2><strong>4.6 Medicine</strong></h2> 
+  <div id="userResultfirst7" ><p class="small"> A promising area for the application for bioinformatics technologies is in the field of medicine. The treatment for disease can be enhanced through rapid identification of specific genetic diseases and infections with biological databases and DNA technology...<a id="userResultButton7"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    
+  <div id="userResultEffect7" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">A promising area for the application for bioinformatics technologies is in the field of medicine. The treatment for disease can be enhanced through rapid identification of specific genetic diseases and infections with biological databases and DNA technology. Moreover, the development of various drugs is made through three-dimensional molecular analysis using computer programs.<br />The category of medicine was used to group state standards that contain references to molecular/DNA technology applications in the field of medicine. Fourteen states (28%), including West Virginia and Idaho, contained standards that related concepts in bioinformatics to medicine.<a id="userResultRevertButton7" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+<div><p class="small"><b><i>West Virginia.</i></b> Relate the role of DNA analysis to genetic disorders, forensic science, molecular genetics, and biotechnology. <br /><b><i>Idaho.</i></b> Know that DNA plays a major role in health issues. Through the development of new technologies, we have discovered new information about the human genome, medical disorders, and forensic sciences.</p></div>
+ 
+ 
+ 
+  <h2><strong>4.7 Computer Use</strong></h2> 
+  <div id="userResultfirst10" ><p class="small"> Bioinformatics would not exist with its current sophistication if it were not for the advent of powerful computers. Although many states emphasize the use of computers and technology in the classroom, general statements about computer technology were not included in this category...<a id="userResultButton10"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    <div id="userResultEffect10" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">Bioinformatics would not exist with its current sophistication if it were not for the advent of powerful computers. Although many states emphasize the use of computers and technology in the classroom, general statements about computer technology were not included in this category. However, those state standards that specifically mentioned using computers to analyze biological data or examine or create molecular models were categorized in this group. Although state standards may emphasize computer use in general, only four states (8%), including Missouri and Louisiana, contained standards relevant to specific applications of bioinformatics.<a id="userResultRevertButton10" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+<div><p class="small"><b><i>Missouri. </i></b>Working in groups, create a computer animation illustrating the processes whereby DNA directs the synthesis of protein. <br /><b><i>Louisiana. </i></b>Analyze evidence on biological evolution, utilizing descriptions of existing investigations, computer models, and fossil records.</p></div>
+	<h2><strong>4.8 Agriculture/Food Technology</strong></h2> 
+  <div id="userResultfirst9" ><p class="small"> Agriculture and food technology represent a major industry that uses biotechnology to create food products with certain desirable characteristics...<a id="userResultButton9"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    
+  <div id="userResultEffect9" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">Agriculture and food technology represent a major industry that uses biotechnology to create food products with certain desirable characteristics. Bioinformatics allows new modes of rapidly screening organisms for particular nucleotide sequences and examining or comparing genomes of organisms for desired traits, so that new desired traits can be easily incorporated into the agricultural and food industry. Standards that emerged in this category contained references to the use of DNA biotechnology and DNA technology data in the food industry, agricultural industry, or both. General references to technology were excluded. Thirteen states (26%), including Connecticut and Georgia, contained standards that related to agricultural science that are influenced by bioinformatics.<a id="userResultRevertButton9" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+<div><p class="small"><b><i>Connecticut. </i></b>Genetic engineering (biotechnology) is used to produce novel biomedical and agricultural products.<br /><b><i> Georgia.</i></b> Examine the use of DNA technology in forensics, medicine, and agriculture. </p></div>
+
+
+
+
+			<h2><strong>4.9 Science, Technology and Society and Socioscientific Issues</strong></h2> 
+  <div id="userResultfirst1" ><p class="small">STS as a pedagogical approach has a rich history that accentuates the value of science for all students, providing connections to major themes in science and to how science affects our daily lives <a href="#footnote_ref19" style="text-decoration:none; color:#0000FF">(Kuhn, 1970</a>;<a href="#footnote_ref4" style="text-decoration:none; color:#0000FF"> Bybee, 1986</a>;<a href="#footnote_ref32" style="text-decoration:none; color:#0000FF"> Yager, 1990</a>;<a href="#footnote_ref12" style="text-decoration:none; color:#0000FF"> DeBoer, 1991)</a>.  <a href="#footnote_ref34" style="text-decoration:none; color:#0000FF">Zeidler et al. (2005)</a> have suggested that STS education does not seem to be embedded in a coherent developmental or sociological framework and, as such, they advocate an SSI approach that focuses on empowering students by requiring them to consider the physical and social world around them from a moral and ethical perspective...<a id="userResultButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	                    
+  <div id="userResultEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"> <p class="small">STS as a pedagogical approach has a rich history that accentuates the value of science for all students, providing connections to major themes in science and to how science affects our daily lives <a href="#footnote_ref19" style="text-decoration:none; color:#0000FF">(Kuhn, 1970</a>; <a href="#footnote_ref4" style="text-decoration:none; color:#0000FF">Bybee, 1986</a>;<a href="#footnote_ref32" style="text-decoration:none; color:#0000FF"> Yager, 1990</a>;<a href="#footnote_ref12" style="text-decoration:none; color:#0000FF"> DeBoer, 1991)</a>.  <a href="#footnote_ref34" style="text-decoration:none; color:#0000FF">Zeidler et al. (2005)</a> have suggested that STS education does not seem to be embedded in a coherent developmental or sociological framework and, as such, they advocate an SSI approach that focuses on empowering students by requiring them to consider the physical and social world around them from a moral and ethical perspective. The field of bioinformatics poses students with many critical ethically and morally ambiguous situations (Supplemental Material 1). States that had standards with specific STS/SSI components were extremely vague in terms of the use of technology. State standards that reflected the need to teach students the ethical, moral, and social implications of the use of DNA technology in science/medicine did so without prescribing a way students may explore such an area (e.g., bioinformatics and biological databases). Although all categories that emerged from this study have STS/SSI components, only standards that explicitly detailed ethical, legal, or social implications of content broadly related to bioinformatics were grouped in the STS/SSI category. General social perspectives toward science and technology were not considered. Nineteen states (38%), including Illinois and Hawaii, contained standards that related STS/SSI components to topics related to bioinformatics.<a id="userResultRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div> 
+  <div><p class="small"><b><i>Illinois. </i></b>Analyze the costs, benefits, and effects of scientific and technological policies at the local, state, national, and global levels (e.g., genetic research, Internet access). <br />
+<b><i>Hawaii.</i></b> Analyze and evaluate the benefits, drawbacks, and trade-offs of issues raised by the application of biotechnology knowledge of science and in the health field (i.e., moral, ethical, legal, economic, cultural, and/or social). Alaska served as an example of a standard that did not articulate bioinformatics within an STS/SSI perspective.<br />
+<b><i>Alaska. </i></b>Understand that scientific innovations may affect our economy, safety, environment, health, and society and that these effects may be long or short-term, positive or negative, and expected or unexpected. Although bioinformatics may be used to meet Alaska’s vague standard, bioinformatics is not articulated through specific disciplines/technologies, such as genetic technology.</p></div>
+  
+</fieldset></div></div></div></div></div>
+
+<div id="discussion" class="thelanguage" style="display:none">
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_discussion">5. GAPS ACROSS THE STANDARDS</div>
+<div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+<a id="expand_All5" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+<a id="all5" style="cursor:pointer;text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div id="resizable8">
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">     
+		  <fieldset id="foottip">		
+				<div><p class="small">State standards that included statements about bioinformatics were generally ambiguous and overgeneralized. Although it is possible to meet existing standards using bioinformatics lessons, it would take the motivation and initiative of individual teachers to detect the relevance of the bioinformatics topic and to incorporate it into their lessons. Clearly, more guidance is needed for teachers if they are to incorporate bioinformatics ideas into their teaching. An example of a possible modification for the Idaho state standards regarding genomics follows.</p></div>
+<p class="small">Present Standard:</p>
+<p class="small">Through the development of new technologies we have discovered new information about the human genome, medical disorders, and forensic sciences.</p>
+<p class="small">Proposed Modification:</p>
+<p class="small">Students should understand that through the use of new technologies coupled with the application of computer science, we have discovered new information about the human genome, medical disorders, and forensic sciences.
+Students should understand the roles of computers in storing and using large amounts of biological information related to a variety of genome projects (e.g.,human, mouse, and mustard).</p>
+<div id="userDiscussionfirst1" ><p class="small">STS/SSI-related standards could also be reworked to specify issues that are generally related to bioinformatics. For example, general and vague statements such as “students should understand the ethical implications of science on society” are common among state frameworks.<a id="userDiscussionButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userDiscussionEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">STS/SSI-related standards could also be reworked to specify issues that are generally related to bioinformatics. For example, general and vague statements such as “students should understand the ethical implications of science on society” are common among state frameworks. Additional STS/SSI issues related to bioinformatics can be incorporated as examples/subsets to increase the specificity of existing standards, without adding new standards. Such examples could include legal rights/patent to biological data, funding/control of database use, and pecuniary use of biological data. An example of a possible modification for the Tennessee state standards regarding STS/SSI follows:
+<p class="small">Present Standard:</p>
+<p class="small">Investigate the scientific and ethical ramifications of genetic engineering, recombinant DNA, selective breeding, hybridization, cell and tissue culture, transgenic animals, and DNA fingerprinting.</p>
+<p class="small">Proposed Modification:</P>
+<p class="small">Investigate the scientific, ethical, legal, and moral ramifications of genetic engineering, recombinant DNA, selective breeding, hybridization, cell and tissue culture, transgenic animals, DNA fingerprinting, and the availability of rapidly accruing biological data/ database storage. 
+<a id="userDiscussionRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	
+<div><p class="small">Further suggestions for modifications to standards are included in Supplemental Material 2.</p></div>
+
+<div id="userDiscussionfirst3" ><p class="small">The low representation of standards related to bioinformatics was not unexpected and undoubtedly reflects the “newness” of the field, its emerging use in technology, and the recent recognition of the societal value of bioinformatics. In particular, many states have only vague statements related to bioinformatics, making it difficult to pinpoint explicit bioinformatics applications...<a id="userDiscussionButton3" class="ui-state-default ui-corner-all" style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout1.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>	
+<div id="userDiscussionEffect3" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">The low representation of standards related to bioinformatics was not unexpected and undoubtedly reflects the “newness” of the field, its emerging use in technology, and the recent recognition of the societal value of bioinformatics. In particular, many states have only vague statements related to bioinformatics, making it difficult to pinpoint explicit bioinformatics applications. Furthermore, the nine categories that emerged were not represented represented uniformly across most states. The Human Genome Project and the computer use categories had the lowest representation in the standards. They occurred in the standards of four states (8%), whereas evolution had the highest occurrence, at 32 (64%), among states with science frameworks. Clearly, given the progressive nature of the scientific enterprise, policy makers need some mechanism for updating the standards documents. Future research might examine the appropriate place for systems biology in education. Standards could also reflect the importance of genome projects other than the Human Genome Project that, through bioinformatics, have revolutionized modern genetics (e.g., Drosophila and Arabidopsis genomes). Such projects were completely absent from all of the standards documents.
+<a id="userDiscussionRevertButton3" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout1.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>
+
+
+
+
+	 </fieldset> 
+              </div>
+            </div>
+          </div>
+        </div>  	
+	</div>
+	
+	
+		
+
+<div id="related" class="thelanguage" style="display:none" >
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix" id="t_related">6. DISCUSSION</div>
+<div class="ui-widget-content ui-tabs-panel ui-widget-content ui-corner-bottom" style="font:Arial, Helvetica, sans-serif; font-size:12px; height:100%">
+  <a id="expand_All6" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/expand.png" width="15px" title="Expand Section Text" /></a>
+		  <a id="all6" style="cursor:pointer; font-size:8px; text-decoration:none;"><img src="images/revert.png" width="15px" title="Revert Section Text" /></a>
+<div id="resizable9">
+<div style="padding:2px; height:100%;">
+<div style="overflow:auto; height:100%">  
+<fieldset id="foottip">		
+<div id="userWorkfirst1" ><p class="small">Standards that were categorized into the nine emergent themes did not specifically address how to teach bioinformatics. Many standards were simply not categorized into the nine emergent bioinformatics themes because of their vague nature. However, standards could be reworked or reworded to help guide teachers in ways to incorporate bioinformatics into their lessons. This essay suggests ways state standards can make teaching areas of modern biology that are generally related to bioinformatics more salient...<a id="userWorkButton1"   style="border:none; text-decoration:none;cursor:pointer"><img src="images/downLayout2.gif" width="10px" title="Expand Paragraph Text" /></a></p></div>
+   <div id="userWorkEffect1" class="ui-widget-content ui-corner-all" style="border:none; display:none"><p class="small">Standards that were categorized into the nine emergent themes did not specifically address how to teach bioinformatics. Many standards were simply not categorized into the nine emergent bioinformatics themes because of their vague nature. However, standards could be reworked or reworded to help guide teachers in ways to incorporate bioinformatics into their lessons. This essay suggests ways state standards can make teaching areas of modern biology that are generally related to bioinformatics more salient. There is a growing concern with the proliferation of specialized topics in the state standards that seem to cumulatively increase the breadth of the curriculum at the expense of depth, which is unfortunately antithetical to the rationale for having identifiable standards to guide science curriculum development. It is not necessary to establish a large set of new standards to realize the goal of bringing bioinformatics into secondary school science lessons. Bioinformatics could be effectively incorporated into existing standards by rewording existing standards, and in some cases, this can be done by simply including bioinformatics topics as specific examples of the general intent of a standard. The influx of bioinformatics-related topics into science education will cause some challenges. <a  id="drag" style="text-decoration:none; cursor:pointer; color:#0000FF;"> Figure 1</a> presents an overview of how education is ultimately influenced by the advent of bioinformatics. Genomics, proteomics, and systems biology interact to influence the bioinformatics tools (e.g., computer programs to analyze biological data) that scientists use. These tools will not only affect the decisions scientists make to achieve their research goals but also will affect the way society perceives science. Thus, the ongoing movement toward STS and SSI pedagogical perspectives should also subsume the rapidly proliferating field of bioinformatics and its influence on education. Future research might aim to determine how teachers and students respond to bioinformatics-based lessons. We need more research to identify which topics are most appropriate for and can be learned most optimally by secondary school students and which aspects of bioinformatics are worth integrating in the secondary school curricula. Incorporating more bioinformatics-based topics in secondary school biology lessons, and studying the effect of including bioinformatics in the secondary curricula, should help in understanding how to meet the learning needs of secondary school students and more effectively adapt the curriculum to address the dynamics of promoting scientific literacy. Modifying science standards will require compromise. Deciding which aspects of bioinformatics are most important for students to learn within realistic time boundaries will be a challenging task for policy makers and curriculum designers. Ultimately, such efforts will enable secondary science educational reform to respond adequately to modern biology’s new revolution. <a id="userWorkRevertButton1" style="font-size:8px; text-decoration:none; cursor:pointer" ><img src="images/upLayout2.gif" width="10px" title="Revert Paragraph Text" /></a></p></div>	 
+		 </fieldset> 
+              </div>
+            </div>
+          </div>
+        </div> </div> 
+		  
+ 	  
+
+
+<div class="thelanguage" id="reference" style="display:none">
+<div class="technology ui-dialog-titlebar ui-widget-header ui-corner-all ui-helper-clearfix"  id="t_reference">9. REFERENCES</div>
+<div class="ui-widget-content" style="overflow:hidden;  font:Arial, Helvetica, sans-serif; font-size:12px;">
+ <a id="r_default" style="cursor:pointer; font-size:9px;text-decoration:none;"	>Default</a>&nbsp;&nbsp;
+	  <a id="r_date" style="cursor:pointer;  font-size:9px;text-decoration:none;">By Date of Publication</a>&nbsp;&nbsp;
+	  <a id="r_author" style="cursor:pointer; font-size:9px; text-decoration:none;  ">By Author Name</a>
+	  <div  id="resizable6" >
+              <div style="overflow:auto; height:100%; padding:2px;" id="rdefault">           
+				
+				<ol style="padding-left:3em;">
+					<li>
+						American Association for the Advancement of Science (1993). Benchmarks On-Line. http://www.project2061.org/publications/bsl/online/bolintro.htm (accessed 5 November 2007).
+					</li>					
+					<li>
+						Biology Student Workbench. (2007). http://bsw-uiuc.net (accessed 5 November 2007).
+					</li>					
+					<li>
+						Bloom, M. (2001). Biology in silico: the bioinformatics revolution. Am. Biol. Teach. 63, 397–402.
+					</li>					
+					<li>
+						Bybee, R. W. (1986). Science Technology Society: 1985 Yearbook of the National Science Teachers Association: Washington, DC: National Science Teachers Association.
+					</li>					
+					<li>						
+Cambridge Health Institute (2004). Ethical, Legal and Social Implications (ELSI) of Human Genetics and Genomics. http://www.cgkp.org.uk/index.htm (accessed 5 November 2007).
+					</li>					
+					<li>
+						Campbell, A. M., and Heyer, L. J. (2003). Discovering Genomics, Proteomics, and Bioinformatics, San Francisco, CA: Benjamin Cummings.
+					</li>					
+					<li>
+						Combined DNA Index System (CODIS) (2005). Federal Bureau of Investigations. www.fbi.gov/hq/lab/pdf/codisbrochure.pdf (accessed 5 November 2007).
+					</li>					
+					<li>
+						Cordon, A., and Liu, D. (2002). Bioinformatics and the Human Genome Project. http://www.cquest.utoronto.ca/botany/bio250y/labs/6-dnaseqlab.htm (accessed 5 November 2007).
+
+					</li>										
+					<li>
+						
+Council of Chief State School Officers (2005). State Content Standards. http://www.ccsso.org/ (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+Counsell, D. (2003). A review of bioinformatics education in the UK. Brief. Bioinformatics 4, 7–21.
+
+					</li>
+					
+					<li>
+						
+Crosby, O. (2003). Occupation Outlook Quarterly. http://www.bls.gov/opub/ooq/2002/fall/art02.pdf (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+DeBoer, G. E. (1991). A History of Ideas in Science Education: Implications for Practice, New York: Teachers College Press.
+
+					</li>
+					
+					<li>
+						
+Dolan DNA Learning Center (2007). Gene Almanac. www.dnalc.org (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+Elwess, N. L., Latourelle, S. M., and Cauthorn, O. (2005). Visualizing ‘junk’ DNA through bioinformatics. J. Biol. Educ. 39, 76–80.
+
+					</li>
+					
+					<li>
+					
+Ferguson, C. (2002). Academic and Industry Leaders Gather to Discuss Bioinformatics Education., NPACI and SDSC Online (Vol. 6). http://www.npaci.edu/online/v6.9/bioed.sdsu.html (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+Gabric, K. M. (2003). Bioinformatics in the Biology Classroom. www.actionbioscience.org/education/gabric.html (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+Gross, P. R. (2005). The State of State Science Standards, Washington,DC: Thomas B. Fordham Institute.
+
+					</li>
+					<li>
+International Human Genome Sequencing Consortium (2004). Finishing the euchromatic sequence of the human genome. Nature 431, 931–945.</li>
+<li>
+Kossida, S., Tahri, N., and Daizadeh, I. (2002). Bioinformatics by example: from sequence to target. J. Chem. Educ. 79, 1480–1485.
+</li><li>
+Kuhn, T. (1970). The Structure of Scientific Revolutions, Chicago, IL: University of Chicago Press.
+</li><li>
+Kumar, D., and Berlin, D. (1998). A study of STS themes in state science curriculum frameworks in the United States. J. Sci. Educ. Tech. 7, 191–197.
+</li><li>
+Lerner, L. S. (2000). Good Science, Bad Science: Teaching Evolution in the States. Washington, DC: Thomas B. Fordham Foundation.
+</li><li>
+Lowery, M. S., and Plesniak, L. A. (2003). Some like it cold: a computer-based laboratory introduction to sequence and tertiary structure comparison of cold-adapted lactate dehydrogenases using bioinformatics tools. J. Chem. Educ. 80, 1300–1302.
+</li><li>
+Maier, A. (2001). Building phylogenetic trees from: investigating polar bear and giant panda ancestry. Am. Biol. Teach. 63, 642–646.
+</li><li>
+Musante, S. (2004). Eye on Education: Using Bioinformatics in the Undergraduate Classroom. American Institute of Biological Sciences. http://www.aibs.org/eye-on-education/eye_on_education 2004_07. html (accessed 5 November 2007).
+</li><li>
+National Center for Biotechnology Information (2006). NCBI Education. www.ncbi.nlm.nih.gov/Education (accessed 5 November 2007).
+</li><li>
+National Research Council (1996). National Science Education Standards, Washington, DC: National Academy Press.
+</li><li>
+Oak Ridge National Laboratory (2006). Human Genome Project: Ethical Legal and Social Issues. http://www.ornl.gov/sci/techresources/Human_Genome/elsi/elsi.shtml.(accessed 5 November 2007).
+</li><li>
+Sadler, T. D., Amirshokoohi, A., Kazempour, M., and Allspaw, K. M. (2006). Socioscience and ethics in science classrooms: teachers’ perspectives and strategies. J. Res. Sci. Teach. 43, 353–376.
+</li><li>
+Skoog, G., and Bilica, K. (2002). The emphasis given to evolution in state standards: a lever for change in evolution? Sci. Educ. 86, 445–462.
+</li><li>
+Smith, T. M., and Emmeluth, D. S. (2002). Introducing bioinformatics into the biology curriculum: exploring the National Center for Biotechnology Information. Am. Biol. Teach. 64, 93–99.
+</li><li>
+Wefer, S. H. (2003). Name that gene: an authentic classroom activity incorporating bioinformatics. Am. Biol. Teach. 65, 610–613.
+</li><li>
+Yager, R. E. (1990). STS thinking over the years: an overview of the last decade. Sci. Teach. 57, 52–55.
+</li><li>
+Zeidler, D. L. (2001). Participating in program development: standard F. In: College Pathways to the Science Education Standards, ed. D.S.W. McIntosh, Arlington, VA: National Science Teachers Association Press, 18–22.
+</li><li>
+Zeidler, D. L., Sadler, T. D., and Simmons, M. L. (2005). Beyond STS: a research-based framework for socioscientific issues education. Sci. Educ. 89, 357–377.
+</li>					
+				</ol>
+						
+							
+            </div>
+              
+            <div style="overflow:auto; height:100%; padding:2px;" id="rdate">
+   
+				
+			<ol style="padding-left:3em;">
+				<li>Biology Student Workbench. <b>(2007)</b>. http://bsw-uiuc.net (accessed 5 November 2007).
+</li><li>
+Dolan DNA Learning Center <b> (2007)</b>. Gene Almanac. www.dnalc.org (accessed 5 November 2007).
+</li><li>
+National Center for Biotechnology Information <b> (2006)</b>. NCBI Education. www.ncbi.nlm.nih.gov/Education (accessed 5 November 2007).
+</li><li>
+Oak Ridge National Laboratory <b> (2006)</b>. Human Genome Project: Ethical Legal and Social Issues. http://www.ornl.gov/sci/techresources/Human_Genome/elsi/elsi.shtml.(accessed 5 November 2007).
+</li><li>
+Sadler, T. D., Amirshokoohi, A., Kazempour, M., and Allspaw, K. M. <b> (2006)</b>. Socioscience and ethics in science classrooms: teachers’ perspectives and strategies. J. Res. Sci. Teach. 43, 353–376.
+</li><li>
+Combined DNA Index System (CODIS) <b> (2005)</b>. Federal Bureau of Investigations. www.fbi.gov/hq/lab/pdf/codisbrochure.pdf (accessed 5 November 2007).
+</li><li>
+Council of Chief State School Officers <b>(2005)</b>. State Content Standards. http://www.ccsso.org/ (accessed 5 November 2007).
+</li><li>
+Elwess, N. L., Latourelle, S. M., and Cauthorn, O. <b>(2005)</b>. Visualizing ‘junk’ DNA through bioinformatics. J. Biol. Educ. 39, 76–80.
+</li><li>
+Gross, P. R. <b>(2005)</b>. The State of State Science Standards, Washington,DC: Thomas B. Fordham Institute.
+</li><li>
+Zeidler, D. L., Sadler, T. D., and Simmons, M. L. <b>(2005)</b>. Beyond STS: a research-based framework for socioscientific issues education. Sci. Educ. 89, 357–377.
+</li><li>
+Cambridge Health Institute <b>(2004)</b>. Ethical, Legal and Social Implications (ELSI) of Human Genetics and Genomics. http://www.cgkp.org.uk/index.htm (accessed 5 November 2007).</li><li>
+
+International Human Genome Sequencing Consortium <b>(2004)</b>. Finishing the euchromatic sequence of the human genome. Nature 431, 931–945.
+</li><li>
+Musante, S. <b>(2004)</b>. Eye on Education: Using Bioinformatics in the Undergraduate Classroom. American Institute of Biological Sciences. http://www.aibs.org/eye-on-education/eye_on_education 2004_07. html (accessed 5 November 2007).
+</li><li>
+Campbell, A. M., and Heyer, L. J. <b>(2003)</b>. Discovering Genomics, Proteomics, and Bioinformatics, San Francisco, CA: Benjamin Cummings.
+</li><li>
+Counsell, D. <b>(2003)</b>. A review of bioinformatics education in the UK. Brief. Bioinformatics 4, 7–21.
+</li><li>
+Crosby, O. <b>(2003)</b>. Occupation Outlook Quarterly. http://www.bls.gov/opub/ooq/2002/fall/art02.pdf (accessed 5 November 2007).
+</li><li>
+Gabric, K. M. <b>(2003)</b>. Bioinformatics in the Biology Classroom. www.actionbioscience.org/education/gabric.html (accessed 5 November 2007).
+</li><li>
+Lowery, M. S., and Plesniak, L. A. <b>(2003)</b>. Some like it cold: a computer-based laboratory introduction to sequence and tertiary structure comparison of cold-adapted lactate dehydrogenases using bioinformatics tools. J. Chem. Educ. 80, 1300–1302.
+</li><li>
+Wefer, S. H. <b>(2003)</b>. Name that gene: an authentic classroom activity incorporating bioinformatics. Am. Biol. Teach. 65, 610–613.
+</li><li>
+Cordon, A., and Liu, D. <b>(2002)</b>. Bioinformatics and the Human Genome Project. http://www.cquest.utoronto.ca/botany/bio250y/labs/6-dnaseqlab.htm (accessed 5 November 2007).
+</li><li>
+Ferguson, C.<b> (2002)</b>. Academic and Industry Leaders Gather to Discuss Bioinformatics Education., NPACI and SDSC Online (Vol. 6). http://www.npaci.edu/online/v6.9/bioed.sdsu.html (accessed 5 November 2007).
+</li><li>
+Kossida, S., Tahri, N., and Daizadeh, I. <b>(2002)</b>. Bioinformatics by example: from sequence to target. J. Chem. Educ. 79, 1480–1485.
+</li><li>
+Skoog, G., and Bilica, K. <b>(2002)</b>. The emphasis given to evolution in state standards: a lever for change in evolution? Sci. Educ. 86, 445–462.
+</li><li>
+Smith, T. M., and Emmeluth, D. S. <b>(2002)</b>. Introducing bioinformatics into the biology curriculum: exploring the National Center for Biotechnology Information. Am. Biol. Teach. 64, 93–99.
+</li><li>
+Bloom, M. <b>(2001)</b>. Biology in silico: the bioinformatics revolution. Am. Biol. Teach. 63, 397–402.
+</li><li>
+Maier, A.<b> (2001)</b>. Building phylogenetic trees from: investigating polar bear and giant panda ancestry. Am. Biol. Teach. 63, 642–646.
+</li><li>
+Zeidler, D. L. <b>(2001)</b>. Participating in program development: standard F. In: College Pathways to the Science Education Standards, ed. D.S.W. McIntosh, Arlington, VA: National Science Teachers Association Press, 18–22.
+</li><li>
+Lerner, L. S.<b> (2000)</b>. Good Science, Bad Science: Teaching Evolution in the States. Washington, DC: Thomas B. Fordham Foundation.
+</li><li>
+Kumar, D., and Berlin, D. <b>(1998)</b>. A study of STS themes in state science curriculum frameworks in the United States. J. Sci. Educ. Tech. 7, 191–197.
+</li><li>
+National Research Council <b>(1996)</b>. National Science Education Standards, Washington, DC: National Academy Press.
+</li><li>
+American Association for the Advancement of Science <b>(1993)</b>. Benchmarks On-Line. http://www.project2061.org/publications/bsl/online/bolintro.htm (accessed 5 November 2007).</li><li>
+
+DeBoer, G. E.<b> (1991)</b>. A History of Ideas in Science Education: Implications for Practice, New York: Teachers College Press.
+</li><li>
+Yager, R. E. <b>(1990)</b>. STS thinking over the years: an overview of the last decade. Sci. Teach. 57, 52–55.
+</li><li>
+Bybee, R. W.<b> (1986)</b>. Science Technology Society: 1985 Yearbook of the National Science Teachers Association: Washington, DC: National Science Teachers Association.
+</li><li>
+Kuhn, T.<b> (1970)</b>. The Structure of Scientific Revolutions, Chicago, IL: University of Chicago Press.
+</li>
+
+
+				
+			
+				</ol>	
+														
+            </div>
+        
+            <div style="overflow:auto; height:100%; padding:2px;" id="rauthor">
+               
+			<ol style="padding-left:3em;">
+					<li>
+						<b>American Association for the Advancement of Science</b> (1993). Benchmarks On-Line. http://www.project2061.org/publications/bsl/online/bolintro.htm (accessed 5 November 2007).
+					</li>					
+					<li><b>
+						Biology Student Workbench.</b>  (2007). http://bsw-uiuc.net (accessed 5 November 2007).
+					</li>					
+					<li><b>
+						Bloom, M.</b> (2001). Biology in silico: the bioinformatics revolution. Am. Biol. Teach. 63, 397–402.
+					</li>					
+					<li><b>
+						Bybee, R. W.</b> (1986). Science Technology Society: 1985 Yearbook of the National Science Teachers Association: Washington, DC: National Science Teachers Association.
+					</li>					
+					<li>	<b>					
+Cambridge Health Institute</b> (2004). Ethical, Legal and Social Implications (ELSI) of Human Genetics and Genomics. http://www.cgkp.org.uk/index.htm (accessed 5 November 2007).
+					</li>					
+					<li><b>
+						Campbell, A. M., and Heyer, L. J.</b> (2003). Discovering Genomics, Proteomics, and Bioinformatics, San Francisco, CA: Benjamin Cummings.
+					</li>					
+					<li><b>
+						Combined DNA Index System (CODIS)</b> (2005). Federal Bureau of Investigations. www.fbi.gov/hq/lab/pdf/codisbrochure.pdf (accessed 5 November 2007).
+					</li>					
+					<li><b>
+						Cordon, A., and Liu, D. </b>(2002). Bioinformatics and the Human Genome Project. http://www.cquest.utoronto.ca/botany/bio250y/labs/6-dnaseqlab.htm (accessed 5 November 2007).
+
+					</li>										
+					<li>
+						<b>
+Council of Chief State School Officers </b>(2005). State Content Standards. http://www.ccsso.org/ (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						<b>
+Counsell, D. </b>(2003). A review of bioinformatics education in the UK. Brief. Bioinformatics 4, 7–21.
+
+					</li>
+					
+					<li>
+						<b>
+Crosby, O.</b> (2003). Occupation Outlook Quarterly. http://www.bls.gov/opub/ooq/2002/fall/art02.pdf (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+					<b>	
+DeBoer, G. E.</b> (1991). A History of Ideas in Science Education: Implications for Practice, New York: Teachers College Press.
+
+					</li>
+					
+					<li>
+				<b>		
+Dolan DNA Learning Center</b> (2007). Gene Almanac. www.dnalc.org (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+			<b>			
+Elwess, N. L., Latourelle, S. M., and Cauthorn, O.</b> (2005). Visualizing ‘junk’ DNA through bioinformatics. J. Biol. Educ. 39, 76–80.
+
+					</li>
+					
+					<li>
+					
+<b>Ferguson, C.</b> (2002). Academic and Industry Leaders Gather to Discuss Bioinformatics Education., NPACI and SDSC Online (Vol. 6). http://www.npaci.edu/online/v6.9/bioed.sdsu.html (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+<b>Gabric, K. M.</b> (2003). Bioinformatics in the Biology Classroom. www.actionbioscience.org/education/gabric.html (accessed 5 November 2007).
+
+					</li>
+					
+					<li>
+						
+<b>Gross, P. R.</b> (2005). The State of State Science Standards, Washington,DC: Thomas B. Fordham Institute.
+
+					</li>
+					<li>
+<b>International Human Genome Sequencing Consortium</b> (2004). Finishing the euchromatic sequence of the human genome. Nature 431, 931–945.</li>
+<li>
+<b>Kossida, S., Tahri, N., and Daizadeh, I.</b> (2002). Bioinformatics by example: from sequence to target. J. Chem. Educ. 79, 1480–1485.
+</li><li>
+<b>Kuhn, T.</b> (1970). The Structure of Scientific Revolutions, Chicago, IL: University of Chicago Press.
+</li><li>
+<b>Kumar, D., and Berlin, D. </b>(1998). A study of STS themes in state science curriculum frameworks in the United States. J. Sci. Educ. Tech. 7, 191–197.
+</li><li>
+<b>Lerner, L. S.</b> (2000). Good Science, Bad Science: Teaching Evolution in the States. Washington, DC: Thomas B. Fordham Foundation.
+</li><li>
+<b>Lowery, M. S., and Plesniak, L. A. </b>(2003). Some like it cold: a computer-based laboratory introduction to sequence and tertiary structure comparison of cold-adapted lactate dehydrogenases using bioinformatics tools. J. Chem. Educ. 80, 1300–1302.
+</li><li>
+<b>Maier, A. </b>(2001). Building phylogenetic trees from: investigating polar bear and giant panda ancestry. Am. Biol. Teach. 63, 642–646.
+</li><li>
+<b>Musante, S.</b> (2004). Eye on Education: Using Bioinformatics in the Undergraduate Classroom. American Institute of Biological Sciences. http://www.aibs.org/eye-on-education/eye_on_education 2004_07. html (accessed 5 November 2007).
+</li><li>
+<b>National Center for Biotechnology Information </b>(2006). NCBI Education. www.ncbi.nlm.nih.gov/Education (accessed 5 November 2007).
+</li><li>
+<b>National Research Council</b> (1996). National Science Education Standards, Washington, DC: National Academy Press.
+</li><li>
+<b>Oak Ridge National Laboratory </b>(2006). Human Genome Project: Ethical Legal and Social Issues. http://www.ornl.gov/sci/techresources/Human_Genome/elsi/elsi.shtml.(accessed 5 November 2007).
+</li><li>
+<b>Sadler, T. D., Amirshokoohi, A., Kazempour, M., and Allspaw, K. M.</b> (2006). Socioscience and ethics in science classrooms: teachers’ perspectives and strategies. J. Res. Sci. Teach. 43, 353–376.
+</li><li>
+<b>Skoog, G., and Bilica, K. </b>(2002). The emphasis given to evolution in state standards: a lever for change in evolution? Sci. Educ. 86, 445–462.
+</li><li>
+<b>Smith, T. M., and Emmeluth, D. S.</b> (2002). Introducing bioinformatics into the biology curriculum: exploring the National Center for Biotechnology Information. Am. Biol. Teach. 64, 93–99.
+</li><li>
+<b>Wefer, S. H.</b> (2003). Name that gene: an authentic classroom activity incorporating bioinformatics. Am. Biol. Teach. 65, 610–613.
+</li><li>
+<b>Yager, R. E.</b> (1990). STS thinking over the years: an overview of the last decade. Sci. Teach. 57, 52–55.
+</li><li>
+<b>Zeidler, D. L.</b> (2001). Participating in program development: standard F. In: College Pathways to the Science Education Standards, ed. D.S.W. McIntosh, Arlington, VA: National Science Teachers Association Press, 18–22.
+</li><li>
+<b>Zeidler, D. L., Sadler, T. D., and Simmons, M. L.</b> (2005). Beyond STS: a research-based framework for socioscientific issues education. Sci. Educ. 89, 357–377.
+</li>					
+				</ol>							  
+            </div>
+         
+</div>
+</div>
+</div>
+
+
+   <! refrence sections>
+        <div id="footnote_ref1" style="display:none; width:100px; height:100px"> <strong>Author: </strong>American Association for the Advancement of Science<br/>
+            <strong> Title:</strong>Benchmarks On-Line. <br />
+         http://www.project2061.org/publications/bsl/online/bolintro.htm (accessed 5 November 2007).</div>
+          <div id="footnote_ref2" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Biology Student Workbench.<br />
+            <i>http://bsw-uiuc.net (accessed 5 November 2007).</i></div>
+          <div id="footnote_ref3" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Bloom, M. <br/>
+            <strong> Title:</strong> Biology in silico: the bioinformatics revolution.<br />
+            Am. Biol. Teach. 63, 397–402.</div>
+          <div id="footnote_ref4" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Bybee, R. W.<br/>
+            <strong> Title:</strong>Science Technology Society: 1985 Yearbook of the National Science Teachers Association: Washington, DC: National Science Teachers Association.
+ </div>
+          <div id="footnote_ref5" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Cambridge Health Institute.<br/>
+            <strong> Title:</strong>Ethical, Legal and Social Implications (ELSI) of Human Genetics and Genomics. <br />
+            http://www.cgkp.org.uk/index.htm (accessed 5 November 2007).</div>
+			
+          <div id="footnote_ref6" style="display:none; width:100px; height:100px"> <strong>Author: </strongCampbell, A. M., and Heyer, L. J.<br/>
+            <strong> Title:</strong>Discovering Genomics, Proteomics, and Bioinformatics, San Francisco, CA: Benjamin Cummings.  </div>
+			
+          <div id="footnote_ref7" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>Combined DNA Index System (CODIS)<br />
+            Federal Bureau of Investigations. www.fbi.gov/hq/lab/pdf/codisbrochure.pdf (accessed 5 November 2007).</div>
+          <div id="footnote_ref8" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Cordon, A., and Liu, D.<br/>
+            <strong> Title:</strong>Bioinformatics and the Human Genome Project. <br />
+            http://www.cquest.utoronto.ca/botany/bio250y/labs/6-dnaseqlab.htm (accessed 5 November 2007).</div>
+			
+          <div id="footnote_ref9" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>Council of Chief State School Officers<br />
+            State Content Standards. http://www.ccsso.org/ (accessed 5 November 2007).</div>
+          <div id="footnote_ref10" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Counsell, D.<br/>
+            <strong> Title:</strong>A review of bioinformatics education in the UK. <br />
+            Brief. Bioinformatics 4, 7–21.</div>
+			
+			
+          <div id="footnote_ref11" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Crosby, O.<br/>
+            <strong> Title:</strong>Occupation Outlook Quarterly.<br />
+            http://www.bls.gov/opub/ooq/2002/fall/art02.pdf (accessed 5 November 2007).</div>
+          <div id="footnote_ref12" style="display:none; width:100px; height:100px"> <strong>Author: </strong>DeBoer, G. E.<br/>
+            <strong> Title:</strong>A History of Ideas in Science Education: Implications for Practice, New York: Teachers College Press. Dolan DNA Learning Center (2007). Gene Almanac. <br />
+       www.dnalc.org (accessed 5 November 2007).</div>
+	   
+	   
+	   
+	   
+          <div id="footnote_ref13" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Elwess, N. L., Latourelle, S. M., and Cauthorn, O.<br/>
+            <strong> Title:</strong>Visualizing ‘junk’ DNA through bioinformatics. <br />
+           J. Biol. Educ. 39, 76–80.</div>
+          <div id="footnote_ref14" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Ferguson, C.<br/>
+            <strong> Title:</strong>Academic and Industry Leaders Gather to Discuss Bioinformatics Education., NPACI and SDSC Online (Vol. 6).<br />
+      http://www.npaci.edu/online/v6.9/bioed.sdsu.html (accessed 5 November 2007).</div>
+	  
+	  
+	  
+          <div id="footnote_ref15" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Gabric, K. M.<br/>
+            <strong> Title:</strong>Bioinformatics in the Biology Classroom. <br />
+            www.actionbioscience.org/education/gabric.html (accessed 5 November 2007).</div>
+          <div id="footnote_ref16" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Gross, P. R.<br/>
+            <strong> Title:</strong> The State of State Science Standards. <br />
+           Washington,DC: Thomas B. Fordham Institute.</div>
+          <div id="footnote_ref17" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>International Human Genome Sequencing Consortium <br />
+            Finishing the euchromatic sequence of the human genome. Nature 431, 931–945.</div>
+			
+			
+			
+			
+			
+			<div id="footnote_ref18" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Kossida, S., Tahri, N., and Daizadeh, I.<br/>
+            <strong> Title:</strong>Bioinformatics by example: from sequence to target.<br />
+            J. Chem. Educ. 79, 1480–1485.</div>
+			<div id="footnote_ref19" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Kuhn, T.<br/>
+            <strong> Title:</strong>The Structure of Scientific Revolutions.<br />
+            Chicago, IL: University of Chicago Press.</div>
+			<div id="footnote_ref20" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Kumar, D., and Berlin, D.<br/>
+            <strong> Title:</strong>A study of STS themes in state science curriculum frameworks in the United States.<br />
+            J. Sci. Educ. Tech. 7, 191–197.</div>
+			<div id="footnote_ref21" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Lerner, L. S.<br/>
+            <strong> Title:</strong>Good Science, Bad Science: Teaching Evolution in the States.<br />
+            Washington, DC: Thomas B. Fordham Foundation.</div>
+			<div id="footnote_ref22" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Lowery, M. S., and Plesniak, L. A.<br/>
+            <strong> Title:</strong>Some like it cold: a computer-based laboratory introduction to sequence and tertiary structure comparison of cold-adapted lactate dehydrogenases using bioinformatics tools.<br />
+           J. Chem. Educ. 80, 1300–1302.</div>
+		   
+		   
+		   
+		   
+		   
+			<div id="footnote_ref23" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Maier, A.<br/>
+            <strong> Title:</strong>Building phylogenetic trees from: investigating polar bear and giant panda ancestry.<br />
+            Am. Biol. Teach. 63, 642–646.</div>
+			<div id="footnote_ref24" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Musante, S.<br/>
+            <strong> Title:</strong>Eye on Education: Using Bioinformatics in the Undergraduate Classroom. American Institute of Biological Sciences. <br />
+            http://www.aibs.org/eye-on-education/eye_on_education 2004_07. html (accessed 5 November 2007).</div>
+			<div id="footnote_ref25" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>National Center for Biotechnology Information<br />
+            NCBI Education. www.ncbi.nlm.nih.gov/Education (accessed 5 November 2007).</div>
+			<div id="footnote_ref26" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>National Research Council<br />
+            National Science Education Standards, Washington, DC: National Academy Press.</div>
+			
+			
+			
+			<div id="footnote_ref27" style="display:none; width:100px; height:100px"> <strong>Author: </strong><br/>
+            <strong> Title:</strong>Oak Ridge National Laboratory<br />
+            Human Genome Project: Ethical Legal and Social Issues. http://www.ornl.gov/sci/techresources/Human_Genome/elsi/elsi.shtml.(accessed 5 November 2007).</div>
+			<div id="footnote_ref28" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Sadler, T. D., Amirshokoohi, A., Kazempour, M., and Allspaw, K. M.<br/>
+            <strong> Title:</strong>Socioscience and ethics in science classrooms: teachers’ perspectives and strategies.<br />
+            J. Res. Sci. Teach. 43, 353–376.</div>
+			<div id="footnote_ref29" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Skoog, G., and Bilica, K.<br/>
+            <strong> Title:</strong>The emphasis given to evolution in state standards: a lever for change in evolution?<br />
+            Sci. Educ. 86, 445–462.</div>
+			<div id="footnote_ref30" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Smith, T. M., and Emmeluth, D. S.<br/>
+            <strong> Title:</strong>Introducing bioinformatics into the biology curriculum: exploring the National Center for Biotechnology Information.<br />
+            Am. Biol. Teach. 64, 93–99.</div>
+			<div id="footnote_ref31" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Wefer, S. H.<br/>
+            <strong> Title:</strong>Name that gene: an authentic classroom activity incorporating bioinformatics.<br />
+            Am. Biol. Teach. 65, 610–613.</div>
+			<div id="footnote_ref32" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Yager, R. E.<br/>
+            <strong> Title:</strong>STS thinking over the years: an overview of the last decade.<br />
+            Sci. Teach. 57, 52–55.</div>
+			<div id="footnote_ref33" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Zeidler, D. L.<br/>
+            <strong> Title:</strong>Participating in program development: standard F. In: College Pathways to the Science Education Standards, ed. D.S.W. McIntosh, Arlington, VA: National Science Teachers Association Press, 18–22.</div>
+			<div id="footnote_ref34" style="display:none; width:100px; height:100px"> <strong>Author: </strong>Zeidler, D. L., Sadler, T. D., and Simmons, M. L.<br/>
+            <strong> Title:</strong>Beyond STS: a research-based framework for socioscientific issues education.<br />
+            Sci. Educ. 89, 357–377.</div>
+			
+			
+          <! End refrence section>
+         <div id="draggable" style="position:absolute; z-index:2;display:none; border:none;"><img src="images/bioInfoFigure1.png" style="border:solid; border-color:#0099FF;" /><br /><a style="cursor:pointer" id="closedrag"><img src="images/Close.png" width="15px" /></a></div>
+         
+		     <div id="draggable2" style="position:absolute; z-index:2;display:none; border:none;"><img src="images/bioInfoTable1.png" style="border:solid; border-color:#0099FF;"/><br /> <a style="cursor:pointer" id="closedrag2"><img src="images/Close.png" width="15px" /></a></div>
+      </fieldset></td>
+        </fieldset></td>	
+	
+</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+</div>
+<script language="javascript">
+	var name = "#floatMenu";
+	var menuYloc = null;
+	
+		$(document).ready(function(){
+			menuYloc = parseInt($(name).css("top").substring(0,$(name).css("top").indexOf("px")))
+			$(window).scroll(function () { 
+				offset = menuYloc+$(document).scrollTop()+"px";
+				$(name).animate({top:offset},{duration:500,queue:false});
+			});
+		}); 
+	 </script>
+
+
+<div id="floatMenu"  >
+ 
+  <ul class="menu2 style9 style8">
+  <li><a class="style10" id="f_abstract" onclick="$.scrollTo( '#tabs', 800, {duration:3000} );"> ABSTRACT </a></li>
+  <li class="style10"><a id="f_introduction" onclick="$.scrollTo( '#introduction', 800, {duration:3000} );"> INTRODUCTION</a></li>
+  <li class="style10"><a id="f_extension" onclick="$.scrollTo( '#extension', 800, {duration:3000} );"> PURPOSE</a></li>
+  <li class="style10"><a id="f_study" onclick="$.scrollTo( '#study', 800, {duration:3000} );"> METHOD </a></li>
+  <li class="style10"><a id="f_result" onclick="$.scrollTo( '#result', 800, {duration:3000} );"> RESULT </a></li>
+  <li class="style10"><a id="f_discussion" onclick="$.scrollTo( '#discussion', 800, {duration:3000} );"> GAPS ACROSS THE<br /> STANDARDS  </a></li>
+  <li class="style10"><a id="f_related" onclick="$.scrollTo( '#related', 800, {duration:3000} );"> DISCUSSION </a></li>
+  <li class="style10"><a id="f_reference" onclick="$.scrollTo( '#reference', 800, {duration:3000} );"> REFERENCES </a></li>
+   <li class="style10"><a  id="drag7" style="text-decoration:none; cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/bioInfoFigure1.png" height="120" width="100" /></div></a></li> 
+  <li class="style10"><a  id="drag10" style="text-decoration:none; cursor:pointer; color:#0000FF;"><div align="center"> <img src="images/bioInfoTable1.png" height="120" width="100" /></div></a></li>
+  </ul>
+</div>
+
+
+</body>
+</html>

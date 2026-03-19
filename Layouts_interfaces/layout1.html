@@ -1,0 +1,382 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+<title>LAYOUT 1</title>
+<link rel="stylesheet" type="text/css" href="css/example.css">
+<link rel="stylesheet" type="text/css" href='css/container.css'/>
+<link type="text/css" href="css/ui-lightness/jquery-ui-1.7.2.custom.css" rel="Stylesheet" />	
+<script type="text/javascript" src="js/jquery-1.3.2.min.js"></script>
+<script type="text/javascript" src="js/jquery-ui-1.7.2.custom.min.js"></script>
+<style type="text/css">
+	#resizable { width: 800px; height:50px; padding: 5px; }
+	#resizable h3 { text-align: center; margin: 0; }
+	#accordion h3 { text-align: left; margin: 0; font-size:14px; }
+	</style>
+	<script type="text/javascript">
+	$(function() {
+		$("#resizable").resizable({
+			maxWidth: 800,
+			minHeight: 50,
+			minWidth: 800
+
+		});
+	});
+	</script>
+<script type="text/javascript">
+	$(function() {
+		$("#accordion").accordion();
+	});
+	</script>
+
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
+<title>Untitled Document</title>
+<style type="text/css">
+.myAccordion {
+  float: left;
+  margin-right: 50px;
+  width: 810px;
+}
+  .myAccordion .yui-cms-accordion .yui-cms-item {
+    border: 1px solid #cccccc;
+  }
+    .myAccordion .yui-cms-accordion .yui-cms-item h3 {
+      margin: 0px;
+    }
+        .myAccordion .yui-cms-accordion .yui-cms-item .accordionToggleItem {
+          background: url(/images/accordion.gif) no-repeat 0px 0px;
+          text-decoration: none;
+          padding-left: 20px;
+          display: block;
+        }
+        .myAccordion .yui-cms-accordion .yui-cms-item.selected .accordionToggleItem {
+          background: url(/images/accordion.gif) no-repeat 0px -100px;
+        }
+    .myAccordion .yui-cms-accordion .yui-cms-item .bd {
+        height: 0px;
+        overflow: hidden;
+        background-color: #fff;
+    }
+	.yui-cms-accordion .sliding .bd {
+        overflow: hidden !important;
+    }
+        .myAccordion .yui-cms-accordion .yui-cms-item .bd .fixed {
+            overflow: hidden;
+            padding: 5px;
+        }
+</style>
+<!-- Dependency source files -->
+<script type="text/javascript" src="js/utilities.js"></script>
+<script type="text/javascript" src="js/container-min.js"></script>
+<script type="text/javascript" src="js/bubbling.js"></script>
+
+<script type="text/javascript" src="js/accordion.js"></script>
+<script type="text/javascript" src='js/tooltips.js'></script>
+<script type="text/javascript">
+// this block will adjust the height of the accordion to support more content
+YAHOO.Bubbling.on('accordionOpenItem', function (layer, args) {     
+	YAHOO.util.Dom.setStyle(args[1].slide, 'overflow-y', 'visible'); 
+	YAHOO.util.Dom.setStyle(args[1].slide, 'height', '100%');
+});
+/*
+  // It's also related with this custom css rule:
+  .yui-cms-accordion .sliding .bd {
+        overflow: hidden !important;
+  }
+  // to avoid flickring, and scrolls during the expanding and collapsing action.
+*/
+
+</script>
+
+<script type="text/javascript">
+// customizing the tooltips - this code chunk is not necesary...
+YAHOO.widget.TooltipManager.config ({
+    effect: {effect:YAHOO.widget.ContainerEffect.FADE,duration:0.2},
+    close: true,
+    width: 'auto',
+    opacity: 1 // no opacity (default opacity: 0.9)
+});
+(function() {
+// short hands
+var $D = YAHOO.util.Dom,
+    $L = YAHOO.lang,
+    $E = YAHOO.util.Event,
+    $C = YAHOO.util.Connect;
+
+  // customizing the tooltips for ajax requesting process
+  YAHOO.widget.TooltipManager.onCompile = function ( el, o ) {
+    var reImg = /.*#/,
+        reLink = /#.*/,
+        l = el.getAttribute('href',2),
+        t = this.backup.title || '',
+        img = null;
+  	if ($D.hasClass(el, 'showThumbnail') && (l.indexOf('#') != -1)) {
+  	    // preloading the image... very useful to prevent dialog painting trash
+  	    img = new Image; img.setAttribute('src', l.replace(reLink,''));
+  	    // setting the panel header
+        this.header = t + ' &nbsp; &nbsp; ';
+        this.body = '<img src="'+l.replace(reImg,'')+'" alt="Loading Image..." />';
+        // setting the panel footer for external links
+        if ($L.isString(el.getAttribute('target')) && (el.getAttribute('target') != '')) {
+           this.footer = '<a href="'+l.replace(reLink,'')+'" class="notips">External Link</a>';
+        }
+        // returning true (prevent default behavior)
+  		return true;
+  	}
+  	return false;
+  };
+})();
+</script>
+</head>
+<body id="cms-body">
+<div id="doc">
+
+	
+
+  
+  <div class="myAccordion">
+	
+	<div class="yui-cms-accordion multiple fade fixIE">
+
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >ABSTRACT</a></h3>
+
+		    <div class="bd">
+		       <div id="resizable" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; background:#FFFFFF;">
+	A major component of sense-making is organizing—grouping, labeling, and summarizing—the data at hand in order to form a useful mental model, a necessary precursor to identifying missing information and to reasoning about the data. Previous work has shown the Scatter/Gather model to be useful in exploratory activities that occur when users encounter unknown document collections. However, the topic structure communicated by Scatter/Gather is closely tied to the behavior of the underlying clustering algorithm; this structure may not reflect the mental model most applicable to the information need. In this paper we describe the initial design of a mixed-initiative information structuring tool that leverages aspects of the well-studied Scatter/Gather model but permits the user to impose their own desired structure when necessary.
+</div>
+			</div>
+
+		</div>
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >1.INTRODUCTION</a></h3>
+
+		    <div class="bd">
+		      <div class="fixed">
+		        <p>This is testing.<a title="This is a simple link" href="#">Hover over me to see my Tooltip</a></p>
+              </div>
+
+			</div>
+		</div>
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >2.BACKGROUND</a></h3>
+
+		    <div class="bd">
+		      <div class="fixed">
+
+                	
+                	<div class="yui-cms-accordion persistent slow fixIE">
+
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >2.1 Visualization Of Electronic Documents</a></h3>
+
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  this is testing.<a title="This is a simple link" href="#">Hover over me to see my Tooltip</a>
+                		        </p>
+
+                		      </div>
+                			</div>
+
+                		</div>
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >2.2 Reading Patterns</a></h3>
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+
+                    			  	this is testing.<a title="This is a simple link" href="#">Hover over me to see my Tooltip</a>
+								</p>
+                		      </div>
+                			</div>
+                		</div>
+                		
+                	</div>
+
+		      </div>
+
+			</div>
+		</div>
+		
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >3.EXPERIMENTS</a></h3>
+
+		    <div class="bd">
+		      <div class="fixed">
+
+                	
+                	<div class="yui-cms-accordion persistent slow fixIE">
+
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >3.1 Visualization Of Electronic Documents</a></h3>
+
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  this is testing.<a title="This is a simple link" href="#">Hover over me to see my Tooltip</a>
+                		        </p>
+
+                		      </div>
+                			</div>
+
+                		</div>
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >3.2 Reading Patterns</a></h3>
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+
+                    			  	this is testing.<a title="This is a simple link" href="#">Hover over me to see my Tooltip</a>
+								</p>
+                		      </div>
+                			</div>
+                		</div>
+                		
+                	</div>
+
+		      </div>
+
+			</div>
+		</div>
+		
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >4.READINGS PATTERN</a></h3>
+
+		    <div class="bd">
+		      <div class="fixed">
+
+                	
+                	<div class="yui-cms-accordion persistent slow fixIE">
+
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >4.1 Visualization Of Electronic Documents</a></h3>
+
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  this is testing.
+                		        </p>
+                		      </div>
+
+                			</div>
+
+                		</div>
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >4.2 Reading Patterns</a></h3>
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  	this is testing.
+								</p>
+
+                		      </div>
+                			</div>
+                		</div>
+                		
+                	</div>
+
+		      </div>
+			</div>
+		</div>
+		
+		
+		<div class="yui-cms-item">
+
+		    <h3><a href="#" class="accordionToggleItem" >5.USEABILITY MEASURE</a></h3>
+
+		    <div class="bd">
+		      <div class="fixed">
+
+                	
+                	<div class="yui-cms-accordion persistent slow fixIE">
+                		<div class="yui-cms-item">
+                		    <h3><a href="#" class="accordionToggleItem" >5.1 Visualization Of Electronic Documents</a></h3>
+
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  this is testing.
+                		        </p>
+                		      </div>
+                			</div>
+
+                		</div>
+                		<div class="yui-cms-item">
+
+                		    <h3><a href="#" class="accordionToggleItem" >5.2 Reading Patterns</a></h3>
+                		    <div class="bd">
+                		      <div class="fixed">
+                		        <p>
+                    			  	this is testing.
+								</p>
+                		      </div>
+                			</div>
+                		</div>
+
+                		
+                	</div>
+
+		      </div>
+			</div>
+		</div>
+		
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >CONCLUSION</a></h3>
+
+		    <div class="bd">
+
+		      <div class="fixed">
+		       this is testings
+		      </div>
+			</div>
+
+		</div>
+		<div class="yui-cms-item">
+		    <h3><a href="#" class="accordionToggleItem" >REFERENCES</a></h3>
+		    <div class="bd">
+
+		      <div class="fixed">
+		         this is testing
+
+		      </div>
+			</div>
+		</div>
+	</div>
+  </div>
+
+
+
+
+
+</div>
+<div class="demo">
+<div id="accordion" style="width:812px">
+	<h3><a href="#">1.ABSTRACT</a></h3>	
+    <div id="resizable" class="ui-widget-content" style="overflow:hidden; font:Arial, Helvetica, sans-serif; font-size:12px; height:10px">
+	A major component of sense-making is organizing—grouping, labeling, and summarizing—the data at hand in order to form a useful mental model, a necessary precursor to identifying missing information and to reasoning about the data. Previous work has shown the Scatter/Gather model to be useful in exploratory activities that occur when users encounter unknown document collections. However, the topic structure communicated by Scatter/Gather is closely tied to the behavior of the underlying clustering algorithm; this structure may not reflect the mental model most applicable to the information need. In this paper we describe the initial design of a mixed-initiative information structuring tool that leverages aspects of the well-studied Scatter/Gather model but permits the user to impose their own desired structure when necessary.
+</div>
+<h3><a href="#"> 2.INTRODUCTION</a></h3>
+	<div>
+		<p>
+		Sed non urna. Donec et ante. Phasellus eu ligula. Vestibulum sit amet
+		purus. Vivamus hendrerit, dolor at aliquet laoreet, mauris turpis porttitor
+		velit, faucibus interdum tellus libero ac justo. Vivamus non quam. In
+		suscipit faucibus urna.
+		</p>
+	</div>
+	<h3><a href="#">3.BACKGROUND</a></h3>
+	<div>
+		<p>
+		Sed non urna. Donec et ante. Phasellus eu ligula. Vestibulum sit amet
+		purus. Vivamus hendrerit, dolor at aliquet laoreet, mauris turpis porttitor
+		velit, faucibus interdum tellus libero ac justo. Vivamus non quam. In
+		suscipit faucibus urna.
+		</p>
+	</div>
+</div>
+
+</div><!-- End demo -->
+
+</body>
+</html>

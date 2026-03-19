@@ -1,0 +1,51 @@
+No.,Group no,Name,Age,Degree,Department,Email,How often you read scientific documents on your computer?,In which viewer do you usually read scientific documents?,"Name any three research authors, you have recently read.",You download/read scientific documents from,"While reading scientific documents on your computer, you face certain reading problems.",task participation
+1,1,[Removed],26,M.Phil,Computer Science,[Removed],frequently,hypertext browser-based,"Brennan, Resnick, Guggemos",google scholar,agree,yes
+2,4,[Removed],24,M.Phil,Computer Science,[Removed],often,acrobate reader,"Joey Lee, Hammer, Jessica",google scholar,agree,yes
+3,3,[Removed],24,M.Phil,Computer Science,[Removed],often,foxit reader,"Siu Cheung Kong, Ming Lai,  Daner Sun","acm library, science direct, springer link",agree,yes
+4,1,[Removed],23,M.Phil,Computer Science,[Removed],often,hypertext browser-based,"Fraillon, Schulz, Daniel","google scholar, acm library",agree,yes
+5,2,[Removed],26,M.Phil,Computer Science,[Removed],frequently,acrobate reader,"Sebastian, Wing, Shuchi","google scholar, acm library, ieee explore",agree,yes
+6,3,[Removed],24,M.Phil,Computer Science,[Removed],frequently,acrobate reader,"Aikaterini Tzafilkou, Samia Nasiri, Yassine Rhazali","google scholar, ieee explore",agree,yes
+7,4,[Removed],24,M.Phil,Computer Science,[Removed],often,preview,"Fangwei Chen, Li Zhang, Xiaoli Lian","google scholar, ieee explore",agree,yes
+8,,[Removed],25,M.Phil,Computer Science,[Removed],often,[response missing],[response missing],[response missing],disagree,no
+9,1,[Removed],23,M.Phil,Computer Science,[Removed],often,acrobate reader,Xiaoyan Zhao,google scholar,disagree,yes
+10,,[Removed],23,M.Phil,Computer Science,[Removed],rarely,acrobate reader,"Ratna Sanyal, Bibhas Ghoshal",google scholar,disagree,no
+11,5,[Removed],24,M.Phil,Computer Science,[Removed],frequently,foxit reader,"Yang Meng, Ainita Ban",google scholar,strongly agree,yes
+12,5,[Removed],23,M.Phil,Computer Science,[Removed],often,acrobate reader,"Iuliia, Lynnette, Carley","google scholar, science direct, ieee explore",agree,yes
+13,2,[Removed],23,M.Phil,Computer Science,[Removed],often,acrobate reader,"Chen, Emily, Ferrara","google scholar, arxiv, research gate",agree,yes
+14,3,[Removed],24,M.Phil,Computer Science,[Removed],often,acrobate reader,[response missing],"google scholar, acm library, springer link",agree,yes
+15,5,[Removed],25,M.Phil,Computer Science,[Removed],frequently,preview,"Christos Ziakis, Maro Vlachopoulou, Theodosios","google scholar, acm library, springer link",strongly agree,yes
+16,,[Removed],24,M.Phil,Computer Science,[Removed],occasionally,acrobate reader,[response missing],[response missing],neutral,no
+17,3,[Removed],31,PhD,National Centre for Bioinformatics,[Removed],frequently,hypertext browser-based,"Aviv Regev, Manolis Kellis, Nir Yosef","google scholar, ncbi, pubmed",agree,yes
+18,1,[Removed],26,M.Phil,National Centre for Bioinformatics,[Removed],frequently,hypertext browser-based,"Ewan Birney, Rolf Backofen, Peer Bork","google scholar, ncbi",agree,yes
+19,2,[Removed],24,M.Phil,National Centre for Bioinformatics,[Removed],often,acrobate reader,"Leslie, Jian, Roy","google scholar, ncbi",neutral,yes
+20,5,[Removed],25,M.Phil,National Centre for Bioinformatics,[Removed],often,hypertext browser-based,Soumya Raychaudhuri,"google scholar, ncbi",agree,yes
+21,4,[Removed],28,PhD,National Centre for Bioinformatics,[Removed],frequently,acrobate reader,David Kelley,"google scholar, ncbi",agree,yes
+22,2,[Removed],27,PhD,National Centre for Bioinformatics,[Removed],frequently,hypertext browser-based,"Barbara, John Capra","google scholar, springer link, ncbi",strongly agree,yes
+23,,[Removed],25,M.Phil,National Centre for Bioinformatics,[Removed],frequently,hypertext browser-based,Berger Bonnie ,"google scholar, ncbi",disagree,no
+24,3,[Removed],25,M.Phil,National Centre for Bioinformatics,[Removed],frequently,acrobate reader,"Casey Greene, Soumya Raychaudhuri","google scholar, ncbi",agree,yes
+25,4,[Removed],24,M.Phil,National Centre for Bioinformatics,[Removed],often,acrobate reader,[response missing],"google scholar, ncbi",agree,yes
+26,1,[Removed],35,PhD,National Centre for Bioinformatics,[Removed],frequently,hypertext browser-based,[response missing],"google scholar, ncbi, pubmed",agree,yes
+27,1,[Removed],24,M.Phil,Biochemistry,[Removed],often,hypertext browser-based,"Frances Arnold, Hartwig, David Tirrell",google scholar,agree,yes
+28,,[Removed],24,M.Phil,Biochemistry,[Removed],often,[response missing],[response missing],[response missing],[response missing],no
+29,,[Removed],29,PhD,Biochemistry,[Removed],frequently,printed paper,"Eva Nogales, Yifan Cheng, Wah Chiu","google scholar, pubmed",agree,no
+30,5,[Removed],25,M.Phil,Biochemistry,[Removed],often,hypertext browser-based,"Cravatt, Kuriyan, Shokat","google scholar, pubmed",agree,yes
+31,,[Removed],23,M.Phil,Biochemistry,[Removed],occasionally,hypertext browser-based,[response missing],"google scholar, pubmed",neutral,no
+32,4,[Removed],24,M.Phil,Biochemistry,[Removed],frequently,hypertext browser-based,"Klinman, Stephen","google scholar, pubmed",agree,yes
+33,5,[Removed],28,PhD,Biochemistry,[Removed],frequently,acrobate reader,"Amnon Kohen, Benjamin Cravatt","google scholar, pubmed",agree,yes
+34,,[Removed],32,PhD,Biochemistry,[Removed],[response missing],foxit reader,Lewis Cantley,[response missing],agree,no
+35,,[Removed],24,M.Phil,Biochemistry,[Removed],sometimes,hypertext browser-based,"Roger Kornberg, David Allis","google scholar, pubmed",disagree,no
+36,3,[Removed],25,M.Phil,Biochemistry,[Removed],often,acrobate reader,"Feng Zhang, Jennifer Doudna","google scholar, pubmed",agree,yes
+37,2,[Removed],24,M.Phil,Biochemistry,[Removed],frequently,acrobate reader,"Emmanuelle, Frances",google scholar,agree,yes
+38,,[Removed],31,PhD,Biochemistry,[Removed],occasionally,I read prints,[response missing],"google scholar, pubmed",neutral,no
+39,2,[Removed],24,M.Phil,Biochemistry,[Removed],occasionally,hypertext browser-based,"Ram Sasisekharan, Robert Langer, Daniel Anderson","google scholar, pubmed",agree,yes
+40,,[Removed],25,M.Phil,Biochemistry,[Removed],frequently,hypertext browser-based,[response missing],google scholar,agree,no
+41,4,[Removed],24,M.Phil,Biochemistry,[Removed],often,hypertext browser-based,"Szostak, Joyce, Holliger",google scholar,agree,yes
+42,5,[Removed],25,M.Phil,Biochemistry,[Removed],frequently,hypertext browser-based,"Ada Yonath, Thomas",google scholar,agree,yes
+43,2,[Removed],32,PhD,Biochemistry,[Removed],frequently,hypertext browser-based,"Tony Hunter, Nenad Ban",google scholar,agree,yes
+44,,[Removed],34,PhD,Biochemistry,[Removed],often,physical prints,[response missing],[response missing],agree,no
+45,1,[Removed],29,PhD,Biochemistry,[Removed],frequently,hypertext browser-based,"Dagmar Ringe, Christopher, Walsh",google scholar,agree,yes
+46,3,[Removed],26,M.Phil,Biochemistry,[Removed],Sometimes,hypertext browser-based,"Robert Tjian, Joan Brugge","google scholar, ncbi",agree,yes
+47,,[Removed],25,M.Phil,Biochemistry,[Removed],frequently,hypertext browser-based,[response missing],"google scholar, pubmed",disagree,no
+48,4,[Removed],24,M.Phil,Biochemistry,[Removed],frequently,hypertext browser-based,"Kariko, Weissman, Pardi","google scholar, pubmed",agree,yes
+49,,[Removed],23,M.Phil,Biochemistry,[Removed],occasionally,paper,"Xie, Yin, Walter",google scholar,neutral,no
+50,,[Removed],24,M.Phil,Biochemistry,[Removed],often,hypertext browser-based,[response missing],google scholar,disagree,no

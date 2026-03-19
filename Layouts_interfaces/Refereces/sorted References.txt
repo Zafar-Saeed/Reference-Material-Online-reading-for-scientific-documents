@@ -1,0 +1,17 @@
+A. Adler, A. Gujar, B. L. Harrison, K. O’Hara, and A. Sellen. A diary study of work-related reading: design implications for digital reading devices. In CHI’98: Procs. SIGCHI conference on Human factors in computing systems, pages 241–248, New York, NY, USA, 1998. ACM Press/Addison-Wesley Publishing Co.
+A. Cockburn, C. Gutwin, and J. Alexander. Faster document navigation with space-filling thumbnails. In CHI ’06: Proceedings of the SIGCHI conference on Human Factors in computing systems, pages 1–10, New York, NY, USA, 2006. ACM.
+A. Cockburn, J. Savage, and A. Wallace. Tuning and testing scrolling interfaces that automatically zoom. In CHI ’05: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 71–80. ACM, 2005.
+C. C. Marshall and S. Bly. Turning the page on navigation. In JCDL ’05: Proceedings of the 5th ACM/IEEE-CS joint conference on Digital libraries, pages 225–234, New York, NY, USA, 2005. ACM.
+C. Cool, N. J. Belkin, and P. B. Kantor. Characteristics of text aecting relevance judgments. In Procs. 14th National Online Meeting, pages 77–84. Learned Society, 1993.
+C. Warwick, M. Terras, P. Huntington, and N. Pappa. If you build it will they come? the lairah study: Quantifying the use of online resources in the arts and humanities through statistical analysis of user log data. Literary and Linguistic Computing, 23:85–102, 2008.
+F. Lakin. Visual grammars for visual languages. In Proceedings AAAI-87, pages 683–688, July 1987.
+G. Buchanan and F. Loizides. Investigating document triage on paper and electronic media. In Proc. European Conference on Digital Libraries, pages 416–426. Springer, 2007.
+H. Lam and P. Baudisch. Summary thumbnails: readable overviews for small screen web browsers. In Proceedings SIGCHI Conference, pages 681–690. ACM, 2005.
+K. O’Hara and A. Sellen. A comparison of reading paper and on-line documents. In CHI ’97: Proceedings of the SIGCHI conference on Human factors in computing systems, pages 335–342, New York, NY, USA, 1997. ACM.
+K. Perlin and D. Fox. Pad: an alternative approach to the computer interface. In SIGGRAPH ’93: Proceedings of the 20th annual conference on Computer graphics and interactive techniques, pages 57–64, New York, NY, USA, 1993. ACM.
+M. J. Bates. The design of browsing and berrypicking techniques for the online search interface. Online Review, 13(5):407–424, 1989.
+N. Chen, F. Guimbretiere, M. Dixon, C. Lewis, and M. Agrawala. Navigation techniques for dual-display e-book readers. In CHI ’08: Proceeding of the navigation. In JCDL 05: Proceedings of the tweenty-sixeth annual SIGCHI conference on Human factor in computer system, pages 1779-1788, New York, NY, USA, 2008. ACM.
+R. Badi, S. Bae, J. M. Moore, K. Meintanis, A. Zacchi, H. Hsieh, F. Shipman, and C. C. Marshall. Recognizing user interest and document value from reading and organizing activities in document triage. In Procs. IUI ’06, pages 218–225. ACM Press, 2006.
+T. Igarashi and K. Hinckley. Speed-dependent automatic zooming for browsing large documents. In UIST ’00: Proceedings of the 13th annual ACM symposium on User interface software and technology, pages 139–148, New York, NY, USA, 2000. ACM.
+T. Saracevic. Comparative eects of titles, abstracts and full text on relevance judgments. Journal of the American Society for Inf. Science, 22:126–139, 1969.
+Z. Liu. Reading behavior in the digital environment. Journal of Documentation, 60:700–712, 2005.
